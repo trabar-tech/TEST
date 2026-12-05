@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+IRL_Teymur_Bakhtiar;Teymur Bakhtiar;FM;3;2;2;4;2;IRL_Teymur_Bakhtiar.jpg;Career Officer|Trickster|Organizer
+IRL_Mohammad_Salimi;Mohammad Salimi;FM;2;2;2;2;1;IRL_Mohammad_Salimi.jpg;Cautious|Engineer
+IRL_Taghi_Riahi;Taghi Riahi;G;3;3;2;2;3;IRL_Taghi_Riahi.jpg;Media Personality|Old Guard|Trickster
+IRL_Ali_Shahbazi;Ali Shahbazi;G;2;1;2;3;1;IRL_Ali_Shahbazi.jpg;Infantry Leader
+IRL_Mohammad_Vali_Gharani;Mohammad-Vali Gharani;G;2;1;2;3;1;IRL_Mohammad_Vali_Gharani.jpg;Commando|Hill Fighter

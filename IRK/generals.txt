@@ -1,0 +1,12 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+IRK_Ivan_Maslennikov;Ivan Maslennikov;FM;3;1;2;3;4;IRK_Ivan_Maslennikov.jpg;Inflexible Strategist|Defensive Doctrine|Infantry Officer
+IRK_Rodion_Malinovsky;Rodion Malinovsky;FM;3;3;1;4;2;IRK_Rodion_Malinovsky.jpg;Brilliant Strategist|Offensive Doctrine|Organizer
+IRK_Alexander_Tevchenkov;Alexander Tevchenkov;G;3;3;1;2;4;IRK_Alexander_Tevchenkov.jpg;Panzer Leader|Armor Officer|Inflexible Strategist
+IRK_Arkady_Apollonov;Arkady Apollonov;G;3;2;3;2;3;IRK_Arkady_Apollonov.jpg;Bearer of Artillery|Engineer|Cautious
+IRK_Genrikh_Lyushkov;Genrikh Lyushkov;G;3;3;2;3;2;IRK_Genrikh_Lyushkov.jpg;Politically Connected|Harsh Leader
+IRK_Izrail_Levin;Izrail Levin;G;3;3;3;2;2;IRK_Izrail_Levin.jpg;Infantry Leader|Career Officer|Infantry Officer
+IRK_Alexander_Scherbakov;Alexander Scherbakov;G;2;1;2;2;2;IRK_Alexander_Scherbakov.jpg;Trickster|Career Officer
+IRK_Andrey_Belov;Andrey Belov;G;2;3;2;1;2;IRK_Andrey_Belov.jpg;Infantry Leader|Urban Assault Specialist
+IRK_Gurgen_Aseryants;Gurgen Aseryants;G;2;2;1;1;3;IRK_Gurgen_Aseryants.jpg;Infantry Leader|Winter Specialist
+IRK_Pavel_Poluboyarov;Pavel Poluboyarov;G;2;2;2;2;4;IRK_Pavel_Poluboyarov.jpg;Infantry Leader|Career Officer|Skilled Staffer|Winter Specialist
+IRK_Vasily_Petrov;Vasily Petrov;G;2;2;2;1;2;IRK_Vasily_Petrov.jpg;Career Officer|Winter Specialist
