@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+CAF_Andre_Kolingba;André Kolingba;FM;2;2;1;2;2;CAF_Andre_Kolingba.jpg;
+CAF_Alexandre_Banza;Alexandre Banza;G;3;3;2;2;3;CAF_Alexandre_Banza.jpg;
+CAF_Jean_Bedel_Bokassa;Jean-Bédel Bokassa;G;2;3;1;2;1;CAF_Jean_Bedel_Bokassa.jpg;

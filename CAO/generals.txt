@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+CAO_Felix_Roland_Moumie;Félix-Roland Moumié;FM;3;2;2;3;3;CAO_Felix_Roland_Moumie.jpg;Media Personality|Charismatic|Organizer
+CAO_Osende_Afana;Osendé Afana;FM;2;3;1;2;1;CAO_Osende_Afana.jpg;Offensive Doctrine|Panzer Leader
+CAO_John_Fru_Ndi;John Fru Ndi;G;3;3;2;3;2;CAO_John_Fru_Ndi.jpg;Reckless|Harsh Leader
+CAO_Kwame_Ture;Kwame Ture;G;2;2;2;1;2;CAO_Kwame_Ture.jpg;Media Personality|Politically Connected|Infantry Officer
+CAO_Abel_Kingue;Abel Kingué;G;1;1;1;1;1;CAO_Abel_Kingue.jpg;Bearer of Artillery
+CAO_Ernest_Ouandie;Ernest Ouandié;G;1;1;1;1;1;CAO_Ernest_Ouandie.jpg;Cautious

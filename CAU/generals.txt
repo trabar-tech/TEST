@@ -1,0 +1,8 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+CAU_josias_zu_waldeck_und_pyrmont;Josias zu Waldeck und Pyrmont;FM;2;1;1;2;3;CAU_josias_zu_waldeck_und_pyrmont.jpg;Old Guard|Politically Connected|Harsh Leader
+CAU_eduard_deisenhofer;Eduard Deisenhofer;G;4;5;4;4;3;CAU_eduard_deisenhofer.jpg;Brilliant Strategist|Panzer Leader
+CAU_heinz_groth;Heinz Groth;G;3;3;2;4;3;CAU_heinz_groth.jpg;Winter Specialist|Mountaineer
+CAU_hubert_lanz;Hubert Lanz;G;3;4;2;2;3;CAU_hubert_lanz.jpg;Old Guard|Career Officer|Offensive Doctrine
+CAU_josef_salminger;Josef Salminger;G;3;4;3;3;2;CAU_josef_salminger.jpg;Infantry Leader|Mountaineer|Ambusher
+CAU_hermann_kress;Hermann Kreß;G;2;2;3;2;1;CAU_hermann_kress.jpg;Old Guard|Mountaineer
+CAU_rudolf_konrad;Rudolf Konrad;G;2;1;2;3;2;CAU_rudolf_konrad.jpg;Old Guard|Mountaineer
