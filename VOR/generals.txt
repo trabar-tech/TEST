@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+VOR_Boris_Trofimov;Boris Trofimov;G;2;1;3;1;2;VOR_Boris_Trofimov.jpg;Infantry Officer|Organizer
+VOR_Pyotr_Gladkov;Pyotr Gladkov;G;2;3;1;1;2;VOR_Pyotr_Gladkov.jpg;Harsh Leader|Winter Specialist
+VOR_Stepan_Garanin;Stepan Garanin;G;2;1;2;2;2;VOR_Stepan_Garanin.jpg;Career Officer|Engineer

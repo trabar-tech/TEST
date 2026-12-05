@@ -1,0 +1,12 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+VYT_Boris_Smyslovsky;Boris Smyslovsky;FM;3;2;2;4;2;VYT_Boris_Smyslovsky.jpg;Old Guard|Career Officer|Organizer|Skilled Staffer|Logistics Wizard
+VYT_Nikolay_Fyodorov;Nikolay Fyodorov;FM;3;3;2;2;3;VYT_Nikolay_Fyodorov.jpg;Inflexible Strategist|Media Personality|Organizer|Offensive Doctrine
+VYT_Adrian_Lyubishchev;Adrian Lyubishchev;G;3;3;3;2;2;VYT_Adrian_Lyubishchev.jpg;Media Personality|Armor Officer
+VYT_Boris_Lyubishchev;Boris Lyubishchev;G;3;3;2;3;2;VYT_Boris_Lyubishchev.jpg;Bearer of Artillery|Reckless
+VYT_Igor_Sakharov;Igor Sakharov;G;3;2;2;3;3;VYT_Igor_Sakharov.jpg;Reckless|Trickster
+VYT_Mikhail_Levitov;Mikhail Levitov;G;3;2;4;2;2;VYT_Mikhail_Levitov.jpg;Old Guard|Politically Connected|War Hero|Winter Specialist
+VYT_Vladimir_Granitov;Vladimir Granitov;G;3;3;2;3;2;VYT_Vladimir_Granitov.jpg;Inflexible Strategist|Infantry Leader
+VYT_Grigory_Lamsdorf;Grigory Lamsdorf;G;2;1;2;2;2;VYT_Grigory_Lamsdorf.jpg;Cautious|Commando
+VYT_Konstantin_Cherkasov;Konstantin Cherkasov;G;2;3;1;1;2;VYT_Konstantin_Cherkasov.jpg;Cavalry Officer|Hill Fighter
+VYT_Nikolay_Rutchenko;Nikolay Rutchenko;G;2;1;2;1;3;VYT_Nikolay_Rutchenko.jpg;Infantry Officer|Engineer
+VYT_Vladimir_Vygran;Vladimir Vygran;G;2;2;1;2;2;VYT_Vladimir_Vygran.jpg;Old Guard|Cautious|Infantry Officer
