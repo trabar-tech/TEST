@@ -1,0 +1,13 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SAM_Sergey_Bunyachenko;Sergey Bunyachenko;FM;4;4;2;4;3;SAM_Sergey_Bunyachenko.jpg;Offensive Doctrine|Brilliant Strategist|Aggressive Assaulter
+SAM_Andrey_Vlasov;Andrey Vlasov;FM;3;3;2;3;2;SAM_Andrey_Vlasov.jpg;Offensive Doctrine|Inflexible Strategist|Politically Connected
+SAM_Mikhail_Meandrov;Mikhail Meandrov;G;4;4;3;4;2;SAM_Mikhail_Meandrov.jpg;Politically Connected|Cautious|Winter Specialist
+SAM_Fyodor_Trukhin;Fyodor Trukhin;G;3;3;3;2;2;SAM_Fyodor_Trukhin.jpg;Politically Connected|Career Officer|Infantry Leader
+SAM_Konstantin_Kromiadi;Konstantin Kromiadi;G;3;2;3;2;3;SAM_Konstantin_Kromiadi.jpg;Old Guard|Reckless|Trickster
+SAM_Pavel_Butkov;Pavel Butkov;G;3;2;3;2;3;SAM_Pavel_Butkov.jpg;Cautious|Infantry Leader
+SAM_Vasily_Malyshkin;Vasily Malyshkin;G;3;3;2;3;2;SAM_Vasily_Malyshkin.jpg;War Hero|Reckless|Trickster
+SAM_Viktor_Maltsev;Viktor Maltsev;G;3;2;3;3;2;SAM_Viktor_Maltsev.jpg;Commando|Air Assault
+SAM_Vladimir_Bayersky;Vladimir Bayersky;G;3;2;1;3;4;SAM_Vladimir_Bayersky.jpg;War Hero|Politically Connected|Engineer
+SAM_Alexander_Scheglov;Alexander Scheglov;G;2;2;1;3;1;SAM_Alexander_Scheglov.jpg;Old Guard|Organizer
+SAM_Georgy_Zhilenikov;Georgy Zhilenkov;G;2;2;1;2;2;SAM_Georgy_Zhilenikov.jpg;Infantry Leader|Hill Fighter
+SAM_Nikolay_Tarasov;Nikolay Tarasov;G;2;2;2;1;2;SAM_Nikolay_Tarasov.jpg;Harsh Leader|Infantry Leader

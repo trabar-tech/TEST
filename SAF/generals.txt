@@ -1,0 +1,13 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SAF_Charles_Fraser;Charles 'Pop' Fraser;FM;4;2;4;4;3;SAF_Charles_Fraser.jpg;Old Guard|Bearer of Artillery|Organization First|Desert Fox
+SAF_Hendrik_Klopper;Hendrik Klopper;G;4;3;4;2;4;SAF_Hendrik_Klopper.jpg;Media Personality|Cautious|Infantry Leader|Desert Fox
+SAF_Constand_Viljoen;Constand Viljoen;G;3;3;2;3;2;SAF_Constand_Viljoen.jpg;Reckless|Commando|Air Assault
+SAF_Magnus_Malan;Magnus Malan;G;3;3;2;3;2;SAF_Magnus_Malan.jpg;Politically Connected|Media Personality|Infantry Leader|Organizer
+SAF_Nick_Bierman;Nick Bierman;G;3;3;2;2;3;SAF_Nick_Bierman.jpg;War Hero|Desert Fox
+SAF_Pieter_Grobbelaar;Pieter Grobbelaar;G;3;2;3;3;2;SAF_Pieter_Grobbelaar.jpg;War Hero|Panzer Leader|Hill Fighter
+SAF_Andreas_Liebenberg;Andreas Liebenberg;G;2;2;2;2;1;SAF_Andreas_Liebenberg.jpg;Harsh Leader|Infantry Leader
+SAF_Christiaan_du_Toit;Christiaan du Toit;G;2;1;2;2;2;SAF_Christiaan_du_Toit.jpg;Career Officer|Infantry Leader
+SAF_Georg_Meiring;Georg Meiring;G;2;2;1;2;2;SAF_Georg_Meiring.jpg;Career Officer|Trickster
+SAF_Johannes_Geldenhuys;Johannes Geldenhuys;G;2;2;3;1;1;SAF_Johannes_Geldenhuys.jpg;Engineer|Infantry Leader
+SAF_Sybrand_Engelbrecht;Sybrand Engelbrecht;G;2;2;1;2;2;SAF_Sybrand_Engelbrecht.jpg;Old Guard|Inflexible Strategist|Engineer
+SAF_Willem_Louw;Willem Louw;G;1;1;1;1;1;SAF_Willem_Louw.jpg;War Hero|Panzer Leader|Desert Fox
