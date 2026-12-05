@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+GNG_kuribayashi_tadamichi;Kuribayashi Tadamichi;FM;4;2;3;3;2;GNG_kuribayashi_tadamichi.jpg;War Hero|Unyielding Defender|Inflexible Strategist|Infantry Leader
+GNG_arisue_seizo;Arisue Seizō;G;3;1;2;3;2;GNG_arisue_seizo.jpg;Brilliant Strategist|Infantry Officer
+GNG_nagano_shigeto;Nagano Shigeto;G;3;3;2;2;2;GNG_nagano_shigeto.jpg;Reckless|Harsh Leader|Media Personality
+GNG_kayanomiya_tsunenorio;Kayanomiya Tsunenoriō;G;2;2;1;2;1;GNG_kayanomiya_tsunenorio.jpg;Trickster|Cavalry Leader
+GNG_takeda_goro;Takeda Goro;G;2;2;2;3;1;GNG_takeda_goro.jpg;Commando|Air Assault|Reckless
+GNG_watanabe_keitaro;Watanabe Keitaro;G;2;1;2;2;2;GNG_watanabe_keitaro.jpg;Organizer|Career Officer|Inflexible Strategist
