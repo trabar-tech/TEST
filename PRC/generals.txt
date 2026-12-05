@@ -1,0 +1,11 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+PRC_Aleksandr_Vasilevsky;Aleksandr Vasilevsky;FM;4;3;3;4;3;PRC_Aleksandr_Vasilevsky.jpg;War Hero|Brilliant Strategist|Charismatic|Organizer
+PRC_Batyn_Dorzh;Batyn Dorzh;G;3;3;1;2;4;PRC_Batyn_Dorzh.jpg;Cavalry Officer|Cavalry Leader
+PRC_Issa_Pliev;Issa Pliev;G;3;2;2;3;3;PRC_Issa_Pliev.jpg;Cavalry Officer|Career Officer|Cavalry Leader
+PRC_Jamiyangiin_Lkhagvasuren;Jamiyangiin Lkhagvasuren;G;3;2;3;4;1;PRC_Jamiyangiin_Lkhagvasuren.jpg;Security Minister|Career Officer|Cavalry Leader
+PRC_Pavel_Batitsky;Pavel Batitsky;G;3;4;2;2;2;PRC_Pavel_Batitsky.jpg;Career Officer|Cavalry Leader|Combined Arms Expert
+PRC_Alexander_Oskin;Alexander Oskin;G;2;2;2;2;1;PRC_Alexander_Oskin.jpg;Armor Officer
+PRC_Butochiyn_Tsog;Butochiyn Tsog;G;2;1;1;3;2;PRC_Butochiyn_Tsog.jpg;Career Officer|Organizer
+PRC_Grigory_Shtern;Grigory Shtern;G;2;2;2;1;2;PRC_Grigory_Shtern.jpg;Old Guard|Infantry Leader
+PRC_Leonid_Brezhnev;Leonid Brezhnev;G;2;2;3;1;1;PRC_Leonid_Brezhnev.jpg;Politically Connected|Panzer Leader
+PRC_Lodongiin_Dandar;Lodongiin Dandar;G;2;2;3;1;1;PRC_Lodongiin_Dandar.jpg;Infantry Officer|Trickster
