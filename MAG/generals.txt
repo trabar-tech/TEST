@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+MAG_Alexander_Pavlov;Alexander Pavlov;FM;3;3;4;1;2;MAG_Alexander_Pavlov.jpg;Career Officer|Mountaineer|Infantry Leader|Defensive Doctrine
+MAG_Andrey_Vrastil;Andrey Vrastil;G;2;2;1;3;1;MAG_Andrey_Vrastil.jpg;Reckless|Hill Fighter
+MAG_Konstantin_Kuznetsov;Konstantin Kuznetsov;G;2;3;2;1;1;MAG_Konstantin_Kuznetsov.jpg;Inflexible Strategist|Trickster
+MAG_Yuri_Vitvitsky;Yuri Vitvitsky;G;2;1;1;2;3;MAG_Yuri_Vitvitsky.jpg;Cautious|Infantry Leader

@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+LUO_Jaramogi_Oginga_Odinga;Jaramogi Oginga Odinga;FM;2;1;2;2;2;LUO_Jaramogi_Oginga_Odinga.jpg;
+LUO_Hezekiah_Ochuka;Hezekiah Ochuka;G;3;2;2;3;3;LUO_Hezekiah_Ochuka.jpg;
+LUO_Elijah_Masinde;Elijah Masinde;G;2;1;2;2;2;LUO_Elijah_Masinde.jpg;

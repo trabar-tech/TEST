@@ -1,0 +1,23 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+KOM_Petro_Grigorenko;Petro Grigorenko;FM;4;4;3;3;3;KOM_Petro_Grigorenko.jpg;Security Minister|Infantry Leader|Career Officer|Skilled Staffer|Expert Delegator
+KOM_Valentin_Varennikov;Valentin Varennikov;FM;3;3;2;2;3;KOM_Valentin_Varennikov.jpg;Charismatic|Offensive Doctrine
+KOM_Viktor_Larionov;Viktor Larionov;FM;3;4;2;2;2;KOM_Viktor_Larionov.jpg;Security Minister|Infantry Officer|Skilled Staffer|Expert Delegator|Urban Assault Specialist
+KOM_Ivan_Korolkov;Ivan Korolkov;G;3;3;3;2;2;KOM_Ivan_Korolkov.jpg;War Hero|Media Personality|Commando
+KOM_Ivan_Melkikh;Ivan Melkikh;G;3;3;2;2;3;KOM_Ivan_Melkikh.jpg;Harsh Leader
+KOM_Nikolay_Gabov;Nikolay Gabov;G;3;3;2;2;3;KOM_Nikolay_Gabov.jpg;Engineer|Fortress Buster|Trickster
+KOM_Nikolay_Oplesnin;Nikolay Oplesnin;G;3;2;3;3;2;KOM_Nikolay_Oplesnin.jpg;Skilled Staffer|Urban Assault Specialist
+KOM_Yakov_Pokus;Yakov Pokus;G;3;3;3;2;2;KOM_Yakov_Pokus.jpg;Career Officer|Winter Specialist
+KOM_Aleksandr_Korotkov;Aleksandr Korotkov;G;2;3;1;2;1;KOM_Aleksandr_Korotkov.jpg;Politically Connected|Organizer
+KOM_Alexander_Prokhanov;Alexander Prokhanov;G;2;2;2;1;2;KOM_Alexander_Prokhanov.jpg;Politically Connected|Harsh Leader|Urban Assault Specialist
+KOM_Gleb_Sluchenkov;Gleb Sluchenkov;G;2;2;1;2;2;KOM_Gleb_Sluchenkov.jpg;Infantry Leader|Harsh Leader
+KOM_Nikolay_Gorokhov;Nikolay Gorokhov;G;2;1;1;2;3;KOM_Nikolay_Gorokhov.jpg;Harsh Leader
+KOM_Viktor_Lobanov;Viktor Lobanov;G;2;1;3;2;1;KOM_Viktor_Lobanov.jpg;Engineer|Cautious
+KOM_Vladimir_Poremsky;Vladimir Poremsky;G;2;1;1;2;3;KOM_Vladimir_Poremsky.jpg;Politically Connected|Engineer|Urban Assault Specialist
+KOM_Yuri_Evtukovich;Yuri Evtukovich;G;2;3;1;2;1;KOM_Yuri_Evtukovich.jpg;Harsh Leader
+KOM_Alexander_Baluashvili;Alexander Baluashvili;G;1;1;1;1;1;KOM_Alexander_Baluashvili.jpg;Politically Connected
+KOM_Avgustin_Vernikovsky;Avgustin Vernikovsky;G;1;1;1;1;1;KOM_Avgustin_Vernikovsky.jpg;Politically Connected
+KOM_Dmitry_Panin;Dmitry Panin;G;1;1;1;1;1;KOM_Dmitry_Panin.jpg;Politically Connected
+KOM_Felix_Serebrov;Felix Serebrov;G;1;1;1;1;1;KOM_Felix_Serebrov.jpg;Politically Connected
+KOM_Fritz_Schmenkel;Fritz Schmenkel;G;1;1;1;1;1;KOM_Fritz_Schmenkel.jpg;Politically Connected|Winter Specialist
+KOM_Mikhail_Titov;Mikhail Titov;G;1;1;1;1;1;KOM_Mikhail_Titov.jpg;Politically Connected|Urban Assault Specialist
+KOM_Vladimir_Bushin;Vladimir Bushin;G;1;1;1;1;1;KOM_Vladimir_Bushin.jpg;Politically Connected|Urban Assault Specialist
