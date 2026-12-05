@@ -1,0 +1,2 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+HWL_Ernst_Kaltenbrunner;Ernst Kaltenbrunner;FM;3;2;3;3;2;HWL_Ernst_Kaltenbrunner.jpg;War Hero|Fast Planner|Career Officer

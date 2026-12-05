@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+TNZ_David_Musuguri;David Musuguri;FM;2;2;2;1;2;TNZ_David_Musuguri.jpg;
+TNZ_Abdallah_Twalipo;Abdallah Twalipo;G;3;2;3;2;3;TNZ_Abdallah_Twalipo.jpg;
+TNZ_MSH_Sarakikya;M. S. H. Sarakikya;G;2;2;1;2;2;TNZ_MSH_Sarakikya.jpg;

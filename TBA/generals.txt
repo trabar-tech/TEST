@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+TBA_Jose_Mata;José Mata Castro;FM;2;2;1;1;2;TBA_Jose_Mata.jpg;Partisan Commander
+TBA_Felipe_Matarranz;Felipe Matarranz González;G;2;1;2;1;2;TBA_Felipe_Matarranz.jpg;Partisan Commander
+TBA_Jose_Vitini;José Vitini Flórez;G;2;1;2;1;2;TBA_Jose_Vitini.jpg;Partisan Commander
+TBA_Baldomero_Fernandez;Baldomero Fernández Ladreda;G;1;1;1;1;1;TBA_Baldomero_Fernandez.jpg;Partisan Commander
+TBA_Manuel_Zapico;Manuel Zapico;G;1;1;1;1;1;TBA_Manuel_Zapico.jpg;Partisan Commander
