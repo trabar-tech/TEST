@@ -1,10 +1,10 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-ARG_Carlos_Toranzo_Montero;Carlos Toranzo Montero;FM;1;1;1;1;1;ARG_Carlos_Toranzo_Montero.jpg;Arg Colorado
-ARG_Pedro_Eugenio_Aramburu;Pedro Eugenio Aramburu;FM;1;1;1;1;1;ARG_Pedro_Eugenio_Aramburu.jpg;Arg Aramburista
-ARG_Raul_Poggi;Raúl Alejandro Poggi;FM;1;1;1;1;1;ARG_Raul_Poggi.jpg;Arg Colorado
-ARG_Armando_P_Martineja;Armando P. Martineja;G;1;1;1;1;1;ARG_Armando_P_Martineja.jpg;Arg Colorado
-ARG_Bernardino_Labayru;Bernardino Labayru;G;1;1;1;1;1;ARG_Bernardino_Labayru.jpg;Arg Aramburista
-ARG_Eduardo_Senorans;Eduardo Señorans;G;1;1;1;1;1;ARG_Eduardo_Senorans.jpg;Arg Azul
-ARG_Leandro_Anaya;Elibio Leandro Anaya;G;1;1;1;1;1;ARG_Leandro_Anaya.jpg;Arg Aramburista
-ARG_Juan_Carlos_Ongania;Juan Carlos Onganía;G;1;1;1;1;1;ARG_Juan_Carlos_Ongania.jpg;Arg Azul
-ARG_Rosendo_Fraga;Rosendo Fraga;G;1;1;1;1;1;ARG_Rosendo_Fraga.jpg;
+ARG_Cybersix;Cybersix;FM;1;1;1;1;1;ARG_Cybersix.jpg;Arg Colorado
+ARG_Lori_Anderson;Lori Anderson;FM;1;1;1;1;1;ARG_Lori_Anderson.jpg;Arg Aramburista
+ARG_Elaine;Elaine;FM;1;1;1;1;1;ARG_Elaine.jpg;Arg Colorado
+ARG_Lucia_Fernandez;Lucia Fernández;G;1;1;1;1;1;ARG_Lucia_Fernandez.jpg;Arg Colorado
+ARG_Rosarita_Cisneros;Rosarita Cisneros;G;1;1;1;1;1;ARG_Rosarita_Cisneros.jpg;Arg Aramburista
+ARG_Fabiola_Iglesias;Fabiola Iglesias;G;1;1;1;1;1;ARG_Fabiola_Iglesias.jpg;Arg Azul
+ARG_Nadie;Nadie;G;1;1;1;1;1;ARG_Nadie.jpg;Arg Aramburista
+ARG_Jody_Hayward;Jody Hayward;G;1;1;1;1;1;ARG_Jody_Hayward.jpg;Arg Azul
+ARG_Ellis;Ellis;G;1;1;1;1;1;ARG_Ellis.jpg;
