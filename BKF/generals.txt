@@ -1,7 +1,7 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-BKF_Aboubacar_Sangoule_Lamizana;Aboubacar Sangoulé Lamizana;FM;1;1;1;1;1;BKF_Aboubacar_Sangoule_Lamizana.jpg;
-BKF_Jean_Baptiste_Boukary_Lingani;Jean-Baptiste Boukary Lingani;FM;1;1;1;1;1;BKF_Jean_Baptiste_Boukary_Lingani.jpg;
-BKF_Gerard_Kango_Ouedraogo;Gérard Kango Ouédraogo;G;1;1;1;1;1;BKF_Gerard_Kango_Ouedraogo.jpg;
-BKF_Jean_Baptiste_Ouedraogo;Jean-Baptiste Ouédraogo;G;1;1;1;1;1;BKF_Jean_Baptiste_Ouedraogo.jpg;
-BKF_Saye_Zerbo;Saye Zerbo;G;1;1;1;1;1;BKF_Saye_Zerbo.jpg;
-BKF_Yaoua_Marcel_Tamini;Yaoua Marcel Tamini;G;1;1;1;1;1;BKF_Yaoua_Marcel_Tamini.jpg;
+BKF_Yennenga;Yennenga;FM;1;1;1;1;1;BKF_Yennenga.jpg;
+BKF_Malika;Malika;FM;1;1;1;1;1;BKF_Malika.jpg;
+BKF_Iyanu;Iyanu;G;1;1;1;1;1;BKF_Iyanu.jpg;
+BKF_Karaba;Karaba;G;1;1;1;1;1;BKF_Karaba.jpg;
+BKF_Sade;Sade;G;1;1;1;1;1;BKF_Sade.jpg;
+BKF_Aya;Aya;G;1;1;1;1;1;BKF_Aya.jpg;
