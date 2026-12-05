@@ -1,0 +1,11 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+MAN_katakura_tadashi;Katakura Tadashi;FM;4;4;2;3;3;MAN_katakura_tadashi.jpg;Old Guard|Infantry Leader
+MAN_matsumura_tomokatsu;Matsumura Tomokatsu;FM;3;3;2;3;1;MAN_matsumura_tomokatsu.jpg;Old Guard|Cautious
+MAN_jengjuurjab;Jengjuurjab;G;3;3;1;2;2;MAN_jengjuurjab.jpg;Cavalry Officer|Cavalry Leader|Cavalry Expert|Career Officer|Skilled Staffer
+MAN_kamata_senichi;Kamata Senichi;G;3;2;2;2;3;MAN_kamata_senichi.jpg;Engineer
+MAN_sejima_ryuzo;Sejima Ryūzō;G;3;2;3;3;1;MAN_sejima_ryuzo.jpg;Politically Connected|Skilled Staffer
+MAN_akatsuka_toshichi;Akatsuka Toshichi;G;2;2;1;2;2;;Cautious|Career Officer
+MAN_inomata_jinya;Inomata Jinya;G;2;2;1;2;1;MAN_inomata_jinya.jpg;Politically Connected|Trickster
+MAN_shii_masatsugu;Shii Masatsugu;G;2;1;2;2;1;MAN_shii_masatsugu.jpg;Infantry Leader
+MAN_fukasaku_seijiro;Fukasaku Seijiro;G;1;1;2;2;1;MAN_fukasaku_seijiro.jpg;Reckless
+MAN_tsuchiya_yoshio;Tsuchiya Yoshio;G;1;1;2;1;1;MAN_tsuchiya_yoshio.jpg;Engineer

@@ -1,0 +1,3 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+MNT_Pavle_Urisic;Pavle Djurišić;G;2;1;2;1;1;MNT_Pavle_Urisic.jpg;
+MNT_Zaharije_Ostojic;Zaharije Ostojic;G;1;1;3;2;1;MNT_Zaharije_Ostojic.jpg;
