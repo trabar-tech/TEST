@@ -1,0 +1,125 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SAB_Georgy_Zhukov;Georgy Zhukov;FM;5;5;2;4;5;SAB_Georgy_Zhukov.jpg;Offensive Doctrine|Armor Officer|Media Personality|War Hero
+SAB_Mikhail_Tukhachevsky;Mikhail Tukhachevsky;FM;5;5;3;4;4;SAB_Mikhail_Tukhachevsky.jpg;Offensive Doctrine|Career Officer|Panzer Leader|Reckless|Aggressive Assaulter
+SAB_Aleksandr_Vasilevsky;Aleksandr Vasilevsky;FM;4;3;3;4;3;SAB_Aleksandr_Vasilevsky.jpg;War Hero|Brilliant Strategist|Charismatic|Organizer
+SAB_Alexander_Novikov;Alexander Novikov;FM;4;4;3;3;3;SAB_Alexander_Novikov.jpg;War Hero|Brilliant Strategist|Organization First|Skilled Staffer
+SAB_Ivan_Chernyakhovsky;Ivan Chernyakhovsky;FM;4;4;4;3;3;SAB_Ivan_Chernyakhovsky.jpg;Charismatic|Trickster|Armor Officer|Panzer Leader|Panzer Expert
+SAB_Ivan_Konev;Ivan Konev;FM;4;4;3;2;5;SAB_Ivan_Konev.jpg;Security Minister|Brilliant Strategist|Aggressive Assaulter|Career Officer|Panzer Leader
+SAB_Konstantin_Rokossovsky;Konstantin Rokossovsky;FM;4;3;3;4;3;SAB_Konstantin_Rokossovsky.jpg;Cautious|Armor Officer|Organizer|Brilliant Strategist|Charismatic
+SAB_Sergey_Bunyachenko;Sergey Bunyachenko;FM;4;4;2;4;3;SAB_Sergey_Bunyachenko.jpg;Offensive Doctrine|Brilliant Strategist|Aggressive Assaulter
+SAB_Alexander_Yegorov;Alexander Yegorov;FM;3;3;2;2;3;SAB_Alexander_Yegorov.jpg;Old Guard|Charismatic|Career Officer|Winter Specialist
+SAB_Andrey_Vlasov;Andrey Vlasov;FM;3;3;2;3;2;SAB_Andrey_Vlasov.jpg;Offensive Doctrine|Inflexible Strategist|Politically Connected
+SAB_Ilya_Baldinov;Ilya Baldinov;FM;3;3;2;3;2;SAB_Ilya_Baldinov.jpg;Career Officer|War Hero|Infantry Leader|Charismatic
+SAB_Ivan_Maslennikov;Ivan Maslennikov;FM;3;1;2;3;4;SAB_Ivan_Maslennikov.jpg;Inflexible Strategist|Defensive Doctrine|Infantry Officer
+SAB_Matvey_Shaposhnikov;Matvey Shaposhnikov;FM;3;1;4;3;2;SAB_Matvey_Shaposhnikov.jpg;War Hero|Inflexible Strategist|Armor Officer|Unyielding Defender|Panzer Leader
+SAB_Rodion_Malinovsky;Rodion Malinovsky;FM;3;3;1;4;2;SAB_Rodion_Malinovsky.jpg;Brilliant Strategist|Offensive Doctrine|Organizer
+SAB_Valentin_Varennikov;Valentin Varennikov;FM;3;3;2;2;3;SAB_Valentin_Varennikov.jpg;Charismatic|Offensive Doctrine
+SAB_Mikhail_Kalashnikov;Mikhail Kalashnikov;FM;2;1;1;2;3;SAB_Mikhail_Kalashnikov.jpg;Politically Connected|Media Personality|Organization First|Engineer
+SAB_Nikolai_Andreev;Nikolai Andreev;FM;2;2;1;3;1;SAB_Nikolai_Andreev.jpg;Cautious|Infantry Leader|Winter Specialist
+SAB_Alexander_Altunin;Alexander Altunin;G;4;2;3;3;5;SAB_Alexander_Altunin.jpg;Inflexible Strategist|Career Officer|Winter Specialist
+SAB_Dmitry_Yazov;Dmitry Yazov;G;4;3;4;4;2;SAB_Dmitry_Yazov.jpg;Politically Connected|Winter Specialist|Trickster
+SAB_Hadji_Umar_Mamsurov;Hadji-Umar Mamsurov;G;4;2;3;4;4;SAB_Hadji_Umar_Mamsurov.jpg;War Hero|Mountaineer
+SAB_Sergey_Akhromeyev;Sergey Akhromeyev;G;4;3;4;3;2;SAB_Sergey_Akhromeyev.jpg;Infantry Officer|Cautious|Career Officer|Infantry Leader|Ambusher
+SAB_Aleksandr_Sakharovsky;Aleksandr Sakharovsky;G;3;1;2;4;3;SAB_Aleksandr_Sakharovsky.jpg;Cautious|Urban Assault Specialist
+SAB_Aleksandra_Samusenko;Aleksandra Samusenko;G;3;2;1;4;3;SAB_Aleksandra_Samusenko.jpg;Media Personality|Panzer Leader|Winter Specialist
+SAB_Aleksey_Zhadov;Aleksey Zhadov;G;3;3;3;2;2;SAB_Aleksey_Zhadov.jpg;Cavalry Officer|Cavalry Leader
+SAB_Alexander_Tevchenkov;Alexander Tevchenkov;G;3;3;1;2;4;SAB_Alexander_Tevchenkov.jpg;Panzer Leader|Armor Officer|Inflexible Strategist
+SAB_Alexey_Nestrenko;Alexey Nestrenko;G;3;3;1;4;2;SAB_Alexey_Nestrenko.jpg;Career Officer|Bearer of Artillery|Organizer
+SAB_Alexey_Proshlyakov;Alexey Proshlyakov;G;3;1;3;4;2;SAB_Alexey_Proshlyakov.jpg;Cautious|Engineer
+SAB_Arkady_Apollonov;Arkady Apollonov;G;3;2;3;2;3;SAB_Arkady_Apollonov.jpg;Bearer of Artillery|Engineer|Cautious
+SAB_Artyom_Sergeyev;Artyom Sergeyev;G;3;3;2;2;3;SAB_Artyom_Sergeyev.jpg;Infantry Leader|Career Officer|Skilled Staffer|Mountaineer
+SAB_Boris_Krylov;Boris Krylov;G;3;3;2;3;2;SAB_Boris_Krylov.jpg;Armor Officer|Panzer Leader
+SAB_Boris_Steklyar;Boris Steklyar;G;3;3;1;4;2;SAB_Boris_Steklyar.jpg;Career Officer|Urban Assault Specialist|Trickster
+SAB_Evgeny_Savintsev;Evgeny Savintsev;G;3;4;1;2;3;SAB_Evgeny_Savintsev.jpg;Brilliant Strategist|Commando
+SAB_Genrikh_Lyushkov;Genrikh Lyushkov;G;3;3;2;3;2;SAB_Genrikh_Lyushkov.jpg;Politically Connected|Harsh Leader
+SAB_Iona_Yakir;Iona Yakir;G;3;3;1;3;2;SAB_Iona_Yakir.jpg;Brilliant Strategist|Cavalry Leader|Combined Arms Expert|Armor Officer
+SAB_Ivan_Bagramyan;Ivan Bagramyan;G;3;3;2;3;2;SAB_Ivan_Bagramyan.jpg;War Hero|Career Officer|Skilled Staffer
+SAB_Ivan_Banov;Ivan Banov;G;3;4;1;3;2;SAB_Ivan_Banov.jpg;Reckless|Winter Specialist
+SAB_Ivan_Fedyuninsky;Ivan Fedyuninsky;G;3;4;2;2;2;SAB_Ivan_Fedyuninsky.jpg;Infantry Leader|Career Officer|War Hero|Urban Assault Specialist
+SAB_Ivan_Korolkov;Ivan Korolkov;G;3;3;3;2;2;SAB_Ivan_Korolkov.jpg;War Hero|Media Personality|Commando
+SAB_Ivan_Yakovlev;Ivan Yakovlev;G;3;3;2;3;2;SAB_Ivan_Yakovlev.jpg;Bearer of Artillery|Winter Specialist|Hill Fighter|Adaptable
+SAB_Ivan_Yakubovsky;Ivan Yakubovsky;G;3;3;3;2;2;SAB_Ivan_Yakubovsky.jpg;War Hero|Panzer Leader|Career Officer|Panzer Expert|Armor Officer
+SAB_Izrail_Levin;Izrail Levin;G;3;3;3;2;2;SAB_Izrail_Levin.jpg;Infantry Leader|Career Officer|Infantry Officer
+SAB_Kuzma_Galitsky;Kuzma Galitsky;G;3;3;3;2;2;SAB_Kuzma_Galitsky.jpg;Infantry Officer|Infantry Leader
+SAB_Ludvig_Svoboda;Ludvig Svoboda;G;3;3;2;3;2;SAB_Ludvig_Svoboda.jpg;Brilliant Strategist|Politically Connected|Trickster
+SAB_Mikhail_Evseev;Mikhail Evseev;G;3;2;2;3;3;SAB_Mikhail_Evseev.jpg;Career Officer|Infantry Leader|Ambusher
+SAB_Mikhail_Markheev;Mikhail Markheev;G;3;4;1;3;2;SAB_Mikhail_Markheev.jpg;Career Officer|Armor Officer|Engineer|Panzer Leader
+SAB_Mikhail_Prudnikov;Mikhail Prudnikov;G;3;2;2;3;3;SAB_Mikhail_Prudnikov.jpg;Career Officer|Trickster|Ranger|Improvisation Expert
+SAB_Nestor_Kozin;Nestor Kozin;G;3;4;2;3;1;SAB_Nestor_Kozin.jpg;War Hero|Infantry Leader|Infantry Expert
+SAB_Nikolai_Averin;Nikolai Averin;G;3;3;3;2;2;SAB_Nikolai_Averin.jpg;Panzer Leader|Bearer of Artillery|Trickster
+SAB_Nikolai_Batyuk;Nikolai Batyuk;G;3;3;2;2;3;SAB_Nikolai_Batyuk.jpg;War Hero|Urban Assault Specialist|Winter Specialist
+SAB_Nikolay_Gabov;Nikolay Gabov;G;3;3;2;2;3;SAB_Nikolay_Gabov.jpg;Engineer|Fortress Buster|Trickster
+SAB_Nikolay_Nikitin;Nikolay Nikitin;G;3;2;1;4;3;SAB_Nikolay_Nikitin.jpg;Reckless|Commando|Trickster|Winter Specialist|Improvisation Expert
+SAB_Nikolay_Ogarkov;Nikolay Ogarkov;G;3;3;2;3;2;SAB_Nikolay_Ogarkov.jpg;Reckless|Harsh Leader|Brilliant Strategist
+SAB_Nikolay_Oplesnin;Nikolay Oplesnin;G;3;2;3;3;2;SAB_Nikolay_Oplesnin.jpg;Skilled Staffer|Urban Assault Specialist
+SAB_Oleg_Losik;Oleg Losik;G;3;2;3;2;3;SAB_Oleg_Losik.jpg;Organizer|Armor Officer|Panzer Leader
+SAB_Pavel_Batov;Pavel Batov;G;3;2;4;2;2;SAB_Pavel_Batov.jpg;Cautious|Infantry Officer|Brilliant Strategist
+SAB_Pavel_Kuleshov;Pavel Kuleshov;G;3;2;2;4;2;SAB_Pavel_Kuleshov.jpg;Organizer|Bearer of Artillery
+SAB_Pavel_Shiryaev;Pavel Shiryaev;G;3;2;4;2;2;SAB_Pavel_Shiryaev.jpg;Career Officer|Infantry Officer|Infantry Leader
+SAB_Pyotr_Nikolaevich_Lashchenko;Pyotr Lashchenko;G;3;3;3;2;2;SAB_Pyotr_Nikolaevich_Lashchenko.jpg;Panzer Leader|Cautious|Armor Officer
+SAB_Sergey_Sokolov;Sergey Sokolov;G;3;2;3;2;3;SAB_Sergey_Sokolov.jpg;Media Personality|Infantry Leader|Career Officer
+SAB_Vasily_Chuikov;Vasily Chuikov;G;3;2;3;2;3;SAB_Vasily_Chuikov.jpg;Panzer Leader|Career Officer|Brilliant Strategist|Trickster|Improvisation Expert|Ranger
+SAB_Vasily_Kuznetsov;Vasily Kuznetsov;G;3;3;2;2;3;SAB_Vasily_Kuznetsov.jpg;Media Personality|Infantry Leader|Career Officer
+SAB_Viktor_Kharchenko;Viktor Kharchenko;G;3;1;4;2;3;SAB_Viktor_Kharchenko.jpg;War Hero|Engineer
+SAB_Viktor_Kulikov;Viktor Kulikov;G;3;2;2;3;3;SAB_Viktor_Kulikov.jpg;Infantry Leader|Cautious
+SAB_Yakov_Kreizer;Yakov Kreizer;G;3;2;3;2;3;SAB_Yakov_Kreizer.jpg;Cautious|Infantry Officer|Inflexible Strategist
+SAB_Yakov_Pokus;Yakov Pokus;G;3;3;3;2;2;SAB_Yakov_Pokus.jpg;Career Officer|Winter Specialist
+SAB_Yuriy_Drozdov;Yuriy Drozdov;G;3;1;4;2;3;SAB_Yuriy_Drozdov.jpg;Inflexible Strategist|Commando|Organizer
+SAB_Yuriy_Krylov;Yuriy Krylov;G;3;3;2;2;3;SAB_Yuriy_Krylov.jpg;Politically Connected|Career Officer|Winter Specialist|Engineer
+SAB_Alexander_Kazartsev;Alexander Kazartsev;G;2;2;1;2;2;SAB_Alexander_Kazartsev.jpg;Old Guard|Cavalry Officer|Cavalry Leader
+SAB_Alexander_Lazarenko;Alexander Lazarenko;G;2;3;1;1;2;SAB_Alexander_Lazarenko.jpg;Infantry Officer|Trickster
+SAB_Alexander_Prokhanov;Alexander Prokhanov;G;2;2;2;1;2;SAB_Alexander_Prokhanov.jpg;Politically Connected|Harsh Leader|Urban Assault Specialist
+SAB_Alexander_Rodimtsev;Alexander Rodimtsev;G;2;1;3;2;1;SAB_Alexander_Rodimtsev.jpg;War Hero|Infantry Leader
+SAB_Alexander_Scherbakov;Alexander Scherbakov;G;2;1;2;2;2;SAB_Alexander_Scherbakov.jpg;Trickster|Career Officer
+SAB_Alexander_Shevtsov;Alexander Shevtsov;G;2;1;2;2;2;SAB_Alexander_Shevtsov.jpg;Old Guard|Cautious|Skilled Staffer
+SAB_Alexander_Yegorovsky;Alexander Yegorovsky;G;2;1;3;1;2;SAB_Alexander_Yegorovsky.jpg;Armor Officer
+SAB_Alexei_Radzievsky;Alexei Radzievsky;G;2;3;1;2;1;SAB_Alexei_Radzievsky.jpg;Armor Officer|Organizer
+SAB_Alexey_Pesterev;Alexey Pesterev;G;2;2;2;2;1;SAB_Alexey_Pesterev.jpg;Brilliant Strategist|Engineer
+SAB_Andrey_Belov;Andrey Belov;G;2;3;2;1;2;SAB_Andrey_Belov.jpg;Infantry Leader|Urban Assault Specialist
+SAB_Badma_Zhabon;Badma Zhabon;G;2;1;3;1;2;SAB_Badma_Zhabon.jpg;Career Officer|Cautious|Winter Specialist
+SAB_Boris_Slutsky;Boris Slutsky;G;2;3;1;2;1;SAB_Boris_Slutsky.jpg;Inflexible Strategist|Reckless|Trickster
+SAB_Dmitry_Glinka;Dmitry Glinka;G;2;2;1;2;2;SAB_Dmitry_Glinka.jpg;Politically Connected|Engineer|Scavenger
+SAB_Dmitry_Lelyushenko;Dmitry Lelyushenko;G;2;2;1;2;2;SAB_Dmitry_Lelyushenko.jpg;Media Personality|Armor Officer
+SAB_Dmitry_Tokarev;Dmitry Tokarev;G;2;3;2;1;1;SAB_Dmitry_Tokarev.jpg;Reckless
+SAB_Dmitry_Ustinov;Dmitry Ustinov;G;2;1;1;2;2;SAB_Dmitry_Ustinov.jpg;Politically Connected|Skilled Staffer|Expert Delegator|Logistics Wizard|Organizer
+SAB_Evgeny_Gurevich;Evgeny Gurevich;G;2;1;3;1;2;SAB_Evgeny_Gurevich.jpg;Reckless|Politically Connected|Organizer
+SAB_Georgy_Langemak;Georgy Langemak;G;2;1;3;2;1;SAB_Georgy_Langemak.jpg;Politically Connected|Engineer|Fortress Buster
+SAB_Grigory_Boyarinov;Grigory Boyarinov;G;2;2;1;2;2;SAB_Grigory_Boyarinov.jpg;Reckless|Infantry Leader
+SAB_Grigory_Shtern;Grigory Shtern;G;2;2;2;1;2;SAB_Grigory_Shtern.jpg;Old Guard|Infantry Leader
+SAB_Gurgen_Aseryants;Gurgen Aseryants;G;2;2;1;1;3;SAB_Gurgen_Aseryants.jpg;Infantry Leader|Winter Specialist
+SAB_Gurzhap_Ochirov;Gurzhap Ochirov;G;2;1;3;2;1;SAB_Gurzhap_Ochirov.jpg;War Hero|Winter Specialist
+SAB_Ivan_Tarasov;Ivan Tarasov;G;2;3;1;2;1;SAB_Ivan_Tarasov.jpg;Media Personality|Urban Assault Specialist
+SAB_Konstantin_Pastanogov;Konstantin Pastanogov;G;2;2;1;1;3;SAB_Konstantin_Pastanogov.jpg;Harsh Leader|Hill Fighter
+SAB_Lazar_Semyonov;Lazar Semyonov;G;2;2;1;3;1;SAB_Lazar_Semyonov.jpg;War Hero|Infantry Leader
+SAB_Lev_Gitman;Lev Gitman;G;2;2;1;3;1;SAB_Lev_Gitman.jpg;Reckless|Trickster
+SAB_Matvei_Batrakov;Matvei Batrakov;G;2;3;2;1;1;SAB_Matvei_Batrakov.jpg;Infantry Officer|Hill Fighter|Mountaineer|Adaptable
+SAB_Mikhail_Baganov;Mikhail Baganov;G;2;1;3;2;1;SAB_Mikhail_Baganov.jpg;Cautious|Infantry Officer|Winter Specialist
+SAB_Mikhail_Maltsev;Mikhail Maltsev;G;2;2;2;1;2;SAB_Mikhail_Maltsev.jpg;Trickster|Improvisation Expert
+SAB_Musa_Calil;Musa Cälil;G;2;2;1;2;2;SAB_Musa_Calil.jpg;Trickster|Guerrilla Fighter
+SAB_Namsaray_Badmazhabe;Namsaray Badmazhabe;G;2;2;1;2;2;SAB_Namsaray_Badmazhabe.jpg;Career Officer|Commando
+SAB_Nikolai_Masalov;Nikolai Masalov;G;2;3;2;1;1;SAB_Nikolai_Masalov.jpg;Reckless|Infantry Officer|Trickster
+SAB_Nikolay_Dushin;Nikolay Dushin;G;2;1;3;2;1;SAB_Nikolay_Dushin.jpg;Cautious
+SAB_Nikolay_Skomorokhov;Nikolay Skomorokhov;G;2;1;1;2;3;SAB_Nikolay_Skomorokhov.jpg;Politically Connected|Infantry Leader|Ambusher
+SAB_Nikolay_Vatutin;Nikolay Vatutin;G;2;3;1;1;2;SAB_Nikolay_Vatutin.jpg;Reckless|Trickster
+SAB_Pavel_Poluboyarov;Pavel Poluboyarov;G;2;2;2;2;4;SAB_Pavel_Poluboyarov.jpg;Infantry Leader|Career Officer|Skilled Staffer|Winter Specialist
+SAB_Pavel_Rotmistrov;Pavel Rotmistrov;G;2;2;1;1;3;SAB_Pavel_Rotmistrov.jpg;Armor Officer|Panzer Leader
+SAB_Pyotr_Gavrilov;Pyotr Gavrilov;G;2;2;1;3;1;SAB_Pyotr_Gavrilov.jpg;Armor Officer|Engineer|Fortress Buster
+SAB_Pyotr_Kruglov;Pyotr Kruglov;G;2;1;3;1;2;SAB_Pyotr_Kruglov.jpg;Cautious|Bearer of Artillery|Infantry Leader
+SAB_Temirey_Kazakov;Temirey Kazakov;G;2;1;3;1;2;SAB_Temirey_Kazakov.jpg;Cautious|Organizer
+SAB_Valery_Polunovsky;Valery Polunovsky;G;2;3;1;1;2;SAB_Valery_Polunovsky.jpg;War Hero|Engineer|Reckless
+SAB_Vasily_Boyarshinov;Vasily Boyarshinov;G;2;3;2;1;1;SAB_Vasily_Boyarshinov.jpg;Cautious|Mountaineer|Hill Fighter|Adaptable
+SAB_Vasily_Kazakov;Vasily Kazakov;G;2;1;3;1;2;SAB_Vasily_Kazakov.jpg;Bearer of Artillery
+SAB_Vasily_Margelov;Vasily Margelov;G;2;1;1;3;2;SAB_Vasily_Margelov.jpg;War Hero|Trickster|Commando
+SAB_Vasily_Petrov;Vasily Petrov;G;2;2;2;1;2;SAB_Vasily_Petrov.jpg;Career Officer|Winter Specialist
+SAB_Vasily_Zaytsev;Vasily Zaytsev;G;2;1;1;3;2;SAB_Vasily_Zaytsev.jpg;War Hero|Trickster|Improvisation Expert
+SAB_Viktor_Lobanov;Viktor Lobanov;G;2;1;3;2;1;SAB_Viktor_Lobanov.jpg;Engineer|Cautious
+SAB_Viktor_Medvedev;Viktor Medvedev;G;2;3;1;1;2;SAB_Viktor_Medvedev.jpg;Reckless|Invader
+SAB_Vladilen_Furman;Vladilen Furman;G;2;2;2;2;1;SAB_Vladilen_Furman.jpg;Reckless|Media Personality|Winter Specialist|Hill Fighter|Adaptable
+SAB_Yakov_Bronin_Liechtenstein;Yakov Bronin-Liechtenstein;G;2;3;1;1;2;SAB_Yakov_Bronin_Liechtenstein.jpg;Harsh Leader|Infantry Officer|Organizer
+SAB_Alexander_Baluashvili;Alexander Baluashvili;G;1;1;1;1;1;SAB_Alexander_Baluashvili.jpg;Politically Connected
+SAB_Avgustin_Vernikovsky;Avgustin Vernikovsky;G;1;1;1;1;1;SAB_Avgustin_Vernikovsky.jpg;Politically Connected
+SAB_Dmitry_Panin;Dmitry Panin;G;1;1;1;1;1;SAB_Dmitry_Panin.jpg;Politically Connected
+SAB_Felix_Serebrov;Felix Serebrov;G;1;1;1;1;1;SAB_Felix_Serebrov.jpg;Politically Connected
+SAB_Fritz_Schmenkel;Fritz Schmenkel;G;1;1;1;1;1;SAB_Fritz_Schmenkel.jpg;Politically Connected|Winter Specialist
+SAB_Mikhail_Titov;Mikhail Titov;G;1;1;1;1;1;SAB_Mikhail_Titov.jpg;Politically Connected|Urban Assault Specialist
+SAB_Vladimir_Bushin;Vladimir Bushin;G;1;1;1;1;1;SAB_Vladimir_Bushin.jpg;Politically Connected|Urban Assault Specialist
