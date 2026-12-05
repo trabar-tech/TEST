@@ -178,3 +178,22 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 |---|---|---|---|---|---|
 | Ibrahim ibn 'Umaru | `AYR/AYR_Scheherazade.jpg` | Scheherazade | Magi | [Image source](https://www.zerochan.net/Scheherazade+(Magi)) | Desert fantasy; not specifically Nigerien |
 | Incha El-Moctar | `AYR/AYR_Yamraiha.jpg` | Yamraiha | Magi | [Image source](https://www.animecharactersdatabase.com/characters.php?id=47224) | Desert fantasy; not specifically Nigerien |
+
+## BKF — Haute-Volta
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Aboubacar Sangoulé Lamizana | `BKF/BKF_Yennenga.jpg` | Yennenga | Legend of Yennenga | [Image source](https://gnews24.news.blog/2021/01/24/yennengadagomba-warrior-princess-whose-son-founded-mossi-kingdom-in-west-africa/) | Mossi founding legend; historical illustration rather than anime |
+| Jean-Baptiste Boukary Lingani | `BKF/BKF_Malika.jpg` | Malika | Malika: Warrior Queen | [Image source](https://shockng.com/adesua-etomi-wellington-voices-malika-in-animated-adaptation-of-roye-okupes-graphic-novel/) | Nigerian-created West African fantasy; not Burkinabè |
+| Gérard Kango Ouédraogo | `BKF/BKF_Iyanu.jpg` | Iyanu | Iyanu | [Image source](https://www.animationmagazine.net/2024/10/cartoon-network-max-debut-iyanu-trailer-at-nycc/) | Yoruba-inspired Nigerian fantasy; not Burkinabè |
+| Jean-Baptiste Ouédraogo | `BKF/BKF_Karaba.jpg` | Karaba | Kirikou | Image source not retained | West African-inspired animated film; not specifically Burkinabè |
+| Saye Zerbo | `BKF/BKF_Sade.jpg` | Sade | The Secret Princess | [Image source](https://www.moviepressreleases.com/article/404583771-sade-stars-in-award-winning-amazon-movie-titled-the-secret-princess) | Nigerian animation; not Burkinabè |
+| Yaoua Marcel Tamini | `BKF/BKF_Aya.jpg` | Aya | Aya of Yop City | [Image source](https://www.allocine.fr/film/fichefilm_gen_cfilm=194895.html) | Ivorian animated film; poster crop, not Burkinabè |
+
+## BRD — Burundi
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Michel Micombero | `BRD/BRD_Temwe.jpg` | Temwe | Supa Team 4 | [Image source](https://cartoongoodies.com/png_images/supa-team-4-temwe-png-image/) | Zambian-set 3D animation; not Burundian |
+| Alexis Nimubona | `BRD/BRD_Komana_Mwiinga.jpg` | Komana Mwiinga | Supa Team 4 | [Image source](https://cartoongoodies.com/png_images/supa-team-4-komana-mwiinga-png-image/) | Zambian-set 3D animation; not Burundian |
+| Thomas Ndabemeye | `BRD/BRD_Zee.jpg` | Zee | Supa Team 4 | [Image source](https://cartoongoodies.com/character/supa-team-4/) | Zambian-set 3D animation; not Burundian |
