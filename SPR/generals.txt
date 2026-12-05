@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SPR_Jose_Miguel_Vega;José Miguel Vega Rodríguez;FM;3;2;3;2;1;SPR_Jose_Miguel_Vega.jpg;Politically Connected|Special Forces Leader
+SPR_Jose_Saenz_Tejada;José María Sáenz de Tejada;G;3;2;2;2;2;SPR_Jose_Saenz_Tejada.jpg;
+SPR_Jose_Rodrigo;José Rodrigo Rodrigo;G;3;2;1;3;1;SPR_Jose_Rodrigo.jpg;Infantry Officer
+SPR_Francisco_Sintes;Francisco Sintes Obrador;G;2;2;2;1;1;SPR_Francisco_Sintes.jpg;Bearer of Artillery
+SPR_Guillermo_Quintana;Guillermo Quintana Lacaci;G;2;1;3;3;1;SPR_Guillermo_Quintana.jpg;Infantry Officer
+SPR_Luis_Pinilla;Luis Pinilla Soliveres;G;2;1;1;2;2;SPR_Luis_Pinilla.jpg;Infantry Officer

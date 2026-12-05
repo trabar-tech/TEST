@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+HAC_Jacques_Stephen_Alexis;Jacques-Stephen Alexis;FM;2;2;3;2;2;HAC_Jacques_Stephen_Alexis.jpg;Organization First|Media Personality|Anti-Fascist
+HAI_Fred_Baptiste;Fred Baptiste;G;2;2;1;2;2;HAI_Fred_Baptiste.jpg;Media Personality|Commando|Reckless|Anti-Fascist
+HAI_Gerald_Brisson;Gérald Brisson;G;2;1;1;2;1;HAI_Gerald_Brisson.jpg;Cautious|Anti-Fascist

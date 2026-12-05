@@ -1,0 +1,17 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+IEA_Amadeo_di_Savoia_Aosta;Amadeo di Savoia Aosta;FM;4;2;3;2;1;IEA_Amadeo_di_Savoia_Aosta.jpg;War Hero|Media Personality|Old Guard
+IEA_Amedeo_Guillet;Amedeo Guillet;FM;4;3;4;2;2;IEA_Amedeo_Guillet.jpg;Charismatic|War Hero|Adaptable
+IEA_Domenico_Mondelli;Domenico Mondelli;G;3;2;3;2;1;IEA_Domenico_Mondelli.jpg;
+IEA_Orlando_Lorenzini;Orlando Lorenzini;G;3;2;2;1;1;IEA_Orlando_Lorenzini.jpg;Old Guard
+IEA_Saverio_Maraventano;Saverio Maraventano;G;3;2;2;3;1;IEA_Saverio_Maraventano.jpg;
+IEA_Alfredo_Arnera;Alfredo Arnera;G;2;2;2;1;3;IEA_Alfredo_Arnera.jpg;Old Guard
+IEA_Angelo_Bastiani;Angelo Bastiani;G;2;2;3;2;1;IEA_Angelo_Bastiani.jpg;
+IEA_Daud_Abdulle_Hersi;Daud Abdulle Hersi;G;2;1;1;2;2;IEA_Daud_Abdulle_Hersi.jpg;
+IEA_Elio_Antenucci;Elio Antenucci;G;2;1;2;2;1;IEA_Elio_Antenucci.jpg;
+IEA_Enrico_Anzilotti;Enrico Anzilotti;G;2;3;2;2;1;IEA_Enrico_Anzilotti.jpg;
+IEA_Mohammed_Siad_Barre;Mohammed Siad Barre;G;2;2;2;3;2;IEA_Mohammed_Siad_Barre.jpg;Politically Connected|Inflexible Strategist
+IEA_Camillo_Bechis;Camillo Bechis;G;1;2;2;1;3;IEA_Camillo_Bechis.jpg;Old Guard
+IEA_Hamid_Idris_Awate;Hamid Idris Awate;G;1;2;2;2;2;IEA_Hamid_Idris_Awate.jpg;
+IEA_Ibrahim_Ali;Ibrahim Ali;G;1;1;3;2;1;IEA_Ibrahim_Ali.jpg;
+IEA_Ibrahim_Mohammed_Farag;Ibrahim Mohammed Farag;G;1;1;2;3;1;IEA_Ibrahim_Mohammed_Farag.jpg;
+IEA_Mohamed_Abshirt_Muse;Mohamed Abshirt Muse;G;1;2;2;3;1;IEA_Mohamed_Abshirt_Muse.jpg;

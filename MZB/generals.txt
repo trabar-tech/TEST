@@ -1,0 +1,2 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+MZB_USA_William_Westmoreland;William Westmoreland;FM;4;4;3;4;4;MZB_USA_William_Westmoreland.jpg;Offensive Doctrine|Organizer|Fast Planner|Aggressive Assaulter

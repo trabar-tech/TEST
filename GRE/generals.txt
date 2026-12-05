@@ -1,0 +1,10 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+GRE_Phaedon_Gizikis;Phaedon Gizikis;FM;3;2;3;3;2;GRE_Phaedon_Gizikis.jpg;Politically Connected
+GRE_Georgios_Papadopoulos;Georgios Papadopoulos;G;3;2;2;3;3;GRE_Georgios_Papadopoulos.jpg;
+GRE_Nikolaos_Bourantas;Nikolaos Bourantas;G;3;2;2;4;2;GRE_Nikolaos_Bourantas.jpg;Organizer|Irregulars Officer
+GRE_Georgios_Poulos;Georgios Poulos;G;2;2;1;2;1;GRE_Georgios_Poulos.jpg;Cavalry Leader|Reckless|Harsh Leader|Irregulars Officer
+GRE_Panos_Katsareas;Panos Katsareas;G;2;2;1;1;2;GRE_Panos_Katsareas.jpg;
+GRE_Antonios_Dagoulas;Antonios Dagoulas;G;1;1;1;1;1;GRE_Antonios_Dagoulas.jpg;Harsh Leader|Bande Leader|Irregulars Officer
+GRE_Grigoris_Sourlas;Grigoris Sourlas;G;1;1;1;1;1;GRE_Grigoris_Sourlas.jpg;Hill Fighter|Harsh Leader|Bande Leader|Irregulars Officer
+GRE_Takis_Makedonas;Takis Makedonas;G;1;1;1;1;1;GRE_Takis_Makedonas.jpg;Bande Leader|Trickster|Irregulars Officer
+GRE_Xenofon_Giosmas;Xenofon Giosmas;G;1;2;1;1;1;GRE_Xenofon_Giosmas.jpg;Bande Leader|Irregulars Officer

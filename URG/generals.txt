@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+URG_Omar_Porciuncula;Omar Porciúncula;FM;3;4;5;2;2;URG_Omar_Porciuncula.jpg;Media Personality|Politically Connected|Fast Planner
+URG_Enrique_Magnani;Enrique Magnani;G;3;2;2;3;2;URG_Enrique_Magnani.jpg;Old Guard|Career Officer
+URG_Gilberto_Pereira;Gilberto Pereira;G;3;3;3;2;2;URG_Gilberto_Pereira.jpg;Career Officer|Infantry Leader
+URG_Hugo_Tiribocchi;Hugo Tiribocchi;G;2;2;3;2;2;URG_Hugo_Tiribocchi.jpg;Cautious|Infantry Officer
+URG_Santiago_Pomoli;Santiago Pomoli;G;2;2;3;3;2;URG_Santiago_Pomoli.jpg;Politically Connected|Organizer

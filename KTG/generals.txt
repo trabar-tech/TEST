@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+KTG_Jean_Schramme;Jean Schramme;FM;3;3;2;3;2;KTG_Jean_Schramme.jpg;
+KTG_Alistair_Wicks;Alistair Wicks;G;3;3;2;2;3;KTG_Alistair_Wicks.jpg;
+KTG_Guy_Weber;Guy Weber;G;2;2;2;1;2;KTG_Guy_Weber.jpg;

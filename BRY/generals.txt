@@ -1,0 +1,9 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BRY_Ilya_Baldinov;Ilya Baldinov;FM;3;3;2;3;2;BRY_Ilya_Baldinov.jpg;Career Officer|War Hero|Infantry Leader|Charismatic
+BRY_Mikhail_Markheev;Mikhail Markheev;G;3;4;1;3;2;BRY_Mikhail_Markheev.jpg;Career Officer|Armor Officer|Engineer|Panzer Leader
+BRY_Badma_Zhabon;Badma Zhabon;G;2;1;3;1;2;BRY_Badma_Zhabon.jpg;Career Officer|Cautious|Winter Specialist
+BRY_Boris_Slutsky;Boris Slutsky;G;2;3;1;2;1;BRY_Boris_Slutsky.jpg;Inflexible Strategist|Reckless|Trickster
+BRY_Evgeny_Gurevich;Evgeny Gurevich;G;2;1;3;1;2;BRY_Evgeny_Gurevich.jpg;Reckless|Politically Connected|Organizer
+BRY_Gurzhap_Ochirov;Gurzhap Ochirov;G;2;1;3;2;1;BRY_Gurzhap_Ochirov.jpg;War Hero|Winter Specialist
+BRY_Namsaray_Badmazhabe;Namsaray Badmazhabe;G;2;2;1;2;2;BRY_Namsaray_Badmazhabe.jpg;Career Officer|Commando
+BRY_Vladilen_Furman;Vladilen Furman;G;2;2;2;2;1;BRY_Vladilen_Furman.jpg;Reckless|Media Personality|Winter Specialist|Hill Fighter|Adaptable

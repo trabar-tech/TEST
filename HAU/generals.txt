@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+HAU_Siddiq_Abubakar_III;Siddiq Abubakar III;FM;1;1;1;1;1;HAU_Siddiq_Abubakar_III.jpg;
+HAU_Ahmadu_Bello;Ahmadu Bello;G;1;1;1;1;1;HAU_Ahmadu_Bello.jpg;
+HAU_Mamadou_Tandja;Mamadou Tandja;G;1;1;1;1;1;HAU_Mamadou_Tandja.jpg;
+HAU_Shehu_Shagari;Shehu Shagari;G;1;1;1;1;1;HAU_Shehu_Shagari.jpg;

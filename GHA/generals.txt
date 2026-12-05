@@ -1,0 +1,10 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+GHA_Ignatius_Kutu_Acheampong;Ignatius Kutu Acheampong;FM;3;2;2;3;3;GHA_Ignatius_Kutu_Acheampong.jpg;Organization First|Fast Planner
+GHA_Emmanuel_Bodjolle;Emmanuel Bodjollé;FM;2;2;2;2;1;GHA_Emmanuel_Bodjolle.jpg;Offensive Doctrine
+GHA_Fred_Akuffo;Fred Akuffo;G;3;2;1;4;3;GHA_Fred_Akuffo.jpg;War Hero|Reckless
+GHA_Kleber_Dadjo;Kléber Dadjo;G;3;2;3;3;2;GHA_Kleber_Dadjo.jpg;Infantry Officer|Infantry Leader
+GHA_Akwasi_Afrifa;Akwasi Afrifa;G;2;1;2;2;2;GHA_Akwasi_Afrifa.jpg;
+GHA_Gnassingbe_Eyadema;Gnassingbé Eyadema;G;2;2;2;1;2;GHA_Gnassingbe_Eyadema.jpg;Harsh Leader
+GHA_Joseph_Arthur_Ankrah;Joseph Arthur Ankrah;G;2;2;2;2;1;GHA_Joseph_Arthur_Ankrah.jpg;
+GHA_Albert_Kwesi_Ocran;Albert Kwesi Ocran;G;1;1;1;1;1;GHA_Albert_Kwesi_Ocran.jpg;
+GHA_Emmanuel_Kwasi_Kotoka;Emmanuel Kwasi Kotoka;G;1;1;1;1;1;GHA_Emmanuel_Kwasi_Kotoka.jpg;

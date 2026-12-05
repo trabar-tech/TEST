@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+POL_Kazimierz_Sosnkowski;Kazimierz Sosnkowski;FM;1;1;1;1;1;POL_Kazimierz_Sosnkowski.jpg;Logistics Wizard|Thorough Planner
+POL_Mieczyslaw_Boruta_Spiechowicz;Mieczysław Boruta-Spiechowicz;FM;1;1;1;1;1;POL_Mieczyslaw_Boruta_Spiechowicz.jpg;
+POL_Kazimierz_Iranek_Osmecki;Kazimierz Iranek-Osmecki;G;1;1;1;1;1;POL_Kazimierz_Iranek_Osmecki.jpg;
+POL_Stanislaw_Jankowski;Stanisław Jankowski;G;1;1;1;1;1;POL_Stanislaw_Jankowski.jpg;
+POL_Witold_Pilecki;Witold Pilecki;G;1;1;1;1;1;POL_Witold_Pilecki.jpg;

@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+MLI_Amadou_Baba_Diarra;Amadou Baba Diarra;FM;1;1;1;1;1;MLI_Amadou_Baba_Diarra.jpg;
+MLI_Guediouma_Samake;Guediouma Samake;G;1;1;1;1;1;MLI_Guediouma_Samake.jpg;
+MLI_Mamadou_Madeira_Keita;Mamadou Madeira Keita;G;1;1;1;1;1;MLI_Mamadou_Madeira_Keita.jpg;

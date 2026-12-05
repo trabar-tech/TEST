@@ -1,0 +1,2 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+HWL_Konrad_Henlein;Konrad Henlein;G;1;1;1;2;2;HWL_Konrad_Henlein.jpg;Skilled Staffer

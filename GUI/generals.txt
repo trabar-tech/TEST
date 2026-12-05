@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+GUI_Noumandian_Keita;Noumandian Keita;FM;1;1;1;1;1;GUI_Noumandian_Keita.jpg;Thorough Planner|Charismatic
+GUI_Sidy_Mahmoud_Keita;Sidy Mahmoud Keita;FM;1;1;1;1;1;GUI_Sidy_Mahmoud_Keita.jpg;
+GUI_Amilcar_Cabral;Amílcar Cabral;G;1;1;1;1;1;GUI_Amilcar_Cabral.jpg;Trickster
+GUI_Lansana_Diane;Lansana Diané;G;1;1;1;1;1;GUI_Lansana_Diane.jpg;
+GUI_Siaka_Toure;Siaka Touré;G;1;1;1;1;1;GUI_Siaka_Toure.jpg;
+GUI_Thierno_Ibrahima_Diallo;Thierno Ibrahima Diallo;G;1;1;1;1;1;GUI_Thierno_Ibrahima_Diallo.jpg;

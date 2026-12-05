@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+CAL_Alberto_Bayo;Alberto Bayo;FM;4;3;2;3;4;CAL_Alberto_Bayo.jpg;Organization First|Reckless|War Hero|Bearer of Artillery|Guerrilla Veteran|Anti-Fascist
+CAL_Horacio_Ornes;Horacio Ornes Coiscou;FM;2;3;3;4;2;CAL_Horacio_Ornes.jpg;Media Personality|Reckless|Guerrilla Veteran|Anti-Fascist
+CAL_William_Alexander_Morgan;William Alexander Morgan;G;4;3;3;2;2;CAL_William_Alexander_Morgan.jpg;Guerrilla Veteran|Media Personality|Special Forces Leader|Anti-Fascist
+CAL_Eloy_Menoyo;Eloy Gutiérrez Menoyo;G;3;2;3;2;3;CAL_Eloy_Menoyo.jpg;Guerrilla Veteran|Media Personality|Harsh Leader|Cautious|Anti-Fascist
+CAL_Manuel_Uribarri;Manuel Uribarri;G;3;2;2;2;3;CAL_Manuel_Uribarri.jpg;Invader|Commando|Trickster|Anti-Fascist
+CAL_Rolando_Cubela;Rolando Cubela;G;3;3;2;1;1;CAL_Rolando_Cubela.jpg;Guerrilla Veteran|Media Personality|Cavalry Leader|Anti-Fascist

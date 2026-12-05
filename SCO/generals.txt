@@ -1,0 +1,11 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SCO_Douglas_Wimberley;Douglas Wimberley;FM;3;2;3;2;3;SCO_Douglas_Wimberley.jpg;Old Guard|War Hero
+SCO_Derek_Boileau_Lang;Derek Boileau Lang;G;3;2;2;3;3;SCO_Derek_Boileau_Lang.jpg;Infantry Expert|Infantry Leader
+SCO_Eric_Miles;Eric Miles;G;3;3;2;3;2;SCO_Eric_Miles.jpg;Old Guard
+SCO_Lorne_MacLaine_Campbell;Lorne MacLaine Campbell;G;3;3;2;2;3;SCO_Lorne_MacLaine_Campbell.jpg;Old Guard
+SCO_Alexander_Boswell;Alexander Boswell;G;2;2;1;2;2;SCO_Alexander_Boswell.jpg;Armor Officer|Panzer Expert|Panzer Leader
+SCO_Bernard_Charles_Gordon_Lennox;Bernard Charles Gordon-Lennox;G;2;2;2;2;1;SCO_Bernard_Charles_Gordon_Lennox.jpg;Combined Arms Expert|Panzer Leader
+SCO_Bernard_Fergusson;Bernard Fergusson;G;2;2;1;2;2;SCO_Bernard_Fergusson.jpg;
+SCO_Henry_Leask;Henry Leask;G;2;3;1;2;1;SCO_Henry_Leask.jpg;Air Assault|Commando
+SCO_Ronald_Bramwell_Davis;Ronald Bramwell Davis;G;2;1;2;2;2;SCO_Ronald_Bramwell_Davis.jpg;Skilled Staffer
+SCO_Bill_Speakman;Bill Speakman;G;1;1;1;1;1;SCO_Bill_Speakman.jpg;

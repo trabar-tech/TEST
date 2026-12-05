@@ -1,0 +1,11 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+CHI_Ye_Peng;Ye Peng;FM;3;3;3;2;2;CHI_Ye_Peng.jpg;Old Guard|Media Personality|Charismatic|Infantry Officer
+CHI_Bao_Wenyue;Bao Wenyue;FM;2;2;3;3;2;CHI_Bao_Wenyue.jpg;Old Guard|Career Officer|Organizer|Thorough Planner
+CHI_Hao_Pengju;Hao Pengju;FM;2;2;2;3;3;CHI_Hao_Pengju.jpg;Expert Delegator|Politically Connected
+CHI_Hu_Yukun;Hu Yukun;FM;2;2;2;3;3;CHI_Hu_Yukun.jpg;Old Guard|Career Officer
+CHI_Ren_Yuandao;Ren Yuandao;FM;2;2;3;3;2;CHI_Ren_Yuandao.jpg;Old Guard|Career Officer|Organizer|Thorough Planner
+CHI_Fu_Shuangying;Fu Shuangying;G;2;2;3;3;2;CHI_Fu_Shuangying.jpg;Old Guard|Career Officer|Politically Connected
+CHI_pang_bingxun;Pang Bingxun;G;2;1;3;2;1;CHI_pang_bingxun.jpg;Trickster|Old Guard|Infantry Officer
+CHI_sun_dianying;Sun Dianying;G;2;2;1;1;3;CHI_sun_dianying.jpg;Old Guard|Desert Fox
+CHI_Xiong_Jiandong;Xiong Jiandong;G;2;2;2;3;3;CHI_Xiong_Jiandong.jpg;Infantry Leader|Special Forces Leader
+CHI_luo_benli;Luo Benli;G;1;1;1;1;1;CHI_luo_benli.jpg;Media Personality

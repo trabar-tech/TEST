@@ -1,0 +1,2 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+FAV_Nazhmetdin_Zhumazhanov;Nazhmetdin Zhumazhanov;FM;3;2;4;3;1;FAV_Nazhmetdin_Zhumazhanov.jpg;Inflexible Strategist|War Hero|Organizer|Defensive Doctrine

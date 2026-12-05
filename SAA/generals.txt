@@ -1,0 +1,55 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SAA_eduard_wagner;Eduard Wagner;FM;4;2;2;3;5;SAA_eduard_wagner.jpg;Old Guard|Organizer|Logistics Wizard|Thorough Planner
+SAA_ferdinand_schorner;Ferdinand Schörner;FM;4;4;3;4;2;SAA_ferdinand_schorner.jpg;Harsh Leader|War Hero|Skilled Staffer|Mountaineer|Expert Delegator
+SAA_hans_speidel;Hans Speidel;FM;4;3;3;4;4;SAA_hans_speidel.jpg;Cautious|Organizer|Skilled Staffer|Thorough Planner
+SAA_henning_von_tresckow;Henning von Tresckow;FM;4;2;3;1;2;SAA_henning_von_tresckow.jpg;Old Guard|Infantry Officer|Politically Connected|Organizer|Thorough Planner
+SAA_herbert_otto_gille;Herbert Otto Gille;FM;4;4;3;2;4;SAA_herbert_otto_gille.jpg;War Hero|Panzer Leader|Winter Specialist|Aggressive Assaulter
+SAA_wilhelm_burgdorf;Wilhelm Burgdorf;FM;4;2;2;3;3;SAA_wilhelm_burgdorf.jpg;Military High Command|Old Guard|Infantry Officer|Organizer|Infantry Leader|Infantry Expert
+SAA_johann_von_kielmansegg;Johann von Kielmansegg;FM;3;3;2;3;2;SAA_johann_von_kielmansegg.jpg;Career Officer|Cavalry Officer|Infantry Leader|Offensive Doctrine
+SAA_walther_wenck;Walther Wenck;FM;3;2;3;3;2;SAA_walther_wenck.jpg;Brilliant Strategist|Armor Officer|Trickster|Aggressive Assaulter|Improvisation Expert
+SAA_karl_hanke;Karl Hanke;FM;2;2;1;3;1;SAA_karl_hanke.jpg;Old Guard|Panzer Leader|Defensive Doctrine
+SAA_robert_ritter_von_greim;Robert Ritter von Greim;FM;2;2;2;4;3;SAA_robert_ritter_von_greim.jpg;War Hero|Inflexible Strategist
+SAA_rudolfchristoph_freiherr_von_gersdorff;Rudolf-Christoph Freiherr von Gersdorff;FM;2;2;1;3;3;SAA_rudolfchristoph_freiherr_von_gersdorff.jpg;Career Officer|Cavalry Officer|Trickster|Engineer
+SAA_fritz_bayerlein;Fritz Bayerlein;G;4;4;3;4;2;SAA_fritz_bayerlein.jpg;Panzer Leader|Desert Fox|Mountaineer
+SAA_gerhard_von_schwerin;Gerhard von Schwerin;G;4;4;3;2;4;SAA_gerhard_von_schwerin.jpg;Commando|Winter Specialist|Desert Fox
+SAA_theodor_tolsdorff;Theodor Tolsdorff;G;4;3;1;2;2;SAA_theodor_tolsdorff.jpg;Reckless|Panzer Leader|Winter Specialist
+SAA_adolf_heusinger;Adolf Heusinger;G;3;2;1;4;3;SAA_adolf_heusinger.jpg;Career Officer|Organizer
+SAA_albert_schnez;Albert Schnez;G;3;4;2;1;3;SAA_albert_schnez.jpg;Reckless|Trickster|Guerrilla Fighter
+SAA_friedrich_august_freiherr_von_der_heydte;Friedrich August Freiherr von der Heydte;G;3;3;2;3;2;SAA_friedrich_august_freiherr_von_der_heydte.jpg;Media Personality|Commando|Air Assault
+SAA_friedrich_foertsch;Friedrich Foertsch;G;3;2;3;2;3;SAA_friedrich_foertsch.jpg;Old Guard|Infantry Officer|Infantry Leader|Winter Specialist
+SAA_friedrich_klausing;Friedrich Klausing;G;3;3;2;1;2;SAA_friedrich_klausing.jpg;Winter Specialist|Urban Assault Specialist
+SAA_georg_bochmann;Georg Bochmann;G;3;2;2;3;3;SAA_georg_bochmann.jpg;Panzer Leader|Winter Specialist|Combined Arms Expert
+SAA_hans_krebs;Hans Krebs;G;3;4;3;1;2;SAA_hans_krebs.jpg;Career Officer|Infantry Officer|Infantry Leader
+SAA_heinrich_trettner;Heinrich Trettner;G;3;3;2;3;2;SAA_heinrich_trettner.jpg;War Hero|Commando|Air Assault
+SAA_hellmuth_stieff;Hellmuth Stieff;G;3;3;2;4;2;SAA_hellmuth_stieff.jpg;Infantry Officer|Organizer|Infantry Leader
+SAA_hermann_priess;Hermann Prieß;G;3;3;2;2;3;SAA_hermann_priess.jpg;Career Officer|Trickster|Panzer Leader
+SAA_hugo_kraas;Hugo Kraas;G;3;2;2;3;3;SAA_hugo_kraas.jpg;Commando|Hill Fighter
+SAA_karladolf_hollidt;Karl-Adolf Hollidt;G;3;3;4;2;4;SAA_karladolf_hollidt.jpg;Old Guard|Infantry Leader|Infantry Expert
+SAA_otto_ernst_remer;Otto Ernst Remer;G;3;2;3;2;2;SAA_otto_ernst_remer.jpg;Infantry Leader|Urban Assault Specialist
+SAA_otto_hitzfeld;Otto Hitzfeld;G;3;3;3;2;2;SAA_otto_hitzfeld.jpg;Infantry Officer|Infantry Leader|Infantry Expert
+SAA_otto_kumm;Otto Kumm;G;3;3;3;2;2;SAA_otto_kumm.jpg;Reckless|Infantry Leader
+SAA_sylvester_stadler;Sylvester Stadler;G;3;4;2;1;3;SAA_sylvester_stadler.jpg;Infantry Leader|Winter Specialist|Ranger
+SAA_werner_mummert;Werner Mummert;G;3;2;2;3;1;SAA_werner_mummert.jpg;Reckless|Trickster|Panzer Leader
+SAA_wolf_graf_von_baudissin;Wolf Graf von Baudissin;G;3;3;2;3;2;SAA_wolf_graf_von_baudissin.jpg;Armor Officer|Trickster|Desert Fox
+SAA_alexis_von_roenne;Alexis von Roenne;G;2;1;2;4;2;SAA_alexis_von_roenne.jpg;Politically Connected|Organizer|Trickster
+SAA_alfred_becker;Alfred Becker;G;2;2;1;2;2;SAA_alfred_becker.jpg;Bearer of Artillery|Engineer
+SAA_alfred_zerbel;Alfred Zerbel;G;2;1;1;2;3;SAA_alfred_zerbel.jpg;Infantry Officer|Panzer Leader|Winter Specialist
+SAA_axel_von_dem_bussche;Axel von dem Bussche;G;2;1;2;3;1;SAA_axel_von_dem_bussche.jpg;Cautious|Infantry Officer|Trickster|Engineer
+SAA_bern_von_baer;Bern von Baer;G;2;2;1;2;2;SAA_bern_von_baer.jpg;Commando|Skirmisher
+SAA_erich_barenfanger;Erich Bärenfänger;G;2;1;3;2;1;SAA_erich_barenfanger.jpg;Reckless|Infantry Officer|Urban Assault Specialist
+SAA_ernst_barkmann;Ernst Barkmann;G;2;3;2;1;1;SAA_ernst_barkmann.jpg;Brilliant Strategist|Armor Officer|Panzer Leader
+SAA_ewaldheinrich_von_kleistschmenzin;Ewald-Heinrich von Kleist-Schmenzin;G;2;2;2;1;3;SAA_ewaldheinrich_von_kleistschmenzin.jpg;Politically Connected|Panzer Leader
+SAA_georg_von_boeslager;Georg von Boeslager;G;2;2;1;3;1;SAA_georg_von_boeslager.jpg;Harsh Leader|Cavalry Officer|Urban Assault Specialist
+SAA_gunther_smend;Günther Smend;G;2;2;1;2;2;SAA_gunther_smend.jpg;Bearer of Artillery|Infantry Officer|Hill Fighter
+SAA_hans_ulrich_von_oertzen;Hans Ulrich von Oertzen;G;2;2;1;3;1;SAA_hans_ulrich_von_oertzen.jpg;Trickster|Guerrilla Fighter
+SAA_hansjoachim_hajo_herrmann;Hans-Joachim 'Hajo' Herrmann;G;2;2;2;1;1;SAA_hansjoachim_hajo_herrmann.jpg;Infantry Officer|Politically Connected|Commando|Camouflage Expert
+SAA_harald_von_hirschfeld;Harald von Hirschfeld;G;2;2;2;2;3;SAA_harald_von_hirschfeld.jpg;Harsh Leader|Mountaineer
+SAA_heinz_harmel;Heinz Harmel;G;2;2;2;2;1;SAA_heinz_harmel.jpg;Inflexible Strategist|Ranger|Urban Assault Specialist
+SAA_heinzgeorg_lemm;Heinz-Georg Lemm;G;2;3;2;1;1;SAA_heinzgeorg_lemm.jpg;Trickster|Panzer Leader
+SAA_joachim_sadrozinski;Joachim Sadrozinski;G;2;1;2;2;2;SAA_joachim_sadrozinski.jpg;Career Officer|Organizer|Skilled Staffer
+SAA_leo_hepp;Leo Hepp;G;2;2;1;1;3;SAA_leo_hepp.jpg;Infantry Officer|Organizer|Hill Fighter
+SAA_philipp_von_boeselager;Philipp von Boeselager;G;2;2;1;2;2;SAA_philipp_von_boeselager.jpg;Cautious|Cavalry Officer|Ranger
+SAA_ulrich_de_maizière;Ulrich de Maizière;G;2;2;2;1;2;SAA_ulrich_de_maizi_re.jpg;Inflexible Strategist|Infantry Leader
+SAA_wessel_freytag_von_loringhoven;Wessel Freytag von Loringhoven;G;2;2;2;1;1;SAA_wessel_freytag_von_loringhoven.jpg;Cautious|Infantry Leader
+SAA_carl_szokoll;Carl Szokoll;G;1;1;1;2;3;SAA_carl_szokoll.jpg;Infantry Leader|Urban Assault Specialist
+SAA_erich_naumann;Erich Naumann;G;1;1;1;1;1;SAA_erich_naumann.jpg;Organizer|Trickster

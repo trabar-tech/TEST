@@ -1,0 +1,10 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+IND_KM_Cariappa;K.M. Cariappa;FM;4;4;3;2;3;IND_KM_Cariappa.jpg;Old Guard|Brilliant Strategist|Harsh Leader|Aggressive Assaulter
+IND_Pran_Nath_Thapar;Pran Nath Thapar;FM;2;2;2;1;2;IND_Pran_Nath_Thapar.jpg;Old Guard
+IND_Brijmohan_Kaul;Brijmohan Kaul;FM;1;1;1;1;1;IND_Brijmohan_Kaul.jpg;Old Guard|Politically Connected
+IND_Kodandera_Subayya_Thimayya;Kodandera Subayya Thimayya;G;4;3;2;2;2;IND_Kodandera_Subayya_Thimayya.jpg;War Hero|Infantry Officer|Infantry Leader|Commando|Jungle Rat
+IND_Jayanto_Nath_Chaudhuri;Jayanto Nath Chaudhuri;G;3;2;3;2;3;IND_Jayanto_Nath_Chaudhuri.jpg;War Hero|Career Officer|Cavalry Leader|Skilled Staffer
+IND_Sam_Manekshaw;Sam Manekshaw;G;3;3;2;3;2;IND_Sam_Manekshaw.jpg;War Hero|Infantry Leader
+IND_Gopal_Gurunath_Bewoor;Gopal Gurunath Bewoor;G;2;1;2;2;2;IND_Gopal_Gurunath_Bewoor.jpg;Career Officer|Inflexible Strategist
+IND_PP_Kumaramangalam;Paramasiva Prabhakar Kumaramangalam;G;2;2;2;1;2;IND_PP_Kumaramangalam.jpg;Career Officer|Bearer of Artillery|Commando|Air Assault
+IND_Yahya_Khan;Yahya Khan;G;1;1;1;1;1;IND_Yahya_Khan.jpg;Politically Connected

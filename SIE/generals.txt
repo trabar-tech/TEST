@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SIE_David_Lansana;David Lansana;FM;2;4;2;1;2;SIE_David_Lansana.jpg;Offensive Doctrine|Politically Connected
+SIE_Andrew_Juxon_Smith;Andrew Juxon-Smith;G;3;2;2;3;3;SIE_Andrew_Juxon_Smith.jpg;Reckless|Harsh Leader
+SIE_John_Amadu_Bangura;John Amadu Bangura;G;2;2;2;2;1;SIE_John_Amadu_Bangura.jpg;Infantry Officer|Bearer of Artillery
+SIE_Joseph_Saidu_Momoh;Joseph Saidu Momoh;G;2;1;2;2;2;SIE_Joseph_Saidu_Momoh.jpg;Inflexible Strategist|Cautious
+SIE_Foday_Sankoh;Foday Sankoh;G;1;1;1;1;1;SIE_Foday_Sankoh.jpg;Trickster
+SIE_Samuel_Hinga_Norman;Samuel Hinga Norman;G;1;1;1;1;1;SIE_Samuel_Hinga_Norman.jpg;Organizer|Skilled Staffer

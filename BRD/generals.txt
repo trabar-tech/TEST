@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BRD_Michel_Micombero;Michel Micombero;FM;3;2;2;3;3;BRD_Michel_Micombero.jpg;
+BRD_Alexis_Nimubona;Alexis Nimubona;G;2;1;2;2;2;BRD_Alexis_Nimubona.jpg;
+BRD_Thomas_Ndabemeye;Thomas Ndabemeye;G;2;1;2;2;2;BRD_Thomas_Ndabemeye.jpg;

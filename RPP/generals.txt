@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+RPP_Clodomiro_Alvarenga;Clodomir Sá Viana de Alvarenga;FM;3;2;2;2;2;RPP_Clodomiro_Alvarenga.jpg;
+RPP_Francisco_Gomes;Francisco da Costa Gomes;FM;2;2;2;1;3;RPP_Francisco_Gomes.jpg;Career Officer
+RPP_Altino_Magalhaes;Altino Pinto de Magalhães;G;2;1;1;3;1;RPP_Altino_Magalhaes.jpg;Infantry Officer
+RPP_Antonio_Veloso;António Pires Veloso;G;2;2;1;2;1;RPP_Antonio_Veloso.jpg;Organizer|Harsh Leader
+RPP_Ernesto_Antunes;Ernesto Melo Antunes;G;2;1;1;1;3;RPP_Ernesto_Antunes.jpg;Anti-Fascist|Trickster
+RPP_Joao_Gomes;João Varela Gomes;G;2;2;2;1;1;RPP_Joao_Gomes.jpg;Reckless

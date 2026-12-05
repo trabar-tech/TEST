@@ -1,0 +1,9 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+MAU_Ahmed_Ould_Bouceif;Ahmed Ould Bouceif;FM;1;1;1;1;1;MAU_Ahmed_Ould_Bouceif.jpg;
+MAU_Athie_Hamath;Athié Hamath;FM;1;1;1;1;1;MAU_Athie_Hamath.jpg;
+MAU_Ahmed_Salim_Ould_Sidi;Ahmed Salim Ould Sidi;G;1;1;1;1;1;MAU_Ahmed_Salim_Ould_Sidi.jpg;
+MAU_Cimper_Gabriel;Cimper Gabriel;G;1;1;1;1;1;MAU_Cimper_Gabriel.jpg;
+MAU_Maaouya_Ould_Sid_Ahmed_Taya;Maaouya Ould Sid'Ahmed Taya;G;1;1;1;1;1;MAU_Maaouya_Ould_Sid_Ahmed_Taya.jpg;
+MAU_Mohamed_Khouna_Ould_Haidalla;Mohamed Khouna Ould Haidalla;G;1;1;1;1;1;MAU_Mohamed_Khouna_Ould_Haidalla.jpg;
+MAU_Mohamed_Mahmoud_Ould_Ahmed_Louly;Mohamed Mahmoud Ould Ahmed Louly;G;1;1;1;1;1;MAU_Mohamed_Mahmoud_Ould_Ahmed_Louly.jpg;
+MAU_Moustapha_Ould_Mohamed_Saleck;Moustapha Ould Mohamed Saleck;G;1;1;1;1;1;MAU_Moustapha_Ould_Mohamed_Saleck.jpg;
