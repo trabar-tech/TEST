@@ -281,3 +281,25 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 |---|---|---|---|---|---|
 | Ibrahim Abatcha | `CHD/CHD_Morgiana.jpg` | Morgiana | Magi | [Image source](https://anime-icons.com/picture/5452) | Desert fantasy setting; not specifically Chadian |
 | Hissène Habré | `CHD/CHD_Alibaba_Saluja.jpg` | Alibaba Saluja | Magi | [Image source](https://pinterest.com/ideas/alibaba-saluja-fanart/906838577562) | Desert fantasy setting; not specifically Chadian |
+
+## CHT — Chita
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Boris Shepunov | `CHT/CHT_Klara.jpg` | Klara | Girls und Panzer | [Image source](https://www.reddit.com/r/GIRLSundPANZER/comments/sfi0ma/comrade_klara_is_ready_to_serve_pravda/) | Russian member of Soviet-inspired school; fan art |
+| Grigory Semyonov | `CHT/CHT_Anastasia_Nikolaevna_Romanova.jpg` | Anastasia Nikolaevna Romanova | Fate/Grand Order | [Image source](https://www.animecharactersdatabase.com/characters.php?id=90263) | Fictionalized Russian imperial figure |
+| Leonid Chernykh | `CHT/CHT_Alina.jpg` | Alina | Girls und Panzer | [Image source](https://www.pinterest.com/pin/alinagallery--952652127402604189/) | Soviet-inspired school; not necessarily Russian |
+| Nikolay Kossov | `CHT/CHT_Lyudmila_Andreyevna_Ruslanova.jpg` | Lyudmila Andreyevna Ruslanova | Strike Witches | [Image source](https://anisearch.com/character/110328,lyudmila-andreyevna-ruslanova) | Military character from fictional Russia-inspired Orussia |
+| Vissarion Mustafin | `CHT/CHT_Sofia_Golden_Hand.jpg` | Sofia Golden Hand | Golden Kamuy | [Image source](https://www.animecharactersdatabase.com/characters.php?id=117041) | Russian revolutionary; character sheet crop |
+| Vladimir Abramov | `CHT/CHT_Alisa_Mikhailovna_Kujou.jpg` | Alisa Mikhailovna Kujou | Alya Sometimes Hides Her Feelings in Russian | [Image source](https://www.anisearch.com/anime/18275,alya-sometimes-hides-her-feelings-in-russian/characters) | Japanese-Russian character; civilian |
+| Dmitry Volkogonov | `CHT/CHT_Maria_Mikhailovna_Kujou.jpg` | Maria Mikhailovna Kujou | Alya Sometimes Hides Her Feelings in Russian | [Image source](https://ar.pinterest.com/aximobasilico2020/maria-mikhailovna-kujou-roshidere) | Japanese-Russian character; civilian fan art |
+| Georgy Dzhakelli | `CHT/CHT_Victor_Nikiforov.jpg` | Victor Nikiforov | Yuri on Ice | [Image source](https://www.pinterest.com/ideas/viktor-nikiforov/893784890430/) | Russian character; figure skater, not military |
+| Leonid Mustafin | `CHT/CHT_Yuri_Plisetsky.jpg` | Yuri Plisetsky | Yuri on Ice | [Image source](https://animecharactersdatabase.com/characters.php?id=78025) | Russian character; figure skater, not military |
+
+## CUB — Republic of Cuba
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Eloy Gutiérrez Menoyo | `CUB/CUB_Nico_Robin.jpg` | Nico Robin | One Piece | [Image source](https://www.pinterest.com/ideas/nico-robin-first-appearance/925829772216/) | Same original general as CAL: reused assignment; fictional pirate, not Cuban |
+| Rolando Cubela Secades | `CUB/CUB_Jewelry_Bonney.jpg` | Jewelry Bonney | One Piece | [Image source](https://gamerant.com/one-piece-jewelry-bonney-facts-trivia/) | Same original general as CAL: reused assignment; fictional pirate, not Cuban |
+| Rolando Masferrer | `CUB/CUB_Cuba.jpg` | Cuba | Hetalia | [Image source](https://www.animecharactersdatabase.com/characters.php?id=24239) | Cuban national personification |
