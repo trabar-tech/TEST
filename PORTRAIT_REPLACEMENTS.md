@@ -109,3 +109,23 @@ Fictional resistance roles were used as thematic matches; this is not a claim of
 | John Nyathi Poleka | `ANC/ANC_Sheele.jpg` | Sheele | Akame ga Kill! | [Image source](https://pinterest.com/ideas/akame-ga-kill-sheele/932535606720) | Resistance fighter |
 | Matooane Mapefane | `ANC/ANC_Chelsea.jpg` | Chelsea | Akame ga Kill! | [Image source](https://www.pinterest.com/ideas/chelsea-akame-ga-kill/955626138201/) | Resistance infiltrator |
 | Vusumzi Make | `ANC/ANC_Kallen_Kozuki.jpg` | Kallen Kozuki | Code Geass | [Image source](https://www.pinterest.com/pin/620863498612695689/) | Anti-occupation resistance fighter |
+
+## ANG — Republic of Angola
+
+These are role or setting matches, not claims of ideological equivalence.
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Hellmut von Leipzig | `ANG/ANG_Hanna_Justina_Marseille.jpg` | Hanna-Justina Marseille | Strike Witches | [Image source](https://www.animecharactersdatabase.com/characters.php?id=68739) | German-inspired aviator associated with Africa |
+| Adolf Galland | `ANG/ANG_Erica_Hartmann.jpg` | Erica Hartmann | Strike Witches | [Image source](https://www.anisearch.de/character/3600,erica-hartmann) | German-inspired fighter pilot |
+| Hans-Ulrich Rudel | `ANG/ANG_Gertrud_Barkhorn.jpg` | Gertrud Barkhorn | Strike Witches | [Image source](https://www.pinterest.com/pin/477592735455223670/) | German-inspired fighter pilot |
+| Walter Nowotny | `ANG/ANG_Ursula_Hartmann.jpg` | Ursula Hartmann | Strike Witches | [Image source](https://www.anisearch.de/character/13441,ursula-hartmann) | German-inspired aviation engineer |
+| Gordon Gollob | `ANG/ANG_Minna_Dietlinde_Wilcke.jpg` | Minna-Dietlinde Wilcke | Strike Witches | [Image source](https://www.anisearch.com/character/3597,minna-dietlinde-wilcke) | German-inspired aviation commander |
+
+## APF — Arische Volksfront
+
+These are role or setting matches, not claims of ideological equivalence.
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Konrad Henlein | `APF/HWL_Hildegard_von_Mariendorf.jpg` | Hildegard von Mariendorf | Legend of the Galactic Heroes | [Image source](https://anidb.net/character/199) | German-inspired imperial political adviser; role-based match only |

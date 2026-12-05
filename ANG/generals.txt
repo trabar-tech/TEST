@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-ANG_Hellmut_von_Leipzig;Hellmut von Leipzig;FM;3;3;3;1;3;ANG_Hellmut_von_Leipzig.jpg;Security Minister|War Hero|Commando|Desert Fox
-ANG_Adolf_Galland;Adolf Galland;G;2;2;2;2;1;ANG_Adolf_Galland.jpg;War Hero|Commando|Camouflage Expert
-ANG_Hans_Ulrich_Rudel;Hans-Ulrich Rudel;G;2;1;2;2;2;ANG_Hans_Ulrich_Rudel.jpg;War Hero|Trickster|Improvisation Expert
-ANG_Walter_Nowotny;Walter Nowotny;G;2;2;1;3;1;ANG_Walter_Nowotny.jpg;War Hero|Engineer
-ANG_Gordon_Gollob;Gordon Gollob;G;1;1;1;1;1;ANG_Gordon_Gollob.jpg;Politically Connected|Commando|Skirmisher
+ANG_Hanna_Justina_Marseille;Hanna-Justina Marseille;FM;3;3;3;1;3;ANG_Hanna_Justina_Marseille.jpg;Security Minister|War Hero|Commando|Desert Fox
+ANG_Erica_Hartmann;Erica Hartmann;G;2;2;2;2;1;ANG_Erica_Hartmann.jpg;War Hero|Commando|Camouflage Expert
+ANG_Gertrud_Barkhorn;Gertrud Barkhorn;G;2;1;2;2;2;ANG_Gertrud_Barkhorn.jpg;War Hero|Trickster|Improvisation Expert
+ANG_Ursula_Hartmann;Ursula Hartmann;G;2;2;1;3;1;ANG_Ursula_Hartmann.jpg;War Hero|Engineer
+ANG_Minna_Dietlinde_Wilcke;Minna-Dietlinde Wilcke;G;1;1;1;1;1;ANG_Minna_Dietlinde_Wilcke.jpg;Politically Connected|Commando|Skirmisher
