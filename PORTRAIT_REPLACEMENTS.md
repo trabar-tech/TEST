@@ -322,3 +322,22 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Kaarlo Olavi Leinonen | `FIN/FIN_Jouko.jpg` | Jouko | Girls und Panzer | [Image source](https://www.zerochan.net/Jouko+(GIRLS+und+PANZER)) | Finnish-inspired Continuation school sniper |
 | Yrjö Ilmari Keinonen | `FIN/FIN_Sofia_Valmet.jpg` | Sofia Valmet | Jormungand | [Image source](https://www.absoluteanime.com/jormungand/valmet) | Finnish former soldier; original record ID identifies Armas Eino Martola despite duplicated display name |
 | Ensio Siilasvuo | `FIN/FIN_Nikka_Edvardine_Katajainen.jpg` | Nikka Edvardine Katajainen | Brave Witches | [Image source](https://www.animecharactersdatabase.com/characters.php?id=82072) | Finland-inspired Suomus pilot; character sheet crop |
+
+## CNT — Catalan Popular Front
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Joaquín Puig | `CNT/CNT_Mariona_Ferrer.jpg` | Mariona Ferrer | Hetalia fan character | [Image source](https://deviantart.com/lamademoisellerouge/art/APH-Catalonia-160060253) | Fan-made Catalonia personification; invented display name |
+| Francesc Sabaté Llopart | `CNT/CNT_Don_Quixote.jpg` | Don Quixote | Fate/Grand Order | [Image source](https://www.animecharactersdatabase.com/characters.php?id=132536) | Spanish literary adaptation; not specifically Catalan |
+| Jaume Martínez i Vendrell | `CNT/CNT_Diego_de_la_Vega.jpg` | Diego de la Vega | The Legend of Zorro | [Image source](https://mywaifulist.moe/waifu/don-diego-de-la-vega-zorro) | Spanish Californian fictional hero; not Catalan |
+| Marcelino Massana Balcells | `CNT/CNT_Tsubasa_Ozora.jpg` | Tsubasa Ozora | Captain Tsubasa | [Image source](https://baike.baidu.com/en/item/Tsubasa/1457443) | Japanese footballer depicted playing for Barcelona; not a general |
+| Miguel Núñez González | `CNT/CNT_Rivaul.jpg` | Rivaul | Captain Tsubasa | [Image source](https://duniaku.idntimes.com/anime-manga/anime-lain/fakta-rivaul-captain-tsubasa-00-b8vrp-l4z0gn) | Brazilian footballer playing for Barcelona; not a general |
+
+## CTL — Republic of Catalonia
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Vicente Guarner i Vivanco | `CTL/CTL_Jordi_Soler.jpg` | Jordi Soler | Hetalia fan character | [Image source](https://deviantart.com/ask-catalonia) | Fan-made Catalonia personification by SPINNY-chair-HERO; invented display name |
+| Antoni Blàvia i Esquirol | `CTL/CTL_Kanata_Sorami.jpg` | Kanata Sorami | Sound of the Sky | [Image source](https://deviantart.com/deokristady/art/Kanata-Sorami-506365909) | Spanish-inspired fictional setting; not Catalan |
+| Frederic Escofet i Alsina | `CTL/CTL_Yumina.jpg` | Yumina | Sound of the Sky | [Image source](https://www.animecharactersdatabase.com/br/characters.php?id=30683) | Spanish-inspired fictional setting; not Catalan |
+| Josep María Benet i de Caparà | `CTL/CTL_Antonio_Fernandez_Carriedo.jpg` | Antonio Fernandez Carriedo | Hetalia | [Image source](https://www.animecharactersdatabase.com/characters.php?id=22507) | Personification of Spain, not specifically Catalonia |
