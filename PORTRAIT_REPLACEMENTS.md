@@ -129,3 +129,19 @@ These are role or setting matches, not claims of ideological equivalence.
 | Original general | Portrait file | Character | Series | Image source | Theme |
 |---|---|---|---|---|---|
 | Konrad Henlein | `APF/HWL_Hildegard_von_Mariendorf.jpg` | Hildegard von Mariendorf | Legend of the Galactic Heroes | [Image source](https://anidb.net/character/199) | German-inspired imperial political adviser; role-based match only |
+
+## ARG — Argentine Republic
+
+Cybersix is an Argentine-created series; several other choices are broad Latin American rather than specifically Argentine matches. Lucia Fernández is an invented name for a fan-made Argentina personification.
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Carlos Toranzo Montero | `ARG/ARG_Cybersix.jpg` | Cybersix | Cybersix | [Image source](https://www.cbr.com/cybersix-the-argentinian-canadian-anime-needs-reboot/) | Argentine-created heroine |
+| Pedro Eugenio Aramburu | `ARG/ARG_Lori_Anderson.jpg` | Lori Anderson | Cybersix | [Image source](https://www.tvmaze.com/characters/1097020/cybersix-lori-anderson) | Character from Argentine-created series |
+| Raúl Alejandro Poggi | `ARG/ARG_Elaine.jpg` | Elaine | Cybersix | [Image source](https://behindthevoiceactors.com/tv-shows/Cybersix/Elaine) | Character from Argentine-created series |
+| Armando P. Martineja | `ARG/ARG_Lucia_Fernandez.jpg` | Lucia Fernández | Hetalia fan character | [Image source](https://zerochan.net/Argentina) | Argentina fan personification; invented name |
+| Bernardino Labayru | `ARG/ARG_Rosarita_Cisneros.jpg` | Rosarita Cisneros | Black Lagoon | [Image source](https://www.zerochan.net/Roberta) | Colombian fighter; broad South American match |
+| Eduardo Señorans | `ARG/ARG_Fabiola_Iglesias.jpg` | Fabiola Iglesias | Black Lagoon | [Image source](https://www.zerochan.net/Fabiola+Iglesias) | South American setting; armed bodyguard |
+| Elibio Leandro Anaya | `ARG/ARG_Nadie.jpg` | Nadie | El Cazador de la Bruja | [Image source](https://myfigurelist.com/character/425/Nadie) | Mexican setting; broad Latin American match |
+| Juan Carlos Onganía | `ARG/ARG_Jody_Hayward.jpg` | Jody Hayward | El Cazador de la Bruja | [Image source](https://mywaifulist.moe/waifu/jody-blue-eyes-hayward) | Mexican setting; broad Latin American match |
+| Rosendo Fraga | `ARG/ARG_Ellis.jpg` | Ellis | El Cazador de la Bruja | [Image source](https://www.animecharactersdatabase.com/sp/characters.php?id=8152) | Mexican setting; broad Latin American match |
