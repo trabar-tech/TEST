@@ -145,3 +145,36 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Elibio Leandro Anaya | `ARG/ARG_Nadie.jpg` | Nadie | El Cazador de la Bruja | [Image source](https://myfigurelist.com/character/425/Nadie) | Mexican setting; broad Latin American match |
 | Juan Carlos Onganía | `ARG/ARG_Jody_Hayward.jpg` | Jody Hayward | El Cazador de la Bruja | [Image source](https://mywaifulist.moe/waifu/jody-blue-eyes-hayward) | Mexican setting; broad Latin American match |
 | Rosendo Fraga | `ARG/ARG_Ellis.jpg` | Ellis | El Cazador de la Bruja | [Image source](https://www.animecharactersdatabase.com/sp/characters.php?id=8152) | Mexican setting; broad Latin American match |
+
+## ARM — Republic of Armenia
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Arshavir Shirakyan | `ARM/ARM_Anahit_Sarkisian.jpg` | Anahit Sarkisian | Hetalia fan character | [Image source](https://www.zerochan.net/Armenia) | Armenia fan personification; invented name |
+| Marius Yuzbashyan | `ARM/ARM_Farangis.jpg` | Farangis | The Heroic Legend of Arslan | [Image source](https://baike.baidu.com/en/item/Farangis/3259259) | Persian-inspired setting; broad regional match |
+| Petros Ter-Poghosyan | `ARM/ARM_Alfreed.jpg` | Alfreed | The Heroic Legend of Arslan | [Image source](https://zerochan.net/Alfreed+(Arslan+Senki)) | Persian-inspired setting; broad regional match |
+
+## AST — Commonwealth of Australia
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Reginald Pollard | `AST/AST_Kiddy_Phenil.jpg` | Kiddy Phenil | Silent Möbius | [Image source](https://animecharactersdatabase.com/characters.php?id=28343) | Australian police officer |
+| Francis Hassett | `AST/AST_Brina_Travis.jpg` | Brina Travis | Pacific Rim: The Black | [Image source](https://www.tvmaze.com/characters/846634/pacific-rim-the-black-brina-travis) | Pilot in Australian setting |
+| John Wilton | `AST/AST_Hayley_Travis.jpg` | Hayley Travis | Pacific Rim: The Black | [Image source](https://www.tvmaze.com/characters/846631/pacific-rim-the-black-hayley-travis) | Pilot in Australian setting |
+| Mervyn Brogan | `AST/AST_Sharn.jpg` | Sharn | Deltora Quest | [Image source](https://animecharactersdatabase.com/characters.php?id=28566) | Series based on Australian novels |
+| Sandy Pearson | `AST/AST_Mei.jpg` | Mei | Pacific Rim: The Black | [Image source](https://www.pinterest.com/indomanator/mei-pacific-rim-the-black/) | Fighter in Australian setting |
+| Thomas Daly | `AST/AST_Jasmine.jpg` | Jasmine | Deltora Quest | [Image source](https://www.animecharactersdatabase.com/characters.php?id=24111) | Series based on Australian novels |
+| Arthur MacDonald | `AST/AST_Georgie.jpg` | Georgie | Lady Georgie | [Image source](https://www.anisearch.com/anime/1640,lady-georgie) | Australian setting |
+
+## AUS — Gebirgsjägerkern Ostmark
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Otto Skorzeny | `AUS/HWL_Annerose_von_Grunewald.jpg` | Annerose von Grünewald | Legend of the Galactic Heroes | [Image source](https://www.anisearch.de/character/862,crown-princess-annerose-von-grunewald) | German-inspired empire; broad stylistic match |
+
+## AYR — Aïr
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Ibrahim ibn 'Umaru | `AYR/AYR_Scheherazade.jpg` | Scheherazade | Magi | [Image source](https://www.zerochan.net/Scheherazade+(Magi)) | Desert fantasy; not specifically Nigerien |
+| Incha El-Moctar | `AYR/AYR_Yamraiha.jpg` | Yamraiha | Magi | [Image source](https://www.animecharactersdatabase.com/characters.php?id=47224) | Desert fantasy; not specifically Nigerien |
