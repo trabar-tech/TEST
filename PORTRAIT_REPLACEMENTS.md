@@ -84,10 +84,28 @@ These are winter-survival aesthetic matches only: both characters are Ainu, not 
 | Lazar Semyonov | `ALT/ALT_Asirpa.jpg` | Asirpa | Golden Kamuy | [Anime Characters Database](https://animecharactersdatabase.com/characters.php?id=90273) | Northern wilderness survival |
 | Temirey Kazakov | `ALT/ALT_Inkarmat.jpg` | Inkarmat | Golden Kamuy | [aniSearch](https://www.anisearch.com/character/81418,inkarmat) | Northern winter aesthetic |
 
-## AMR — Amur (in progress)
+## AMR — Amur
 
 | Original general | Portrait file | Character | Series | Image source | Theme |
 |---|---|---|---|---|---|
 | Lev Okhotin | `AMR/AMR_Balalaika.jpg` | Balalaika | Black Lagoon | [Pinterest](https://www.pinterest.com/ideas/balalaika-black-lagoon-wallpaper/946832306812/) | Russian former military commander; role match, not ideological equivalence |
 
-The other three AMR images remain unchanged and are not completed.
+| Georgy Shekherev | `AMR/AMR_Viktoriya_Serebryakov.jpg` | Viktoriya Serebryakov | The Saga of Tanya the Evil | [Image source](https://www.zerochan.net/Viktoriya+Ivanovna+Serebryakov) | Russian-born imperial officer; link to Tanya |
+| Vasily Tyrsin | `AMR/AMR_Aleksandra_Pokryshkin.jpg` | Aleksandra Pokryshkin | Brave Witches | [Image source](https://anidb.net/character/50617) | Russian-inspired military aviator |
+| Konstantin Ageev | `AMR/AMR_Mio_Sakamoto.jpg` | Mio Sakamoto | Strike Witches | [Image source](https://www.pinterest.com/pin/124060164713035825/) | Japanese military officer; Amur Japan connection |
+
+These are broad military or regional matches, not claims of ideological equivalence. Tanya remains reserved for the leader.
+
+## ANC — African National Congress
+
+Fictional resistance roles were used as thematic matches; this is not a claim of direct equivalence to the real anti-apartheid movement.
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Potlako Leballo | `ANC/ANC_Najenda.jpg` | Najenda | Akame ga Kill! | [Image source](https://neoapo.com/en/characters/25623) | Leader of an anti-regime resistance |
+| Chris Hani | `ANC/ANC_Akame.jpg` | Akame | Akame ga Kill! | [Image source](https://www.pinterest.com/kylorensith08/akame-akame-ga-kill/) | Resistance fighter |
+| Lennox Lagu | `ANC/ANC_Leone.jpg` | Leone | Akame ga Kill! | [Image source](https://www.pinterest.com/ideas/akame-ga-kill-leone/917248911313/) | Resistance fighter |
+| Jacob Zuma | `ANC/ANC_Mine.jpg` | Mine | Akame ga Kill! | [Image source](https://www.pinterest.com/ideas/mine-akame-ga-kill/921505558652/) | Resistance sniper |
+| John Nyathi Poleka | `ANC/ANC_Sheele.jpg` | Sheele | Akame ga Kill! | [Image source](https://pinterest.com/ideas/akame-ga-kill-sheele/932535606720) | Resistance fighter |
+| Matooane Mapefane | `ANC/ANC_Chelsea.jpg` | Chelsea | Akame ga Kill! | [Image source](https://www.pinterest.com/ideas/chelsea-akame-ga-kill/955626138201/) | Resistance infiltrator |
+| Vusumzi Make | `ANC/ANC_Kallen_Kozuki.jpg` | Kallen Kozuki | Code Geass | [Image source](https://www.pinterest.com/pin/620863498612695689/) | Anti-occupation resistance fighter |
