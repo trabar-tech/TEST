@@ -10,7 +10,7 @@ Portraits are cropped to 3:4 and saved as JPEGs under the original filenames, ex
 | Curt Siewert | `CZE/CZE_Curt_Siewert.jpg` | Riza Hawkeye | Fullmetal Alchemist | [Carbon Costume](https://carboncostume.com/riza-hawkeye-from-fullmetal-alchemist/) | Career military officer |
 | Heinrich Hax | `CZE/CZE_Heinrich_Hax.jpg` | Violet Evergarden | Violet Evergarden | [aniSearch](https://www.anisearch.com/anime/11480,violet-evergarden/characters) | Former soldier with a European-inspired aesthetic |
 
-The `generals.txt` records contain a name field and a portrait filename, but this repository does not show how those records are imported into the mod. Names were left unchanged; changing this text alone may not change in-game names.
+The `generals.txt` records contain a name field and a portrait filename, but this repository does not show how those records are imported into the mod. Names were left unchanged there. The Albania test below shows a changed name and portrait in the user’s game screenshot.
 
 ## AAA — Argentine Antarctic Sector
 
@@ -66,10 +66,10 @@ Esdeath and Erika Itsumi are reserved for GER, Anchovy for Italy, and Tanya Degu
 
 | Original general | Portrait file | Character | Series | Image source | Theme |
 |---|---|---|---|---|---|
-| Francesco Jacomoni | `ALB/ALB_Francesco_Jacamoni.jpg` | Albania | Hetalia fan character (not canonical) | [Russian-dream on DeviantArt](https://deviantart.com/russian-dream/art/Hetalia-Collab-Albania-624837240) | Fan-made personification of Albania |
+| Francesco Jacomoni (test name: Arta Krasniqi) | `ALB/ALB_Arta_Krasniqi.jpg` | Character in user-supplied image (identity unconfirmed) | Unconfirmed | User-supplied `image-1.png` | Albanian flag background |
 | Prenk Pervizi | `ALB/ALB_Prenk_Pervizi.jpg` | Carpaccio | Girls und Panzer | [Zerochan](https://www.zerochan.net/Carpaccio+(GIRLS+und+PANZER)) | Italian-inspired Anzio team; broad regional match |
 
-Name test: the former Francesco Jacomoni record now uses ID `ALB_Arta_Krasniqi`, display name `Arta Krasniqi`, and portrait `ALB_Arta_Krasniqi.jpg`. This changes both the ID and the name, so other mod references may need updating. In-game behavior has not been tested.
+Name test: the former Francesco Jacomoni record now uses ID `ALB_Arta_Krasniqi`, display name `Arta Krasniqi`, and portrait `ALB_Arta_Krasniqi.jpg`. This changes both the ID and the name, so other mod references may need updating. The user’s in-game screenshot confirms the changed name and the previous portrait appeared in the commander list.
 
 ## ALG — French Algeria (pending)
 
