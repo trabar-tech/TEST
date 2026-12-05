@@ -220,3 +220,23 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Modesto Arámbarri Gallastegui | `BSQ/BSQ_Filicia_Heidemann.jpg` | Filicia Heidemann | Sound of the Sky | [Image source](https://anisearch.de/character/10187,felicia-heidemann) | Spanish-inspired fictional setting; not Basque |
 | Joseba Elósegui Odriozola | `BSQ/BSQ_Kureha_Suminoya.jpg` | Kureha Suminoya | Sound of the Sky | [Image source](https://www.behindthevoiceactors.com/characters/Sound-of-the-Sky/Kureha-Suminoya/) | Spanish-inspired fictional setting; not Basque |
 | Kepa Ordoki Vázquez | `BSQ/BSQ_Noel_Kannagi.jpg` | Noel Kannagi | Sound of the Sky | [Image source](https://www.anisearch.com/character/10176,noel-kannagi) | Spanish-inspired fictional setting; not Basque |
+
+## CAL — Caribbean Legion
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Alberto Bayo | `CAL/CAL_Anne_Bonny.jpg` | Anne Bonny | Fate/Grand Order | [Image source](https://www.zerochan.net/Rider+(Anne+Bonny)) | Based on historical Caribbean pirate, not revolutionary |
+| Horacio Ornes Coiscou | `CAL/CAL_Mary_Read.jpg` | Mary Read | Fate/Grand Order | [Image source](https://zerochan.net/Rider+(Mary+Read)?lang=en) | Based on historical Caribbean pirate, not revolutionary |
+| William Alexander Morgan | `CAL/CAL_Boa_Hancock.jpg` | Boa Hancock | One Piece | [Image source](https://animecharactersdatabase.com/characters.php?id=20440) | Fictional pirate; maritime theme only, not Caribbean |
+| Eloy Gutiérrez Menoyo | `CAL/CAL_Nico_Robin.jpg` | Nico Robin | One Piece | [Image source](https://www.pinterest.com/ideas/nico-robin-first-appearance/925829772216/) | Fictional pirate; maritime theme only, not Caribbean |
+| Manuel Uribarri | `CAL/CAL_Nami.jpg` | Nami | One Piece | [Image source](https://pinterest.com/ideas/portrait-nami-one-piece-wallpaper/929470846361) | Fictional pirate; maritime theme only, not Caribbean |
+| Rolando Cubela | `CAL/CAL_Jewelry_Bonney.jpg` | Jewelry Bonney | One Piece | [Image source](https://gamerant.com/one-piece-jewelry-bonney-facts-trivia/) | Fictional pirate; maritime theme only, not Caribbean |
+
+## CAN — Dominion of Canada
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Jacques Dextraze | `CAN/CAN_Ramona_Flowers.jpg` | Ramona Flowers | Scott Pilgrim Takes Off | [Image source](https://pinterest.com/ideas/scott-pilgrim-anime-ramona/905083968207) | Toronto-set anime; character originally from the US |
+| Jack Vance | `CAN/CAN_Kim_Pine.jpg` | Kim Pine | Scott Pilgrim Takes Off | [Image source](https://pinterest.com/ideas/scott-pilgrim-anime-kim/925965562818) | Toronto-set anime based on Canadian graphic novels |
+| Don C. Laubman | `CAN/CAN_Knives_Chau.jpg` | Knives Chau | Scott Pilgrim Takes Off | [Image source](https://www.pinterest.com/ideas/knives-chau-pfp/914667422350/) | Toronto-set anime based on Canadian graphic novels |
+| Ramsey Muir Withers | `CAN/CAN_Envy_Adams.jpg` | Envy Adams | Scott Pilgrim Takes Off | [Image source](https://www.pinterest.com/ideas/scott-pilgrim-takes-off-envy/941357101496/) | Toronto-set anime based on Canadian graphic novels |
