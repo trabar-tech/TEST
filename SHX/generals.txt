@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SHX_fu_zuoyi;Fu Zuoyi;FM;4;3;3;4;3;SHX_fu_zuoyi.jpg;Infantry Officer|Cavalry Officer|Career Officer|War Hero
+SHX_Dong_Qiwu;Dong Qiwu;G;3;3;2;2;3;SHX_Dong_Qiwu.jpg;Cavalry Officer|Career Officer
+SHX_Yang_Hucheng;Yang Hucheng;G;3;3;2;2;3;SHX_Yang_Hucheng.jpg;Infantry Officer|Career Officer
