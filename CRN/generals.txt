@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+CRN_Franz_Halder;Franz Halder;FM;4;3;3;4;3;CRN_Franz_Halder.jpg;Skilled Staffer|Old Guard|Brilliant Strategist|Organization First
+CRN_Eberhard_Kinzel;Eberhard Kinzel;G;3;2;3;3;2;CRN_Eberhard_Kinzel.jpg;Infantry Officer|Cautious|Old Guard
+CRN_Max_Sachsenheimer;Max Sachsenheimer;G;3;3;3;2;2;CRN_Max_Sachsenheimer.jpg;Engineer|Career Officer|Reckless|Inflexible Strategist
+CRN_Rudolf_Schmundt;Rudolf Schmundt;G;1;1;1;1;1;CRN_Rudolf_Schmundt.jpg;Politically Connected|Old Guard|Infantry Officer

@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+CLD_Diogenes_Gil;Diógenes Gil;FM;3;3;2;3;2;CLD_Diogenes_Gil.jpg;
+CLD_Eduardo_Bonitto;Eduardo Bónitto;G;3;3;2;1;1;CLD_Eduardo_Bonitto.jpg;Old Guard|Infantry Officer
+CLD_Gabriel_Puyana;Gabriel Puyana;G;2;2;2;2;2;;Infantry Officer
+CLD_Ignacio_Moreno_Guerrero;Ignacio Augusto Moreno Guerrero;G;2;2;1;2;2;;War Hero|Naval Liaison
+CLD_Jorge_Villamizar;Jorge E. Villamizar;G;2;3;2;2;2;;War Hero|Brilliant Strategist|Harsh Leader
+CLD_Walther_Kolle;Walther Kölle;G;2;1;2;2;1;CLD_Walther_Kolle.jpg;War Hero|Naval Liaison

@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+COG_Rolf_Steiner;Rolf Steiner;FM;2;1;1;3;2;COG_Rolf_Steiner.jpg;Brilliant Strategist
+COG_Gerd_von_Blottnitz;Gerd von Blottnitz;G;2;2;2;1;2;COG_Gerd_von_Blottnitz.jpg;Jungle Rat
+COG_Hugh_van_Oppen;Hugh van Oppen;G;2;2;3;1;1;COG_Hugh_van_Oppen.jpg;Trickster|Guerrilla Fighter
+COG_Friedrich_von_Mellenthin;Friedrich von Mellenthin;G;1;1;1;1;1;COG_Friedrich_von_Mellenthin.jpg;
+COG_Martin_Bormann_Jr;Martin Bormann Jr.;G;1;1;1;1;1;COG_Martin_Bormann_Jr.jpg;Politically Connected|Organizer
