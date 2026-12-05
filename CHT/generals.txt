@@ -1,10 +1,10 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CHT_Boris_Shepunov;Boris Shepunov;FM;3;1;4;3;2;CHT_Boris_Shepunov.jpg;Old Guard|Inflexible Strategist|Organizer|Unyielding Defender
-CHT_Grigory_Semyonov;Grigory Semyonov;FM;3;3;2;3;2;CHT_Grigory_Semyonov.jpg;Old Guard|Cavalry Officer|War Hero|Cavalry Leader|Charismatic
-CHT_Leonid_Chernykh;Leonid Chernykh;G;3;2;4;2;2;CHT_Leonid_Chernykh.jpg;Career Officer|Infantry Leader
-CHT_Nikolay_Kossov;Nikolay Kossov;G;3;3;1;4;2;CHT_Nikolay_Kossov.jpg;Old Guard|War Hero|Winter Specialist|Hill Fighter
-CHT_Vissarion_Mustafin;Vissarion Mustafin;G;3;4;1;2;3;CHT_Vissarion_Mustafin.jpg;Career Officer|War Hero|Engineer
-CHT_Vladimir_Abramov;Vladimir Abramov;G;3;2;2;4;2;CHT_Vladimir_Abramov.jpg;Career Officer|War Hero|Organizer
-CHT_Dmitry_Volkogonov;Dmitry Volkogonov;G;2;1;2;3;1;CHT_Dmitry_Volkogonov.jpg;Career Officer|Trickster
-CHT_Georgy_Dzhakelli;Georgy Dzhakelli;G;2;2;1;2;2;CHT_Georgy_Dzhakelli.jpg;Old Guard|Politically Connected|Skilled Staffer
-CHT_Leonid_Mustafin;Leonid Mustafin;G;2;2;2;1;2;CHT_Leonid_Mustafin.jpg;Bearer of Artillery|Cautious|Organizer
+CHT_Klara;Klara;FM;3;1;4;3;2;CHT_Klara.jpg;Old Guard|Inflexible Strategist|Organizer|Unyielding Defender
+CHT_Anastasia_Nikolaevna_Romanova;Anastasia Nikolaevna Romanova;FM;3;3;2;3;2;CHT_Anastasia_Nikolaevna_Romanova.jpg;Old Guard|Cavalry Officer|War Hero|Cavalry Leader|Charismatic
+CHT_Alina;Alina;G;3;2;4;2;2;CHT_Alina.jpg;Career Officer|Infantry Leader
+CHT_Lyudmila_Andreyevna_Ruslanova;Lyudmila Andreyevna Ruslanova;G;3;3;1;4;2;CHT_Lyudmila_Andreyevna_Ruslanova.jpg;Old Guard|War Hero|Winter Specialist|Hill Fighter
+CHT_Sofia_Golden_Hand;Sofia Golden Hand;G;3;4;1;2;3;CHT_Sofia_Golden_Hand.jpg;Career Officer|War Hero|Engineer
+CHT_Alisa_Mikhailovna_Kujou;Alisa Mikhailovna Kujou;G;3;2;2;4;2;CHT_Alisa_Mikhailovna_Kujou.jpg;Career Officer|War Hero|Organizer
+CHT_Maria_Mikhailovna_Kujou;Maria Mikhailovna Kujou;G;2;1;2;3;1;CHT_Maria_Mikhailovna_Kujou.jpg;Career Officer|Trickster
+CHT_Victor_Nikiforov;Victor Nikiforov;G;2;2;1;2;2;CHT_Victor_Nikiforov.jpg;Old Guard|Politically Connected|Skilled Staffer
+CHT_Yuri_Plisetsky;Yuri Plisetsky;G;2;2;2;1;2;CHT_Yuri_Plisetsky.jpg;Bearer of Artillery|Cautious|Organizer
