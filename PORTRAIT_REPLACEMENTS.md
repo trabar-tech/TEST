@@ -259,3 +259,25 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | André Kolingba | `CAF/CAF_Sewa.jpg` | Sewa | Iyanu | [Image source](https://shop.iyanutheseries.com/blogs/blog/what-is-iyanu-animated-series) | Nigerian Yoruba-inspired animation; not Central African |
 | Alexandre Banza | `CAF/CAF_Biyi.jpg` | Biyi | Iyanu | [Image source](https://bigrednerd.com/2024/05/20/all-nigerian-voice-cast-revealed-for-iyanu-series/) | Nigerian animation; character cropped from cast graphic, not Central African |
 | Jean-Bédel Bokassa | `CAF/CAF_Emi.jpg` | Emi | Iyanu | [Image source](https://bigrednerd.com/2024/05/20/all-nigerian-voice-cast-revealed-for-iyanu-series/) | Nigerian animation; character cropped from cast graphic, not Central African |
+
+## CHI — Republic of China
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Ye Peng | `CHI/CHI_Kyou_Kai.jpg` | Kyou Kai | Kingdom | [Image source](https://www.pinterest.com/ideas/kyou-kai-kingdom/943327084829/) | Ancient Chinese setting; fictionalized historical-era character |
+| Bao Wenyue | `CHI/CHI_Yo_Tan_Wa.jpg` | Yo Tan Wa | Kingdom | [Image source](https://www.pinterest.com/ideas/yotanwa-kingdom-anime/928844902431/) | Ancient Chinese setting; fictionalized historical-era character |
+| Hao Pengju | `CHI/CHI_Mou_Ten.jpg` | Mou Ten | Kingdom | [Image source](https://www.pinterest.com/ideas/mouten-kingdom-character/953175244117/) | Ancient Chinese setting; fictionalized historical-era character |
+| Hu Yukun | `CHI/CHI_Ou_Hon.jpg` | Ou Hon | Kingdom | [Image source](https://pinterest.com/ideas/ou-hon-kingdom-anime/930225455977) | Ancient Chinese setting; fictionalized historical-era character |
+| Ren Yuandao | `CHI/CHI_Shin.jpg` | Shin | Kingdom | [Image source](https://baike.baidu.com/en/item/Shin/1500836) | Ancient Chinese setting; fictionalized historical-era character |
+| Fu Shuangying | `CHI/CHI_Ka_Ryo_Ten.jpg` | Ka Ryo Ten | Kingdom | [Image source](https://www.pinterest.com/ideas/ka-ryo-ten-kingdom/924369160469/) | Ancient Chinese setting; fictionalized historical-era character |
+| Pang Bingxun | `CHI/CHI_Ou_Ki.jpg` | Ou Ki | Kingdom | [Image source](https://www.data-games.com/manga/serie/kingdom/personnages/ouki) | Ancient Chinese setting; fictionalized historical-era character |
+| Sun Dianying | `CHI/CHI_Ri_Boku.jpg` | Ri Boku | Kingdom | [Image source](https://www.anisearch.com/character/56318,li-mu) | Ancient Chinese setting; fictionalized historical-era character |
+| Xiong Jiandong | `CHI/CHI_Ei_Sei.jpg` | Ei Sei | Kingdom | [Image source](https://pinterest.com/ideas/kingdom-anime-ei-sei/909350142328) | Ancient Chinese setting; fictionalized historical-era character |
+| Luo Benli | `CHI/CHI_Kyou_Rei.jpg` | Kyou Rei | Kingdom | [Image source](https://mudae.net/character/5882704/Kyou%20Rei) | Ancient Chinese setting; fictionalized historical-era character; black-and-white manga art |
+
+## CHD — Republic of Chad
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Ibrahim Abatcha | `CHD/CHD_Morgiana.jpg` | Morgiana | Magi | [Image source](https://anime-icons.com/picture/5452) | Desert fantasy setting; not specifically Chadian |
+| Hissène Habré | `CHD/CHD_Alibaba_Saluja.jpg` | Alibaba Saluja | Magi | [Image source](https://pinterest.com/ideas/alibaba-saluja-fanart/906838577562) | Desert fantasy setting; not specifically Chadian |
