@@ -240,3 +240,22 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Jack Vance | `CAN/CAN_Kim_Pine.jpg` | Kim Pine | Scott Pilgrim Takes Off | [Image source](https://pinterest.com/ideas/scott-pilgrim-anime-kim/925965562818) | Toronto-set anime based on Canadian graphic novels |
 | Don C. Laubman | `CAN/CAN_Knives_Chau.jpg` | Knives Chau | Scott Pilgrim Takes Off | [Image source](https://www.pinterest.com/ideas/knives-chau-pfp/914667422350/) | Toronto-set anime based on Canadian graphic novels |
 | Ramsey Muir Withers | `CAN/CAN_Envy_Adams.jpg` | Envy Adams | Scott Pilgrim Takes Off | [Image source](https://www.pinterest.com/ideas/scott-pilgrim-takes-off-envy/941357101496/) | Toronto-set anime based on Canadian graphic novels |
+
+## CAO — Cameroon
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Félix-Roland Moumié | `CAO/CAO_Minga.jpg` | Minga | Minga and the Broken Spoon | [Image source](https://www.allocine.fr/film/fichefilm_gen_cfilm=266635.html) | Cameroonian animated film; poster crop |
+| Osendé Afana | `CAO/CAO_Erine_Evou.jpg` | Erine Evou | Aurion: Legacy of the Kori-Odan | [Image source](https://www.cgafrica.com/gallery/erine-evou-aurion-legacy-of-the-kori-odan-fan-art) | Fan art of a Cameroonian-developed video game character; not anime |
+| John Fru Ndi | `CAO/CAO_Enzo_Kori_Odan.jpg` | Enzo Kori Odan | Aurion: Legacy of the Kori-Odan | [Image source](https://aurion-legacy-koriodan-blog.tumblr.com/) | Cameroonian-developed video game character; not anime |
+| Kwame Ture | `CAO/CAO_Olori.jpg` | Olori | Iyanu | [Image source](https://www.iyanutheseries.com/) | Nigerian Yoruba-inspired animation; not Cameroonian |
+| Abel Kingué | `CAO/CAO_Toye.jpg` | Toye | Iyanu | [Image source](https://www.iyanutheseries.com/) | Nigerian Yoruba-inspired animation; not Cameroonian |
+| Ernest Ouandié | `CAO/CAO_Elder_Alapani.jpg` | Elder Alapani | Iyanu | [Image source](https://www.behindthevoiceactors.com/tv-shows/Iyanu/) | Nigerian Yoruba-inspired animation; not Cameroonian |
+
+## CAF — Central African Republic
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| André Kolingba | `CAF/CAF_Sewa.jpg` | Sewa | Iyanu | [Image source](https://shop.iyanutheseries.com/blogs/blog/what-is-iyanu-animated-series) | Nigerian Yoruba-inspired animation; not Central African |
+| Alexandre Banza | `CAF/CAF_Biyi.jpg` | Biyi | Iyanu | [Image source](https://bigrednerd.com/2024/05/20/all-nigerian-voice-cast-revealed-for-iyanu-series/) | Nigerian animation; character cropped from cast graphic, not Central African |
+| Jean-Bédel Bokassa | `CAF/CAF_Emi.jpg` | Emi | Iyanu | [Image source](https://bigrednerd.com/2024/05/20/all-nigerian-voice-cast-revealed-for-iyanu-series/) | Nigerian animation; character cropped from cast graphic, not Central African |

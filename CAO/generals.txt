@@ -1,7 +1,7 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CAO_Felix_Roland_Moumie;Félix-Roland Moumié;FM;3;2;2;3;3;CAO_Felix_Roland_Moumie.jpg;Media Personality|Charismatic|Organizer
-CAO_Osende_Afana;Osendé Afana;FM;2;3;1;2;1;CAO_Osende_Afana.jpg;Offensive Doctrine|Panzer Leader
-CAO_John_Fru_Ndi;John Fru Ndi;G;3;3;2;3;2;CAO_John_Fru_Ndi.jpg;Reckless|Harsh Leader
-CAO_Kwame_Ture;Kwame Ture;G;2;2;2;1;2;CAO_Kwame_Ture.jpg;Media Personality|Politically Connected|Infantry Officer
-CAO_Abel_Kingue;Abel Kingué;G;1;1;1;1;1;CAO_Abel_Kingue.jpg;Bearer of Artillery
-CAO_Ernest_Ouandie;Ernest Ouandié;G;1;1;1;1;1;CAO_Ernest_Ouandie.jpg;Cautious
+CAO_Minga;Minga;FM;3;2;2;3;3;CAO_Minga.jpg;Media Personality|Charismatic|Organizer
+CAO_Erine_Evou;Erine Evou;FM;2;3;1;2;1;CAO_Erine_Evou.jpg;Offensive Doctrine|Panzer Leader
+CAO_Enzo_Kori_Odan;Enzo Kori Odan;G;3;3;2;3;2;CAO_Enzo_Kori_Odan.jpg;Reckless|Harsh Leader
+CAO_Olori;Olori;G;2;2;2;1;2;CAO_Olori.jpg;Media Personality|Politically Connected|Infantry Officer
+CAO_Toye;Toye;G;1;1;1;1;1;CAO_Toye.jpg;Bearer of Artillery
+CAO_Elder_Alapani;Elder Alapani;G;1;1;1;1;1;CAO_Elder_Alapani.jpg;Cautious
