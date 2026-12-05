@@ -1,0 +1,3 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+AAG_Hans_Degen;Hans Degen;FM;3;3;3;2;2;AAG_Hans_Degen.jpg;Mountaineer|Adaptable
+AAG_Eduard_Zorn;Eduard Zorn;G;2;3;2;1;1;AAG_Eduard_Zorn.jpg;Mountaineer
