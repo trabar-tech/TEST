@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+HOL_jurgen_wagner;Jürgen Wagner;FM;3;2;2;4;3;HOL_jurgen_wagner.jpg;Career Officer|War Hero
+HOL_cornelis_van_geelkerken;Cornelis van Geelkerken;G;2;2;1;1;1;HOL_cornelis_van_geelkerken.jpg;Media Personality|Urban Assault Specialist
+HOL_meinoud_rost_van_tonningen;Meinoud Rost van Tonningen;G;2;2;1;1;1;HOL_meinoud_rost_van_tonningen.jpg;Harsh Leader
+HOL_henk_feldmeijer;Henk Feldmeijer;G;1;1;1;1;1;HOL_henk_feldmeijer.jpg;Harsh Leader
