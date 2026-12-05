@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+FTF_Murtala_Mohammed;Murtala Mohammed;FM;1;1;1;1;1;FTF_Murtala_Mohammed.jpg;
+FTF_Muhammadu_Buhari;Muhammed Buhari;G;1;1;1;1;1;FTF_Muhammadu_Buhari.jpg;
+FTF_Tunde_Idiagbon;Tunde Idiagbon;G;1;1;1;1;1;FTF_Tunde_Idiagbon.jpg;

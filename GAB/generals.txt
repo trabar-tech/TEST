@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+GAB_Nazaire_Boulingui;Nazaire Boulingui;G;3;2;3;3;2;GAB_Nazaire_Boulingui.jpg;
+GAB_Ba_Oumar;Ba Oumar;G;2;1;2;2;2;GAB_Ba_Oumar.jpg;
+GAB_Pierre_Kinganga;Pierre Kinganga;G;2;2;2;1;2;GAB_Pierre_Kinganga.jpg;
