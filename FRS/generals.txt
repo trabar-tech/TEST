@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+FRA_Charles_Huntziger;Charles Huntziger;FM;4;4;3;2;4;FRA_Charles_Huntziger.jpg;Old Guard|Offensive Doctrine
+FRA_Marcel_Carpentier;Marcel Carpentier;FM;3;3;3;2;2;FRA_Marcel_Carpentier.jpg;Offensive Doctrine
+FRA_Raoul_Salan;Raoul Salan;FM;3;4;3;1;2;FRA_Raoul_Salan.jpg;Organizer|Fast Planner|Charismatic
+FRA_Paul_Ely;Paul Ély;G;2;2;2;1;2;FRA_Paul_Ely.jpg;Commando|Desert Fox
+FRA_Marcel_Alessandri;Marcel Alessandri;G;1;1;1;1;1;FRA_Marcel_Alessandri.jpg;Old Guard|Jungle Rat

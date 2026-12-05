@@ -1,0 +1,14 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+FFR_Charles_de_Gaulle;Charles de Gaulle;FM;4;4;2;2;1;FFR_Charles_de_Gaulle.jpg;Old Guard|Desert Fox|War Hero|Panzer Leader
+FFR_Jean_Touzet_du_Vigier;Jean Touzet du Vigier;FM;4;2;2;1;4;FFR_Jean_Touzet_du_Vigier.jpg;Old Guard|Desert Fox|Expert Delegator
+FFR_Philippe_Leclerc;Philippe Leclerc;FM;4;3;2;2;3;FFR_Philippe_Leclerc.jpg;Old Guard|Desert Fox|Organizer|Logistics Wizard|Politically Connected
+FFR_Jacques_Massu;Jacques Massu;FM;3;2;3;1;1;FFR_Jacques_Massu.jpg;Old Guard|Jungle Rat
+FFR_Louis_Napoleon;Louis Napoléon;FM;3;2;2;1;4;FFR_Louis_Napoleon.jpg;Desert Fox|Politically Connected
+FFR_Marie_Pierre_Koenig;Marie-Pierre Kœnig;FM;3;4;1;3;1;FFR_Marie_Pierre_Koenig.jpg;Old Guard|Desert Fox|Panzer Leader
+FFR_Andre_Zeller;André Zeller;G;2;4;2;1;1;FFR_Andre_Zeller.jpg;Old Guard|Desert Fox|Infantry Officer
+FFR_Edgard_de_Larminat;Edgard de Larminat;G;2;4;2;1;1;FFR_Edgard_de_Larminat.jpg;Old Guard|Desert Fox|Bearer of Artillery
+FFR_Georges_Catroux;Georges Catroux;G;2;3;2;1;2;FFR_Georges_Catroux.jpg;Old Guard|Skilled Staffer|Desert Fox
+FFR_Joseph_de_Goislard_de_Monsabert;Joseph de Goislard de Monsabert;G;2;4;2;1;1;FFR_Joseph_de_Goislard_de_Monsabert.jpg;Old Guard|Desert Fox|Infantry Officer|Infantry Leader|Infantry Expert
+FFR_Maurice_Challe;Maurice Challe;G;2;3;2;3;1;FFR_Maurice_Challe.jpg;Old Guard|Desert Fox|Trickster
+FFR_Raoul_Magrin_Vernerey;Raoul Magrin-Vernerey;G;2;4;2;1;1;FFR_Raoul_Magrin_Vernerey.jpg;Old Guard|Desert Fox|Infantry Officer
+FFR_Gaston_Palewski;Gaston Palewski;G;1;2;2;1;1;FFR_Gaston_Palewski.jpg;Old Guard|Desert Fox|Politically Connected
