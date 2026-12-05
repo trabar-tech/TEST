@@ -1,3 +1,3 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-ADL_Manuel_Esquivias;Manuel Esquivias Franco;FM;2;1;1;2;2;ADL_Manuel_Esquivias.jpg;Career Officer
-ADL_Urbano_Orad;Urbano Orad de la Torre;G;2;1;1;1;1;ADL_Urbano_Orad.jpg;
+ADL_Viola;Viola;FM;2;1;1;2;2;ADL_Viola.jpg;Career Officer
+ADL_Rebecca;Rebecca;G;2;1;1;1;1;ADL_Rebecca.jpg;
