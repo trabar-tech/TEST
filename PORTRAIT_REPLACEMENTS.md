@@ -197,3 +197,26 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Michel Micombero | `BRD/BRD_Temwe.jpg` | Temwe | Supa Team 4 | [Image source](https://cartoongoodies.com/png_images/supa-team-4-temwe-png-image/) | Zambian-set 3D animation; not Burundian |
 | Alexis Nimubona | `BRD/BRD_Komana_Mwiinga.jpg` | Komana Mwiinga | Supa Team 4 | [Image source](https://cartoongoodies.com/png_images/supa-team-4-komana-mwiinga-png-image/) | Zambian-set 3D animation; not Burundian |
 | Thomas Ndabemeye | `BRD/BRD_Zee.jpg` | Zee | Supa Team 4 | [Image source](https://cartoongoodies.com/character/supa-team-4/) | Zambian-set 3D animation; not Burundian |
+
+## BRY — Buryatia
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Ilya Baldinov | `BRY/BRY_Kiroranke.jpg` | Kiroranke | Golden Kamuy | [Image source](https://www.animecharactersdatabase.com/characters.php?id=102425) | Sakhalin indigenous character, not Buryat |
+| Mikhail Markheev | `BRY/BRY_Amir_Halgal.jpg` | Amir Halgal | A Bride’s Story | [Image source](https://reddit.com/r/TopCharacterDesigns/comments/1emk6sz/amir_halgal_from_bride_stories_by_kaoru_mori) | Central Asian historical manga; not Buryat |
+| Badma Zhabon | `BRY/BRY_Wilk.jpg` | Wilk | Golden Kamuy | [Image source](https://animecharactersdatabase.com/characters.php?id=125131) | Sakhalin connection; not Buryat |
+| Boris Slutsky | `BRY/BRY_Pariya.jpg` | Pariya | A Bride’s Story | [Image source](https://chuodori.wordpress.com/tag/pariya/) | Central Asian historical manga; not Buryat |
+| Evgeny Gurevich | `BRY/BRY_Armut_Aishe.jpg` | Armut Aishe | Altair: A Record of Battles | [Image source](https://www.anisearch.com/anime/12124,altair-a-record-of-battles/characters) | Turkish-inspired fiction; broad Eurasian match |
+| Gurzhap Ochirov | `BRY/BRY_Enonoka.jpg` | Enonoka | Golden Kamuy | [Image source](https://neoapo.com/en/characters/40055) | Nivkh character, not Buryat |
+| Namsaray Badmazhabe | `BRY/BRY_Cikapasi.jpg` | Cikapasi | Golden Kamuy | [Image source](https://www.animecharactersdatabase.com/characters.php?id=102438&more=) | Ainu character, not Buryat |
+| Vladilen Furman | `BRY/BRY_Genjirou_Tanigaki.jpg` | Genjirou Tanigaki | Golden Kamuy | [Image source](https://www.animecharactersdatabase.com/characters.php?id=90277) | Japanese soldier; northern setting only, not Buryat |
+
+## BSQ — Basque Republic
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Pablo Beldarrain Olalde | `BSQ/BSQ_Berezi.jpg` | Berezi | Hetalia fan character | [Image source](https://deviantart.com/asunaxmeimu/art/Profile-Basque-176155284) | Fan-made Basque personification, artwork credited to yuki-natsumi |
+| Xabier Zumalde | `BSQ/BSQ_Rio_Kazumiya.jpg` | Rio Kazumiya | Sound of the Sky | [Image source](https://www.deviantart.com/xboite720/art/Rio-Kazumiya-Sora-no-Woto-583371026) | Fictional setting visually inspired by Spanish town of Cuenca; not Basque |
+| Modesto Arámbarri Gallastegui | `BSQ/BSQ_Filicia_Heidemann.jpg` | Filicia Heidemann | Sound of the Sky | [Image source](https://anisearch.de/character/10187,felicia-heidemann) | Spanish-inspired fictional setting; not Basque |
+| Joseba Elósegui Odriozola | `BSQ/BSQ_Kureha_Suminoya.jpg` | Kureha Suminoya | Sound of the Sky | [Image source](https://www.behindthevoiceactors.com/characters/Sound-of-the-Sky/Kureha-Suminoya/) | Spanish-inspired fictional setting; not Basque |
+| Kepa Ordoki Vázquez | `BSQ/BSQ_Noel_Kannagi.jpg` | Noel Kannagi | Sound of the Sky | [Image source](https://www.anisearch.com/character/10176,noel-kannagi) | Spanish-inspired fictional setting; not Basque |
