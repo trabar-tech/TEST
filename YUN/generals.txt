@@ -1,0 +1,12 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+YUN_ye_jianying;Ye Jianying;FM;5;3;4;5;5;YUN_ye_jianying.jpg;Trickster|Organizer|Thorough Planner|Guerrilla Fighter
+YUN_lu_han;Lu Han;FM;3;3;2;2;2;YUN_lu_han.jpg;Infantry Officer|Inflexible Strategist
+YUN_li_mi;Li Mi;G;4;3;2;4;5;YUN_li_mi.jpg;Infantry Officer|Trickster|Urban Assault Specialist|Improvisation Expert
+YUN_song_xilian;Song Xilian;G;4;4;3;4;2;YUN_song_xilian.jpg;War Hero|Infantry Officer|Brilliant Strategist
+YUN_yang_dezhi;Yang Dezhi;G;4;3;4;2;3;YUN_yang_dezhi.jpg;Trickster|Guerrilla Fighter
+YUN_yang_chengwu;Yang Chengwu;G;3;4;2;2;3;YUN_yang_chengwu.jpg;Trickster|Guerrilla Fighter
+YUN_zeng_wanzhong;Zeng Wanzhong;G;3;1;3;1;2;YUN_zeng_wanzhong.jpg;Inflexible Strategist
+YUN_zeng_zesheng;Zeng Zesheng;G;3;2;2;2;3;YUN_zeng_zesheng.jpg;Career Officer
+YUN_zhang_chong;Zhang Chong;G;3;3;3;2;3;YUN_zhang_chong.jpg;Engineer|Scavenger|Trickster|Hill Fighter|Improvisation Expert
+YUN_an_enpu;An Enpu;G;2;2;3;2;2;YUN_an_enpu.jpg;Infantry Officer
+YUN_sun_du;Sun Du;G;2;2;3;1;1;YUN_sun_du.jpg;Old Guard

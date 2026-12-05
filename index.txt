@@ -1,0 +1,230 @@
+# tag;country;generals
+AAA;Argentine Antarctic Sector;2
+AAC;Chilean Antarctic Territory;2
+AAG;Neuschwabenland;2
+AAO;OFN Antarctic Administration;2
+ADL;Republic of Andalusia;2
+ADY;Adygea;2
+AGS;Angriffsgruppe Steiner;1
+ALB;Albania;2
+ALG;French Algeria;4
+ALT;Oyrotia;2
+AMR;Amur;4
+ANC;African National Congress;7
+ANG;Republic of Angola;5
+APF;Arische Volksfront;1
+ARG;Argentine Republic;9
+ARM;Republic of Armenia;3
+AST;Commonwealth of Australia;7
+AUS;Gebirgsjägerkern Ostmark;1
+AYR;Aïr;2
+AZH;Azad Hind Government;9
+AZW;Azawad;5
+BFR;Biafra;1
+BHU;Bhutan;3
+BKF;Haute-Volta;6
+BKR;Bashkortostan;1
+BLR;Republic of Belarus;4
+BOL;Republic of Bolivia;5
+BOR;Afrikaner Volkstaat;1
+BOV;Ukrainian State;13
+BRA;United States of Brazil;25
+BRD;Republic of Burundi;3
+BRG;Ordensstaat Burgund;15
+BRY;BRY;8
+BSQ;Basque Republic;5
+CAF;Bêafrîkan Republic;3
+CAL;Caribbean Legion;6
+CAN;Dominion of Canada;4
+CAO;Cameroon;6
+CAU;Reichskommissariat Kaukasien;7
+CDL;Carnarvon Defense League;3
+CFS;Congolese Republic;3
+CHD;Republic of Chad;2
+CHI;Republic of China;10
+CHL;Republic of Chile;28
+CHT;Chita;9
+CLC;New Granada;12
+CLD;Second Patriotic Army;6
+CLL;Colombian Revolutionary Union;21
+CNT;Catalan Popular Front;5
+COG;Republic of Congo;5
+COL;COL;18
+CRN;Militärverwaltung der Britischen Inseln;4
+CTL;Republic of Catalonia;4
+CUB;Republic of Cuba;3
+CZE;Wehrkreis XIX;3
+DAH;Dahomey;7
+DEN;Kingdom of Denmark;3
+DOM;Dominican Republic;7
+DRL;Dirlewanger Brigade;4
+DSG;Deutsche Notstandsregierung;1
+DSH;Schwarze Bande;1
+ENG;United Kingdom;27
+FAV;Free Aviators;1
+FEN;Free Britain;33
+FFR;Free France;13
+FGB;Firipin Gunseibu;1
+FGR;Groupes Nationalistes Révolutionnaires;1
+FHH;Deutsches Reich;1
+FIN;Republic of Finland;6
+FPG;Freikorps "Berserker";1
+FRD;French Resistance;3
+FRS;French State;5
+FRV;French Revolutionaries;3
+FSP;Freistaat Prußen;1
+FSR;Kingdom of Spain;4
+FTF;Fuuta Massina;3
+FUK;Ukrainian People's Republic;10
+FZL;Spanish National Council;1
+GAB;Republic of Orungu;3
+GAL;Galician Republic;4
+GAN;Northwestern Security Command;2
+GAY;GAY;6
+GER;Großgermanisches Reich;56
+GGN;Generalgouvernement;5
+GHA;Ghana;9
+GNB;Guinea-Bissau;1
+GNG;GNG;6
+GNS;Kingdom of Portugal;7
+GOR;Gorky;9
+GRE;GRE;9
+GRO;Afrikaner-Abwehrfront;5
+GUC;Guiana-Caiena;1
+GUI;Republic of Guinea;6
+GUX;Guangxi Province;2
+GUY;Guyana;2
+GUZ;Guizhou Province;1
+HAC;HAC;3
+HAI;Haiti;4
+HAU;Sokoto;4
+HOL;HOL;4
+IBR;Iberian Union;17
+IEA;IEA;16
+ILG;ILG;4
+IME;IME;3
+IND;Republic of India;9
+INS;Republic of Indonesia;14
+IRB;Baluchi Liberation Front;1
+IRC;Shahdom of Iran;2
+IRE;Republic of Ireland;4
+IRI;Islamic Republic of Iran;5
+IRK;IRK;11
+IRL;Democratic Republic of Iran;5
+ISS;Schlesischer Industriebund;1
+ITA;Regno D'Italia;40
+JAP;Dai-Nippon Teikoku;14
+KAL;Siberian Workers' Federation;1
+KAY;Kayes Government;4
+KAZ;Kazakh Soviet Socialist Republic;5
+KEM;Kemerovo;8
+KHP;Kampfgruppe Heilige Pflicht;1
+KLB;Sicherheitsdienst des Reichsführers-SS;1
+KMC;Kamchatka;2
+KOM;Komi;22
+KRS;KRS;4
+KSS;Kommandostab Waffen-SS;2
+KTG;State of Katanga;3
+KYR;Kyrgyz Soviet Socialist Republic;4
+LHH;Leibstandarte Heinrich Himmler;1
+LIB;Liberia;4
+LTH;LTH;3
+LUO;Luoland;3
+MAD;French Madagascar;8
+MAG;Magadan;4
+MAN;Empire of Manchuria;10
+MAU;Mauritania;8
+MEX;United Mexican States;5
+MGN;Magnitogorsk;3
+MLI;Republic of Mali;3
+MLY;Federation of Malaya;5
+MNT;MNT;2
+MOR;Sultanate of Morocco;6
+MPR;Murmansk People's Republic;6
+MST;Vereinigte Ostlandliga;1
+MZB;East Africa;1
+NOR;NOR;3
+NOV;Novosibirsk;11
+NZL;New Zealand;8
+OER;Militärisches Sondergericht des Reiches;1
+OKL;Oberkommando der Luftwaffe;1
+OMS;Omsk;11
+ONG;ONG;5
+ORE;Orenburg;3
+OST;Reichskommissariat Ostland;17
+PAC;First Paraguayan Corps;1
+PAK;Islamic Republic of Pakistan;2
+PAN;Republic of Panama;4
+PAR;Republic of Paraguay;1
+PER;Imperial State of Iran;10
+POL;Polish Home Army;5
+POR;Portuguese Republic;7
+PPR;Portuguese People's Front;6
+PRC;People's Revolutionary Council;10
+PRM;Perm;6
+QIN;NRA 40th Army Group;2
+RMB;State of Nyasaland;2
+RMN;LEGIO IX HISPANIA;6
+RPP;Portuguese Republic;6
+RWA;Republic of Rwanda;2
+SAA;Reich of Evil;54
+SAB;Gosudarstvo of the Great Trial;124
+SAF;Union of South Africa;12
+SAM;Samara;12
+SBA;SBA;7
+SCO;Scotland;10
+SEN;Senegal;6
+SHO;Shōnan;4
+SHX;Jinshaan Administrative Office;3
+SIC;Shisen Gunseikan;1
+SIE;Sierra Leone;6
+SLG;SLG;3
+SLO;Slovak Republic;4
+SNM;San Marino;1
+SNS;Syrian National State;1
+SPR;Spanish Republic;6
+SPS;Spanish National Junta;7
+SRT;Armeeverband "Freies Europa";3
+SSF;SS-Kampfgruppe Fegelein;1
+SSL;SS-Ordensstaat Lothringen;1
+SSN;SS-Arbeitslager Nürnberg;1
+SSW;SS-Oberabschnitt Westfalen;1
+STC;Oriental Republic of Santa Cruz;3
+SVR;Sverdlovsk;13
+SWZ;SWZ;5
+SYR;Syrian Republic;1
+TAJ;Tajik Soviet Socialist Republic;1
+TAR;Tatarstan;2
+TBA;Asturian Socialist Republic;5
+TML;Autonomous Soviet Liberation Army;1
+TMP;Kazakh Purification Army;2
+TNZ;Republic of Tanganyika;3
+TOM;Tomsk;9
+TRK;Turkmen Soviet Socialist Republic;4
+TUN;TUN;1
+TUR;Republic of Turkey;7
+TYM;Tyumen;9
+UGD;UGD;5
+UKR;Reichskommissariat Ukraine;10
+UKS;Ukrainian Socialist Soviet Republic;6
+UPO;United Partisan Organization;3
+URG;Uruguay;5
+URL;Ural League;4
+USA;United States of America;14
+USC;Central African Republic;1
+UTL;Turkestan Legion;3
+UZB;Uzbek Soviet Socialist Republic;2
+VOL;VOL;5
+VOR;Vorkuta;3
+VYT;Vyatka;11
+WAL;Wales;9
+WRS;West Russian Revolutionary Front;18
+XIK;NRA 24th Army;1
+XIN;Xinjiang Border Defense Administration;2
+YAK;Sakha Republic;2
+YGR;Yugra;3
+YOR;Yorubaland;5
+YUN;Yunnan Province;11
+ZAM;Republic of Zambia;3
+ZAR;Zarmaganda;2
+ZLT;Zlatoust;4
