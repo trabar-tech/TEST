@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+DEN_Hermann_von_Hanneken;Hermann von Hanneken;FM;2;2;1;2;2;DEN_Hermann_von_Hanneken.jpg;
+DEN_Gunther_Pancke;Günther Pancke;G;1;2;1;1;1;DEN_Gunther_Pancke.jpg;
+DEN_Knud_Borge_Martinsen;Knud Børge Martinsen;G;1;1;1;1;1;DEN_Knud_Borge_Martinsen.jpg;
