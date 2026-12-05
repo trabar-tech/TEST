@@ -341,3 +341,30 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Antoni Blàvia i Esquirol | `CTL/CTL_Kanata_Sorami.jpg` | Kanata Sorami | Sound of the Sky | [Image source](https://deviantart.com/deokristady/art/Kanata-Sorami-506365909) | Spanish-inspired fictional setting; not Catalan |
 | Frederic Escofet i Alsina | `CTL/CTL_Yumina.jpg` | Yumina | Sound of the Sky | [Image source](https://www.animecharactersdatabase.com/br/characters.php?id=30683) | Spanish-inspired fictional setting; not Catalan |
 | Josep María Benet i de Caparà | `CTL/CTL_Antonio_Fernandez_Carriedo.jpg` | Antonio Fernandez Carriedo | Hetalia | [Image source](https://www.animecharactersdatabase.com/characters.php?id=22507) | Personification of Spain, not specifically Catalonia |
+
+## DRL — Dirlewanger Brigade
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Oskar Dirlewanger | `DRL/DRL_The_Major.jpg` | The Major | Hellsing Ultimate | [Image source](https://www.anisearch.com/character/19293,major) | Fictional villain leading a violent Nazi remnant |
+| Fritz Schmedes | `DRL/DRL_Zorin_Blitz.jpg` | Zorin Blitz | Hellsing Ultimate | [Image source](https://www.zerochan.net/Zorin+Blitz) | Fictional villain in a violent Nazi remnant; fan art |
+| Gennady Karkov | `DRL/DRL_Rip_Van_Winkle.jpg` | Rip Van Winkle | Hellsing Ultimate | [Image source](https://www.pinterest.com/ideas/rip-van-winkle-hellsing-anime/937607199249/) | Fictional villain in a violent Nazi remnant |
+| Kallistros Thielecke | `DRL/DRL_Schrodinger.jpg` | Schrodinger | Hellsing Ultimate | [Image source](https://animecharactersdatabase.com/characters.php?id=33886) | Fictional villain in a violent Nazi remnant |
+
+## FAV — Free Aviators
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Nazhmetdin Zhumazhanov | `FAV/FAV_Arman_Bekov.jpg` | Arman Bekov | Hetalia fan character | [Image source](https://www.deviantart.com/white-wolf-terra/art/Hetalia-OC-Kazakhstan-322729132) | Kazakhstan fan personification; invented name; not an aviator |
+
+## FGB — Philippine Military Administration
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Takayama Shinobu | `FGB/FGB_Yoshika_Miyafuji.jpg` | Yoshika Miyafuji | Strike Witches | [Image source](https://baike.baidu.com/en/item/Miyafuji%20Yoshika/3507010) | Fictional Japanese-inspired pilot; not tied to the Philippines |
+
+## FGR — French nationalist group
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Mark Fredriksen | `FGR/FGR_Ruka_Oshida.jpg` | Ruka Oshida | Girls und Panzer | [Image source](https://www.zerochan.net/Oshida+Ruka) | French-inspired school tank commander; not a French nationalist |
