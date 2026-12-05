@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CTL_Vicente_Guarner;Vicente Guarner i Vivanco;FM;3;2;2;2;2;CTL_Vicente_Guarner.jpg;Infantry Officer
-CTL_Antoni_Blavia;Antoni Blàvia i Esquirol;G;2;1;1;2;2;CTL_Antoni_Blavia.jpg;
-CTL_Frederic_Escofet;Frederic Escofet i Alsina;G;2;1;2;2;1;CTL_Frederic_Escofet.jpg;Skilled Staffer
-CTL_Josep_Maria_Benet;Josep María Benet i de Caparà;G;2;1;1;3;1;CTL_Josep_Maria_Benet.jpg;Trickster|Guerrilla Fighter
+CTL_Jordi_Soler;Jordi Soler;FM;3;2;2;2;2;CTL_Jordi_Soler.jpg;Infantry Officer
+CTL_Kanata_Sorami;Kanata Sorami;G;2;1;1;2;2;CTL_Kanata_Sorami.jpg;
+CTL_Yumina;Yumina;G;2;1;2;2;1;CTL_Yumina.jpg;Skilled Staffer
+CTL_Antonio_Fernandez_Carriedo;Antonio Fernandez Carriedo;G;2;1;1;3;1;CTL_Antonio_Fernandez_Carriedo.jpg;Trickster|Guerrilla Fighter
