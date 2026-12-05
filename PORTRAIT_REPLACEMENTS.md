@@ -303,3 +303,22 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Eloy Gutiérrez Menoyo | `CUB/CUB_Nico_Robin.jpg` | Nico Robin | One Piece | [Image source](https://www.pinterest.com/ideas/nico-robin-first-appearance/925829772216/) | Same original general as CAL: reused assignment; fictional pirate, not Cuban |
 | Rolando Cubela Secades | `CUB/CUB_Jewelry_Bonney.jpg` | Jewelry Bonney | One Piece | [Image source](https://gamerant.com/one-piece-jewelry-bonney-facts-trivia/) | Same original general as CAL: reused assignment; fictional pirate, not Cuban |
 | Rolando Masferrer | `CUB/CUB_Cuba.jpg` | Cuba | Hetalia | [Image source](https://www.animecharactersdatabase.com/characters.php?id=24239) | Cuban national personification |
+
+## DEN — Kingdom of Denmark
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Hermann von Hanneken | `DEN/DEN_Canute.jpg` | Canute | Vinland Saga | [Image source](https://www.oneesports.gg/anime/who-is-canute-in-vinland-saga/) | Fictionalized Danish king |
+| Günther Pancke | `DEN/DEN_Thorkell.jpg` | Thorkell | Vinland Saga | [Image source](https://mywaifulist.moe/waifu/thorkell-vinland-saga) | Danish Viking-era warrior |
+| Knud Børge Martinsen | `DEN/DEN_Askeladd.jpg` | Askeladd | Vinland Saga | [Image source](https://www.crunchyroll.com/news/features/2026/11/11/anime-villains-askeladd) | Danish-Welsh Viking commander |
+
+## FIN — Republic of Finland
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Yrjö Ilmari Keinonen | `FIN/FIN_Mika.jpg` | Mika | Girls und Panzer | [Image source](https://www.animecharactersdatabase.com/characters.php?id=91511) | Finnish-inspired Continuation school tank commander |
+| Sakari Simelius | `FIN/FIN_Aki.jpg` | Aki | Girls und Panzer | [Image source](https://mywaifulist.moe/waifu/aki-2) | Finnish-inspired Continuation school tank crew |
+| Adolf Ehrnrooth | `FIN/FIN_Mikko.jpg` | Mikko | Girls und Panzer | [Image source](https://www.anisearch.com/character/56820,mikko) | Finnish-inspired Continuation school tank crew |
+| Kaarlo Olavi Leinonen | `FIN/FIN_Jouko.jpg` | Jouko | Girls und Panzer | [Image source](https://www.zerochan.net/Jouko+(GIRLS+und+PANZER)) | Finnish-inspired Continuation school sniper |
+| Yrjö Ilmari Keinonen | `FIN/FIN_Sofia_Valmet.jpg` | Sofia Valmet | Jormungand | [Image source](https://www.absoluteanime.com/jormungand/valmet) | Finnish former soldier; original record ID identifies Armas Eino Martola despite duplicated display name |
+| Ensio Siilasvuo | `FIN/FIN_Nikka_Edvardine_Katajainen.jpg` | Nikka Edvardine Katajainen | Brave Witches | [Image source](https://www.animecharactersdatabase.com/characters.php?id=82072) | Finland-inspired Suomus pilot; character sheet crop |

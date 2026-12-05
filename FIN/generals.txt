@@ -1,7 +1,7 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-FIN_Yrjo_Ilmari_Keinonen;Yrjö Ilmari Keinonen;FM;3;2;3;2;3;FIN_Yrjo_Ilmari_Keinonen.jpg;Politically Connected|Media Personality|Defensive Doctrine
-FIN_Sakari_Simelius;Sakari Simelius;G;3;3;2;2;3;FIN_Sakari_Simelius.jpg;Infantry Leader
-FIN_Adolf_Ehrnrooth;Adolf Ehrnrooth;G;2;3;1;2;1;FIN_Adolf_Ehrnrooth.jpg;Panzer Leader|Politically Connected
-FIN_Kaarlo_Olavi_Leinonen;Kaarlo Olavi Leinonen;G;2;1;2;2;2;FIN_Kaarlo_Olavi_Leinonen.jpg;Engineer|Fortress Buster
-FIN_Armas_Eino_Martola;Yrjö Ilmari Keinonen;G;2;2;2;2;1;FIN_Armas_Eino_Martola.jpg;Infantry Leader
-FIN_Ensio_Siilasvuo;Ensio Siilasvuo;G;1;1;1;1;1;FIN_Ensio_Siilasvuo.jpg;Ambusher
+FIN_Mika;Mika;FM;3;2;3;2;3;FIN_Mika.jpg;Politically Connected|Media Personality|Defensive Doctrine
+FIN_Aki;Aki;G;3;3;2;2;3;FIN_Aki.jpg;Infantry Leader
+FIN_Mikko;Mikko;G;2;3;1;2;1;FIN_Mikko.jpg;Panzer Leader|Politically Connected
+FIN_Jouko;Jouko;G;2;1;2;2;2;FIN_Jouko.jpg;Engineer|Fortress Buster
+FIN_Sofia_Valmet;Sofia Valmet;G;2;2;2;2;1;FIN_Sofia_Valmet.jpg;Infantry Leader
+FIN_Nikka_Edvardine_Katajainen;Nikka Edvardine Katajainen;G;1;1;1;1;1;FIN_Nikka_Edvardine_Katajainen.jpg;Ambusher
