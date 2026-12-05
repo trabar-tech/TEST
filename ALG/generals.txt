@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+ALG_Antoine_Argoud;Antoine Argoud;G;3;2;2;2;2;;Old Guard|Infantry Officer
+ALG_Jean_Gardes;Jean Gardes;G;3;3;2;1;1;;Old Guard|Infantry Officer
+ALG_Joseph_Broizat;Joseph Broizat;G;3;3;2;1;1;;Old Guard|Infantry Officer
+ALG_Marcel_Bigeard;Marcel Bigeard;G;3;3;2;1;1;;Old Guard|Infantry Officer

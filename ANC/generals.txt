@@ -1,0 +1,8 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+ANC_Potlako_Leballo;Potlako Leballo;FM;3;2;1;3;3;ANC_Potlako_Leballo.jpg;War Hero|Charismatic|Infantry Leader
+ANC_Chris_Hani;Chris Hani;FM;2;2;2;3;2;ANC_Chris_Hani.jpg;Media Personality|Brilliant Strategist|Trickster|Guerrilla Fighter
+ANC_Lennox_Lagu;Lennox Lagu;G;3;4;2;3;2;ANC_Lennox_Lagu.jpg;Harsh Leader|Infantry Leader
+ANC_Jacob_Zuma;Jacob Zuma;G;2;2;3;3;1;ANC_Jacob_Zuma.jpg;Reckless|Engineer
+ANC_John_Nyathi_Pokela;John Nyathi Poleka;G;2;2;2;1;2;ANC_John_Nyathi_Pokela.jpg;Reckless|Engineer
+ANC_Matooane_Mapefane;Matooane Mapefane;G;2;3;1;2;3;ANC_Matooane_Mapefane.jpg;Trickster|Desert Fox
+ANC_Vusumzi_Make;Vusumzi Make;G;1;1;2;3;2;ANC_Vusumzi_Make.jpg;Politically Connected|Organizer

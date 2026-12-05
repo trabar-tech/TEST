@@ -1,0 +1,2 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+HWL_Otto_Skorzeny;Otto Skorzeny;G;4;4;2;4;3;HWL_Otto_Skorzeny.jpg;War Hero|Cautious|Commando
