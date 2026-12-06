@@ -374,15 +374,15 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Original general | Portrait file | Character | Series | Image source | Theme |
 |---|---|---|---|---|---|
 | Joseph Kasa-Vubu | `CFS/CFS_Zaiire.jpg` | Zaiire | Zaiire: Prince of Kongo | [Image source](https://www.firstcomicsnews.com/zaiire-the-prince-of-kongo/) | Kongo-inspired superhero; comic art, not anime |
-| Victor Lundula | `CFS/CFS_Prince_Loseno.jpg` | Prince Loseno | Prince Loseno | [Image source](https://www.senscritique.com/film/Prince_Loseno/40806833) | Congolese animated film; stop-motion puppet, not anime |
-| Maurice Mpolo | `CFS/CFS_Princess_Fatou.jpg` | Princess Fatou | The Woman with Three Husbands | [Image source](https://www.imdb.com/es/title/tt3649130/) | Burkinabè-Canadian animation based on Congolese folklore; poster crop |
+| Victor Lundula | `CFS/CFS_Prince_Loseno.jpg` | Prince Loseno | Prince Loseno | [Image source](https://www.imdb.com/title/tt0463167/) | Congolese animated film still; stop-motion puppet, not anime |
+| Maurice Mpolo | `CFS/CFS_Malika.jpg` | Malika | Malika: Warrior Queen | [Image source](https://youneekstudios.com/characters/malika/) | Replaces Fatou; African-inspired fantasy comic character, not Congolese or period-specific; also used in BKF |
 
 ## COG — Republic of Congo
 
 | Original general | Portrait file | Character | Series | Image source | Theme |
 |---|---|---|---|---|---|
-| Rolf Steiner | `COG/COG_Pip_Bernadotte.jpg` | Pip Bernadotte | Hellsing Ultimate | [Image source](https://www.pinterest.com/ideas/hellsing-pip-bernadotte/918717109726/) | French mercenary commander; not Congolese |
+| Rolf Steiner | `COG/COG_Pip_Bernadotte.jpg` | Pip Bernadotte | Hellsing Ultimate | [Image source](https://www.pinterest.com/ideas/hellsing-ultimate-pip-bernadotte/896284369962/) | French mercenary commander; not Congolese |
 | Gerd von Blottnitz | `COG/COG_Lehm_Brick.jpg` | Lehm Brick | Jormungand | [Image source](https://www.absoluteanime.com/jormungand/lehm) | American mercenary; not Congolese |
 | Hugh van Oppen | `COG/COG_Lutz.jpg` | Lutz | Jormungand | [Image source](https://www.pinterest.com/pin/297659856601148932/) | German mercenary; not Congolese |
-| Friedrich von Mellenthin | `COG/COG_Wiley.jpg` | Wiley | Jormungand | [Image source](https://animecharactersdatabase.com/characters.php?id=45040) | Mercenary explosives expert; not Congolese |
+| Friedrich von Mellenthin | `COG/COG_Wiley.jpg` | Wiley | Jormungand | [Image source](https://tenor.com/view/anime-jormungand-wiley-explode-gif-15960752) | Mercenary explosives expert; not Congolese |
 | Martin Bormann Jr. | `COG/COG_Koko_Hekmatyar.jpg` | Koko Hekmatyar | Jormungand | [Image source](https://thefinalrumble.miraheze.org/wiki/Koko_Hekmatyar) | Arms dealer and mercenary leader; not Congolese |
