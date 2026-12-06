@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
 CFS_Zaiire;Zaiire;FM;2;1;2;2;2;CFS_Zaiire.jpg;
 CFS_Prince_Loseno;Prince Loseno;G;3;2;2;3;3;CFS_Prince_Loseno.jpg;
-CFS_Princess_Fatou;Princess Fatou;G;2;2;2;2;1;CFS_Princess_Fatou.jpg;
+CFS_Malika;Malika;G;2;2;2;2;1;CFS_Malika.jpg;
