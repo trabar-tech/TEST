@@ -436,3 +436,33 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Original general | Portrait file | Character | Series | Image source | Theme |
 |---|---|---|---|---|---|
 | Amílcar Cabral | `GNB/GNB_Yasuke.jpg` | Yasuke | Yasuke | [Image source](https://collider.com/lakeith-stanfield-netflix-anime-yasuke-new-show-release-date-images/) | African-born samurai in Japanese fantasy anime; origins uncertain, not established as Guinea-Bissauan; 16th-century setting |
+
+## GAL
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Luís Barreiro Paradela | `GAL/GAL_Riku_Doldo_III.jpg` | Riku Doldo III | One Piece | [Image source](https://baike.baidu.com/en/item/Riku%20Dold%20III/3313702) | King of Spanish-inspired Dressrosa; fictional and not specifically Galician |
+| Andrés Freire Conde | `GAL/GAL_Kyros.jpg` | Kyros | One Piece | [Image source](https://pinterest.com/ideas/kyros-one-piece-anime/948146549543) | Dressrosa fighter; Spanish-inspired fictional setting, not Galician |
+| Avelino García García | `GAL/GAL_Scarlett.jpg` | Scarlett | One Piece | [Image source](https://wiki.sportskeeda.com/one-piece/scarlett-in-one-piece) | Dressrosa princess; civilian, not a commander; no Galician tie |
+| Ramón Garrido Vidal | `GAL/GAL_Rebecca.jpg` | Rebecca | One Piece | [Image source](https://pinterest.com/pin/606156431125623534) | Dressrosa gladiator, Spanish-inspired setting; reused from ADL |
+
+## GAN
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Tsuji Masanobu | `GAN/GAN_Tokushirou_Tsurumi.jpg` | Tokushirou Tsurumi | Golden Kamuy | [Image source](https://www.pinterest.com/ideas/golden-kamuy-lieutenant-tsurumi/925645661403/) | Imperial Japanese officer; fictional Hokkaido setting, not Gansu |
+| Zhang Lanfeng | `GAN/GAN_Hyakunosuke_Ogata.jpg` | Hyakunosuke Ogata | Golden Kamuy | [Image source](https://baike.baidu.com/en/item/Ogata%20Hyakunosuke/1457146) | Japanese military sniper; fictional Hokkaido setting, not Gansu |
+
+## GUX
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Xia Wei | `GUX/GUX_Kanki.jpg` | Kanki | Kingdom | [Image source](https://www.pinterest.com/ideas/kanki-general-kingdom-anime/906148857172/) | Ancient Chinese military general, not modern Guangxi |
+| Li Pinxian | `GUX/GUX_Tou.jpg` | Tou | Kingdom | [Image source](https://zerochan.net/Tou+(Kingdom)) | Ancient Chinese military general, not modern Guangxi |
+
+## GUY
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Cecil Clyde Martindale | `GUY/GUY_Michiko_Malandro.jpg` | Michiko Malandro | Michiko & Hatchin | [Image source](https://animecharactersdatabase.com/characters.php?id=15400) | Brazil-inspired fictional setting; not Guyanese or military |
+| Clarence Price | `GUY/GUY_Atsuko_Jackson.jpg` | Atsuko Jackson | Michiko & Hatchin | [Image source](https://www.animecharactersdatabase.com/characters.php?id=15397) | Police officer from Brazil-inspired fictional setting; not Guyanese |
