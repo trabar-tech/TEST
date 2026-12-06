@@ -1,2 +1,2 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-GNB_Amilcar_Cabral;Amílcar Cabral;G;1;1;1;1;1;GNB_Amilcar_Cabral.jpg;
+GNB_Abla_Pokou;Abla Pokou;G;4;3;3;5;4;GNB_Abla_Pokou.jpg;

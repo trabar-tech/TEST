@@ -410,3 +410,29 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Original general | Portrait file | Character | Series | Image source | Theme |
 |---|---|---|---|---|---|
 | Ulrich Wegener | `FPG/HWL_Theo_Magath.jpg` | Theo Magath | Attack on Titan | [Image source](https://www.aot.guide/characters/theo-magath) | Marleyan military commander; fictional setting, not German |
+
+## FSP
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Adolf Eichmann | `FSP/HWL_Gilbert_Beilschmidt.jpg` | Gilbert Beilschmidt | Hetalia | [Image source](https://baike.baidu.com/en/item/Gilbert%20Beilschmidt/1438769) | Personification of Prussia; stylized historical comedy |
+
+## FZL
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Miguel Ezquerra | `FZL/FZL_Donquixote_Doflamingo.jpg` | Donquixote Doflamingo | One Piece | [Image source](https://pinterest.com/ideas/doflamingo-hair/915939209718) | Villainous ruler of Spanish-inspired Dressrosa; fictional setting |
+
+## GAB
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Nazaire Boulingui | `GAB/GAB_Enzo_Kori_Odan.jpg` | Enzo Kori Odan | Aurion: Legacy of the Kori-Odan | [Image source](https://aurion-legacy-koriodan-blog.tumblr.com/) | Cameroonian video game, not Gabonese or anime; reused from CAO |
+| Ba Oumar | `GAB/GAB_Erine_Evou.jpg` | Erine Evou | Aurion: Legacy of the Kori-Odan | [Image source](https://www.cgafrica.com/gallery/erine-evou-aurion-legacy-of-the-kori-odan-fan-art) | Cameroonian game fan art, not Gabonese or anime; reused from CAO |
+| Pierre Kinganga | `GAB/GAB_Ogun_Montgomery.jpg` | Ogun Montgomery | Fire Force | [Image source](https://www.pinterest.com/ideas/ogun-montgomery/952957206182/) | African-inspired name; fictional setting, not specifically Gabonese |
+
+## GNB
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Amílcar Cabral | `GNB/GNB_Abla_Pokou.jpg` | Abla Pokou | Pokou, Princesse Ashanti | [Image source](https://www.francetvpro.fr/contenu-de-presse/34322) | West African historical legend in Ivorian animation; not Guinea-Bissau or anime, 18th-century setting |

@@ -167,3 +167,9 @@ Order: skill / attack / defense / planning / logistics.
 | DSH | Koume Akaboshi | 4 / 4 / 3 / 4 / 2 | 3 / 3 / 3 / 3 / 3 |
 | FHH | Johan Liebert | 2 / 2 / 1 / 2 / 2 | 4 / 2 / 3 / 5 / 5 |
 | FPG | Theo Magath | 3 / 3 / 2 / 3 / 2 | 5 / 5 / 5 / 5 / 4 |
+| FSP | Gilbert Beilschmidt | 4 / 4 / 3 / 2 / 2 | 4 / 4 / 3 / 3 / 3 |
+| FZL | Donquixote Doflamingo | 2 / 2 / 2 / 1 / 1 | 7 / 7 / 6 / 5 / 5 |
+| GAB | Enzo Kori Odan | 3 / 2 / 3 / 3 / 2 | 6 / 6 / 5 / 4 / 4 |
+| GAB | Erine Evou | 2 / 1 / 2 / 2 / 2 | 5 / 5 / 5 / 5 / 4 |
+| GAB | Ogun Montgomery | 2 / 2 / 2 / 1 / 2 | 6 / 6 / 5 / 3 / 3 |
+| GNB | Abla Pokou | 1 / 1 / 1 / 1 / 1 | 4 / 3 / 3 / 5 / 4 |
