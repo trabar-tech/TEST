@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-COG_Pip_Bernadotte;Pip Bernadotte;FM;2;1;1;3;2;COG_Pip_Bernadotte.jpg;Brilliant Strategist
-COG_Lehm_Brick;Lehm Brick;G;2;2;2;1;2;COG_Lehm_Brick.jpg;Jungle Rat
-COG_Lutz;Lutz;G;2;2;3;1;1;COG_Lutz.jpg;Trickster|Guerrilla Fighter
-COG_Wiley;Wiley;G;1;1;1;1;1;COG_Wiley.jpg;
-COG_Koko_Hekmatyar;Koko Hekmatyar;G;1;1;1;1;1;COG_Koko_Hekmatyar.jpg;Politically Connected|Organizer
+COG_Pip_Bernadotte;Pip Bernadotte;FM;4;4;3;4;4;COG_Pip_Bernadotte.jpg;Brilliant Strategist
+COG_Lehm_Brick;Lehm Brick;G;5;5;4;4;4;COG_Lehm_Brick.jpg;Jungle Rat
+COG_Lutz;Lutz;G;4;4;3;3;3;COG_Lutz.jpg;Trickster|Guerrilla Fighter
+COG_Wiley;Wiley;G;4;4;3;3;4;COG_Wiley.jpg;
+COG_Koko_Hekmatyar;Koko Hekmatyar;G;4;3;4;5;5;COG_Koko_Hekmatyar.jpg;Politically Connected|Organizer

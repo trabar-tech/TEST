@@ -1,8 +1,8 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-AST_Kiddy_Phenil;Kiddy Phenil;FM;3;2;2;3;4;AST_Kiddy_Phenil.jpg;Career Officer|Logistics Wizard
-AST_Brina_Travis;Brina Travis;G;4;3;4;4;3;AST_Brina_Travis.jpg;War Hero|Infantry Officer
-AST_Hayley_Travis;Hayley Travis;G;4;4;4;3;3;AST_Hayley_Travis.jpg;Career Officer|Bearer of Artillery
-AST_Sharn;Sharn;G;3;3;3;4;4;AST_Sharn.jpg;Brilliant Strategist|Career Officer|Logistics Wizard
-AST_Mei;Mei;G;3;4;2;3;3;AST_Mei.jpg;Brilliant Strategist|Armor Officer
-AST_Jasmine;Jasmine;G;3;3;4;3;2;AST_Jasmine.jpg;War Hero|Desert Fox
-AST_Georgie;Georgie;G;2;1;4;4;2;AST_Georgie.jpg;Cautious|Inflexible Strategist
+AST_Kiddy_Phenil;Kiddy Phenil;FM;5;5;5;3;3;AST_Kiddy_Phenil.jpg;Career Officer|Logistics Wizard
+AST_Brina_Travis;Brina Travis;G;4;3;3;3;3;AST_Brina_Travis.jpg;War Hero|Infantry Officer
+AST_Hayley_Travis;Hayley Travis;G;3;2;2;3;3;AST_Hayley_Travis.jpg;Career Officer|Bearer of Artillery
+AST_Sharn;Sharn;G;2;2;2;3;3;AST_Sharn.jpg;Brilliant Strategist|Career Officer|Logistics Wizard
+AST_Mei;Mei;G;4;4;3;3;3;AST_Mei.jpg;Brilliant Strategist|Armor Officer
+AST_Jasmine;Jasmine;G;3;3;3;3;3;AST_Jasmine.jpg;War Hero|Desert Fox
+AST_Georgie;Georgie;G;1;1;1;1;2;AST_Georgie.jpg;Cautious|Inflexible Strategist

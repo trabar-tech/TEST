@@ -1,3 +1,3 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CHD_Morgiana;Morgiana;FM;3;1;4;2;3;CHD_Morgiana.jpg;
-CHD_Alibaba_Saluja;Alibaba Saluja;FM;2;2;1;2;2;CHD_Alibaba_Saluja.jpg;
+CHD_Morgiana;Morgiana;FM;6;7;5;3;3;CHD_Morgiana.jpg;
+CHD_Alibaba_Saluja;Alibaba Saluja;FM;6;6;5;4;4;CHD_Alibaba_Saluja.jpg;

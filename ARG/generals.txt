@@ -1,10 +1,10 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-ARG_Cybersix;Cybersix;FM;1;1;1;1;1;ARG_Cybersix.jpg;Arg Colorado
-ARG_Lori_Anderson;Lori Anderson;FM;1;1;1;1;1;ARG_Lori_Anderson.jpg;Arg Aramburista
-ARG_Elaine;Elaine;FM;1;1;1;1;1;ARG_Elaine.jpg;Arg Colorado
-ARG_Lucia_Fernandez;Lucia Fernández;G;1;1;1;1;1;ARG_Lucia_Fernandez.jpg;Arg Colorado
-ARG_Rosarita_Cisneros;Rosarita Cisneros;G;1;1;1;1;1;ARG_Rosarita_Cisneros.jpg;Arg Aramburista
-ARG_Fabiola_Iglesias;Fabiola Iglesias;G;1;1;1;1;1;ARG_Fabiola_Iglesias.jpg;Arg Azul
-ARG_Nadie;Nadie;G;1;1;1;1;1;ARG_Nadie.jpg;Arg Aramburista
-ARG_Jody_Hayward;Jody Hayward;G;1;1;1;1;1;ARG_Jody_Hayward.jpg;Arg Azul
-ARG_Ellis;Ellis;G;1;1;1;1;1;ARG_Ellis.jpg;
+ARG_Cybersix;Cybersix;FM;5;5;4;3;3;ARG_Cybersix.jpg;Arg Colorado
+ARG_Lori_Anderson;Lori Anderson;FM;1;1;1;1;2;ARG_Lori_Anderson.jpg;Arg Aramburista
+ARG_Elaine;Elaine;FM;3;2;2;3;2;ARG_Elaine.jpg;Arg Colorado
+ARG_Lucia_Fernandez;Lucia Fernández;G;2;2;2;2;2;ARG_Lucia_Fernandez.jpg;Arg Colorado
+ARG_Rosarita_Cisneros;Rosarita Cisneros;G;5;6;5;3;3;ARG_Rosarita_Cisneros.jpg;Arg Aramburista
+ARG_Fabiola_Iglesias;Fabiola Iglesias;G;4;4;3;3;2;ARG_Fabiola_Iglesias.jpg;Arg Azul
+ARG_Nadie;Nadie;G;4;4;3;3;3;ARG_Nadie.jpg;Arg Aramburista
+ARG_Jody_Hayward;Jody Hayward;G;3;3;2;4;4;ARG_Jody_Hayward.jpg;Arg Azul
+ARG_Ellis;Ellis;G;4;4;3;2;3;ARG_Ellis.jpg;

@@ -1,2 +1,2 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-HWL_Koume_Akaboshi;Koume Akaboshi;FM;4;4;3;4;2;HWL_Koume_Akaboshi.jpg;War Hero|Reckless|Panzer Leader
+HWL_Koume_Akaboshi;Koume Akaboshi;FM;3;3;3;3;3;HWL_Koume_Akaboshi.jpg;War Hero|Reckless|Panzer Leader

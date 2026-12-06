@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-ANG_Hanna_Justina_Marseille;Hanna-Justina Marseille;FM;3;3;3;1;3;ANG_Hanna_Justina_Marseille.jpg;Security Minister|War Hero|Commando|Desert Fox
-ANG_Erica_Hartmann;Erica Hartmann;G;2;2;2;2;1;ANG_Erica_Hartmann.jpg;War Hero|Commando|Camouflage Expert
-ANG_Gertrud_Barkhorn;Gertrud Barkhorn;G;2;1;2;2;2;ANG_Gertrud_Barkhorn.jpg;War Hero|Trickster|Improvisation Expert
-ANG_Ursula_Hartmann;Ursula Hartmann;G;2;2;1;3;1;ANG_Ursula_Hartmann.jpg;War Hero|Engineer
-ANG_Minna_Dietlinde_Wilcke;Minna-Dietlinde Wilcke;G;1;1;1;1;1;ANG_Minna_Dietlinde_Wilcke.jpg;Politically Connected|Commando|Skirmisher
+ANG_Hanna_Justina_Marseille;Hanna-Justina Marseille;FM;5;6;5;3;2;ANG_Hanna_Justina_Marseille.jpg;Security Minister|War Hero|Commando|Desert Fox
+ANG_Erica_Hartmann;Erica Hartmann;G;5;6;5;3;3;ANG_Erica_Hartmann.jpg;War Hero|Commando|Camouflage Expert
+ANG_Gertrud_Barkhorn;Gertrud Barkhorn;G;5;5;5;3;3;ANG_Gertrud_Barkhorn.jpg;War Hero|Trickster|Improvisation Expert
+ANG_Ursula_Hartmann;Ursula Hartmann;G;3;2;3;4;5;ANG_Ursula_Hartmann.jpg;War Hero|Engineer
+ANG_Minna_Dietlinde_Wilcke;Minna-Dietlinde Wilcke;G;5;4;4;5;4;ANG_Minna_Dietlinde_Wilcke.jpg;Politically Connected|Commando|Skirmisher

@@ -1,10 +1,10 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CHT_Klara;Klara;FM;3;1;4;3;2;CHT_Klara.jpg;Old Guard|Inflexible Strategist|Organizer|Unyielding Defender
-CHT_Anastasia_Nikolaevna_Romanova;Anastasia Nikolaevna Romanova;FM;3;3;2;3;2;CHT_Anastasia_Nikolaevna_Romanova.jpg;Old Guard|Cavalry Officer|War Hero|Cavalry Leader|Charismatic
-CHT_Alina;Alina;G;3;2;4;2;2;CHT_Alina.jpg;Career Officer|Infantry Leader
-CHT_Lyudmila_Andreyevna_Ruslanova;Lyudmila Andreyevna Ruslanova;G;3;3;1;4;2;CHT_Lyudmila_Andreyevna_Ruslanova.jpg;Old Guard|War Hero|Winter Specialist|Hill Fighter
-CHT_Sofia_Golden_Hand;Sofia Golden Hand;G;3;4;1;2;3;CHT_Sofia_Golden_Hand.jpg;Career Officer|War Hero|Engineer
-CHT_Alisa_Mikhailovna_Kujou;Alisa Mikhailovna Kujou;G;3;2;2;4;2;CHT_Alisa_Mikhailovna_Kujou.jpg;Career Officer|War Hero|Organizer
-CHT_Maria_Mikhailovna_Kujou;Maria Mikhailovna Kujou;G;2;1;2;3;1;CHT_Maria_Mikhailovna_Kujou.jpg;Career Officer|Trickster
-CHT_Victor_Nikiforov;Victor Nikiforov;G;2;2;1;2;2;CHT_Victor_Nikiforov.jpg;Old Guard|Politically Connected|Skilled Staffer
+CHT_Klara;Klara;FM;3;4;3;3;3;CHT_Klara.jpg;Old Guard|Inflexible Strategist|Organizer|Unyielding Defender
+CHT_Anastasia_Nikolaevna_Romanova;Anastasia Nikolaevna Romanova;FM;6;6;5;4;4;CHT_Anastasia_Nikolaevna_Romanova.jpg;Old Guard|Cavalry Officer|War Hero|Cavalry Leader|Charismatic
+CHT_Alina;Alina;G;3;3;3;3;3;CHT_Alina.jpg;Career Officer|Infantry Leader
+CHT_Lyudmila_Andreyevna_Ruslanova;Lyudmila Andreyevna Ruslanova;G;4;5;4;3;3;CHT_Lyudmila_Andreyevna_Ruslanova.jpg;Old Guard|War Hero|Winter Specialist|Hill Fighter
+CHT_Sofia_Golden_Hand;Sofia Golden Hand;G;2;3;3;4;3;CHT_Sofia_Golden_Hand.jpg;Career Officer|War Hero|Engineer
+CHT_Alisa_Mikhailovna_Kujou;Alisa Mikhailovna Kujou;G;1;1;1;2;2;CHT_Alisa_Mikhailovna_Kujou.jpg;Career Officer|War Hero|Organizer
+CHT_Maria_Mikhailovna_Kujou;Maria Mikhailovna Kujou;G;1;1;1;2;2;CHT_Maria_Mikhailovna_Kujou.jpg;Career Officer|Trickster
+CHT_Victor_Nikiforov;Victor Nikiforov;G;2;2;2;2;3;CHT_Victor_Nikiforov.jpg;Old Guard|Politically Connected|Skilled Staffer
 CHT_Yuri_Plisetsky;Yuri Plisetsky;G;2;2;2;1;2;CHT_Yuri_Plisetsky.jpg;Bearer of Artillery|Cautious|Organizer
