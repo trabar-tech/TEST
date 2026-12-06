@@ -172,4 +172,4 @@ Order: skill / attack / defense / planning / logistics.
 | GAB | Enzo Kori Odan | 3 / 2 / 3 / 3 / 2 | 6 / 6 / 5 / 4 / 4 |
 | GAB | Erine Evou | 2 / 1 / 2 / 2 / 2 | 5 / 5 / 5 / 5 / 4 |
 | GAB | Ogun Montgomery | 2 / 2 / 2 / 1 / 2 | 6 / 6 / 5 / 3 / 3 |
-| GNB | Abla Pokou | 1 / 1 / 1 / 1 / 1 | 4 / 3 / 3 / 5 / 4 |
+| GNB | Yasuke | 1 / 1 / 1 / 1 / 1 | 5 / 5 / 5 / 3 / 3 |
