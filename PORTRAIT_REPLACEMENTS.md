@@ -386,3 +386,27 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 | Hugh van Oppen | `COG/COG_Lutz.jpg` | Lutz | Jormungand | [Image source](https://www.pinterest.com/pin/297659856601148932/) | German mercenary; not Congolese |
 | Friedrich von Mellenthin | `COG/COG_Wiley.jpg` | Wiley | Jormungand | [Image source](https://tenor.com/view/anime-jormungand-wiley-explode-gif-15960752) | Mercenary explosives expert; not Congolese |
 | Martin Bormann Jr. | `COG/COG_Koko_Hekmatyar.jpg` | Koko Hekmatyar | Jormungand | [Image source](https://thefinalrumble.miraheze.org/wiki/Koko_Hekmatyar) | Arms dealer and mercenary leader; not Congolese |
+
+## DSG
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Karl Dönitz | `DSG/HWL_U_47.jpg` | U-47 | Azur Lane | [Image source](https://www.zerochan.net/U-47) | Iron Blood submarine personification; naval rather than land commander |
+
+## DSH
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Sepp Dietrich | `DSH/HWL_Koume_Akaboshi.jpg` | Koume Akaboshi | Girls und Panzer | [Image source](https://www.pinterest.com/ideas/koume-akaboshi-girls-und-panzer/917379800807/) | Japanese student on German-themed Kuromorimine tank team |
+
+## FHH
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Reinhard Gehlen | `FHH/HWL_Johan_Liebert.jpg` | Johan Liebert | Monster | [Image source](https://www.pinterest.com/ideas/monster-anime-johan-liebert-eerie-portrait/930947789245/) | Germany-linked manipulator; not a general or intelligence officer |
+
+## FPG
+
+| Original general | Portrait file | Character | Series | Image source | Theme |
+|---|---|---|---|---|---|
+| Ulrich Wegener | `FPG/HWL_Theo_Magath.jpg` | Theo Magath | Attack on Titan | [Image source](https://www.aot.guide/characters/theo-magath) | Marleyan military commander; fictional setting, not German |
