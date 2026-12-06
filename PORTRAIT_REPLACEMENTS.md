@@ -427,12 +427,12 @@ Cybersix is an Argentine-created series; several other choices are broad Latin A
 
 | Original general | Portrait file | Character | Series | Image source | Theme |
 |---|---|---|---|---|---|
-| Nazaire Boulingui | `GAB/GAB_Enzo_Kori_Odan.jpg` | Enzo Kori Odan | Aurion: Legacy of the Kori-Odan | [Image source](https://aurion-legacy-koriodan-blog.tumblr.com/) | Cameroonian video game, not Gabonese or anime; reused from CAO |
-| Ba Oumar | `GAB/GAB_Erine_Evou.jpg` | Erine Evou | Aurion: Legacy of the Kori-Odan | [Image source](https://www.cgafrica.com/gallery/erine-evou-aurion-legacy-of-the-kori-odan-fan-art) | Cameroonian game fan art, not Gabonese or anime; reused from CAO |
+| Nazaire Boulingui | `GAB/GAB_Enzo_Kori_Odan.jpg` | Enzo Kori Odan | Aurion: Legacy of the Kori-Odan | [Image source](https://aurion-legacy-koriodan-blog.tumblr.com/) | Cameroonian video game illustration; not Gabonese or anime; character also used in CAO |
+| Ba Oumar | `GAB/GAB_Erine_Evou.jpg` | Erine Evou | Aurion: Legacy of the Kori-Odan | [Image source](https://pinterest.com/kiroogames/aurion-comics) | Cameroonian game illustration; not Gabonese or anime; character also used in CAO |
 | Pierre Kinganga | `GAB/GAB_Ogun_Montgomery.jpg` | Ogun Montgomery | Fire Force | [Image source](https://www.pinterest.com/ideas/ogun-montgomery/952957206182/) | African-inspired name; fictional setting, not specifically Gabonese |
 
 ## GNB
 
 | Original general | Portrait file | Character | Series | Image source | Theme |
 |---|---|---|---|---|---|
-| Amílcar Cabral | `GNB/GNB_Abla_Pokou.jpg` | Abla Pokou | Pokou, Princesse Ashanti | [Image source](https://www.francetvpro.fr/contenu-de-presse/34322) | West African historical legend in Ivorian animation; not Guinea-Bissau or anime, 18th-century setting |
+| Amílcar Cabral | `GNB/GNB_Yasuke.jpg` | Yasuke | Yasuke | [Image source](https://collider.com/lakeith-stanfield-netflix-anime-yasuke-new-show-release-date-images/) | African-born samurai in Japanese fantasy anime; origins uncertain, not established as Guinea-Bissauan; 16th-century setting |
