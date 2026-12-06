@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CZE_Vladilena_Milize;Vladilena Milizé;FM;1;1;1;2;1;CZE_Vladilena_Milize.jpg;Security Minister
-CZE_Riza_Hawkeye;Riza Hawkeye;G;1;1;1;1;1;CZE_Riza_Hawkeye.jpg;
-CZE_Violet_Evergarden;Violet Evergarden;G;1;1;1;1;1;CZE_Violet_Evergarden.jpg;
+CZE_Vladilena_Milize;Vladilena Milizé;FM;4;3;5;5;4;CZE_Vladilena_Milize.jpg;Security Minister
+CZE_Riza_Hawkeye;Riza Hawkeye;G;4;4;3;3;3;CZE_Riza_Hawkeye.jpg;
+CZE_Violet_Evergarden;Violet Evergarden;G;4;5;4;2;2;CZE_Violet_Evergarden.jpg;

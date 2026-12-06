@@ -1,11 +1,11 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CHI_Kyou_Kai;Kyou Kai;FM;3;3;3;2;2;CHI_Kyou_Kai.jpg;Old Guard|Media Personality|Charismatic|Infantry Officer
-CHI_Yo_Tan_Wa;Yo Tan Wa;FM;2;2;3;3;2;CHI_Yo_Tan_Wa.jpg;Old Guard|Career Officer|Organizer|Thorough Planner
-CHI_Mou_Ten;Mou Ten;FM;2;2;2;3;3;CHI_Mou_Ten.jpg;Expert Delegator|Politically Connected
-CHI_Ou_Hon;Ou Hon;FM;2;2;2;3;3;CHI_Ou_Hon.jpg;Old Guard|Career Officer
-CHI_Shin;Shin;FM;2;2;3;3;2;CHI_Shin.jpg;Old Guard|Career Officer|Organizer|Thorough Planner
-CHI_Ka_Ryo_Ten;Ka Ryo Ten;G;2;2;3;3;2;CHI_Ka_Ryo_Ten.jpg;Old Guard|Career Officer|Politically Connected
-CHI_Ou_Ki;Ou Ki;G;2;1;3;2;1;CHI_Ou_Ki.jpg;Trickster|Old Guard|Infantry Officer
-CHI_Ri_Boku;Ri Boku;G;2;2;1;1;3;CHI_Ri_Boku.jpg;Old Guard|Desert Fox
-CHI_Ei_Sei;Ei Sei;G;2;2;2;3;3;CHI_Ei_Sei.jpg;Infantry Leader|Special Forces Leader
-CHI_Kyou_Rei;Kyou Rei;G;1;1;1;1;1;CHI_Kyou_Rei.jpg;Media Personality
+CHI_Kyou_Kai;Kyou Kai;FM;6;6;5;4;4;CHI_Kyou_Kai.jpg;Old Guard|Media Personality|Charismatic|Infantry Officer
+CHI_Yo_Tan_Wa;Yo Tan Wa;FM;6;5;5;5;4;CHI_Yo_Tan_Wa.jpg;Old Guard|Career Officer|Organizer|Thorough Planner
+CHI_Mou_Ten;Mou Ten;FM;5;4;4;5;5;CHI_Mou_Ten.jpg;Expert Delegator|Politically Connected
+CHI_Ou_Hon;Ou Hon;FM;5;5;5;4;4;CHI_Ou_Hon.jpg;Old Guard|Career Officer
+CHI_Shin;Shin;FM;6;6;5;4;3;CHI_Shin.jpg;Old Guard|Career Officer|Organizer|Thorough Planner
+CHI_Ka_Ryo_Ten;Ka Ryo Ten;G;4;3;4;5;4;CHI_Ka_Ryo_Ten.jpg;Old Guard|Career Officer|Politically Connected
+CHI_Ou_Ki;Ou Ki;G;6;6;6;5;5;CHI_Ou_Ki.jpg;Trickster|Old Guard|Infantry Officer
+CHI_Ri_Boku;Ri Boku;G;5;3;5;6;5;CHI_Ri_Boku.jpg;Old Guard|Desert Fox
+CHI_Ei_Sei;Ei Sei;G;3;2;3;5;4;CHI_Ei_Sei.jpg;Infantry Leader|Special Forces Leader
+CHI_Kyou_Rei;Kyou Rei;G;6;6;5;2;2;CHI_Kyou_Rei.jpg;Media Personality

@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CNT_Mariona_Ferrer;Mariona Ferrer;G;3;1;1;1;1;CNT_Mariona_Ferrer.jpg;Partisan Commander
-CNT_Don_Quixote;Don Quixote;G;2;1;3;1;1;CNT_Don_Quixote.jpg;Partisan Commander
-CNT_Diego_de_la_Vega;Diego de la Vega;G;2;2;2;1;1;CNT_Diego_de_la_Vega.jpg;
-CNT_Tsubasa_Ozora;Tsubasa Ozora;G;2;1;1;1;3;CNT_Tsubasa_Ozora.jpg;Partisan Commander
-CNT_Rivaul;Rivaul;G;2;1;2;2;1;CNT_Rivaul.jpg;Partisan Commander
+CNT_Mariona_Ferrer;Mariona Ferrer;G;2;2;2;2;2;CNT_Mariona_Ferrer.jpg;Partisan Commander
+CNT_Don_Quixote;Don Quixote;G;5;5;4;3;3;CNT_Don_Quixote.jpg;Partisan Commander
+CNT_Diego_de_la_Vega;Diego de la Vega;G;5;5;4;4;3;CNT_Diego_de_la_Vega.jpg;
+CNT_Tsubasa_Ozora;Tsubasa Ozora;G;2;2;2;3;3;CNT_Tsubasa_Ozora.jpg;Partisan Commander
+CNT_Rivaul;Rivaul;G;2;2;2;3;3;CNT_Rivaul.jpg;Partisan Commander

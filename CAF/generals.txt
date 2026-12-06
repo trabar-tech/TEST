@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CAF_Sewa;Sewa;FM;2;2;1;2;2;CAF_Sewa.jpg;
-CAF_Biyi;Biyi;G;3;3;2;2;3;CAF_Biyi.jpg;
-CAF_Emi;Emi;G;2;3;1;2;1;CAF_Emi.jpg;
+CAF_Sewa;Sewa;FM;3;3;3;3;2;CAF_Sewa.jpg;
+CAF_Biyi;Biyi;G;3;4;3;3;3;CAF_Biyi.jpg;
+CAF_Emi;Emi;G;2;2;2;3;3;CAF_Emi.jpg;

@@ -1,7 +1,7 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CAL_Anne_Bonny;Anne Bonny;FM;4;3;2;3;4;CAL_Anne_Bonny.jpg;Organization First|Reckless|War Hero|Bearer of Artillery|Guerrilla Veteran|Anti-Fascist
-CAL_Mary_Read;Mary Read;FM;2;3;3;4;2;CAL_Mary_Read.jpg;Media Personality|Reckless|Guerrilla Veteran|Anti-Fascist
-CAL_Boa_Hancock;Boa Hancock;G;4;3;3;2;2;CAL_Boa_Hancock.jpg;Guerrilla Veteran|Media Personality|Special Forces Leader|Anti-Fascist
-CAL_Nico_Robin;Nico Robin;G;3;2;3;2;3;CAL_Nico_Robin.jpg;Guerrilla Veteran|Media Personality|Harsh Leader|Cautious|Anti-Fascist
-CAL_Nami;Nami;G;3;2;2;2;3;CAL_Nami.jpg;Invader|Commando|Trickster|Anti-Fascist
-CAL_Jewelry_Bonney;Jewelry Bonney;G;3;3;2;1;1;CAL_Jewelry_Bonney.jpg;Guerrilla Veteran|Media Personality|Cavalry Leader|Anti-Fascist
+CAL_Anne_Bonny;Anne Bonny;FM;5;5;4;3;3;CAL_Anne_Bonny.jpg;Organization First|Reckless|War Hero|Bearer of Artillery|Guerrilla Veteran|Anti-Fascist
+CAL_Mary_Read;Mary Read;FM;5;5;4;3;3;CAL_Mary_Read.jpg;Media Personality|Reckless|Guerrilla Veteran|Anti-Fascist
+CAL_Boa_Hancock;Boa Hancock;G;7;7;6;4;4;CAL_Boa_Hancock.jpg;Guerrilla Veteran|Media Personality|Special Forces Leader|Anti-Fascist
+CAL_Nico_Robin;Nico Robin;G;6;6;5;5;5;CAL_Nico_Robin.jpg;Guerrilla Veteran|Media Personality|Harsh Leader|Cautious|Anti-Fascist
+CAL_Nami;Nami;G;4;5;4;5;5;CAL_Nami.jpg;Invader|Commando|Trickster|Anti-Fascist
+CAL_Jewelry_Bonney;Jewelry Bonney;G;6;6;5;3;3;CAL_Jewelry_Bonney.jpg;Guerrilla Veteran|Media Personality|Cavalry Leader|Anti-Fascist

@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-DEN_Canute;Canute;FM;2;2;1;2;2;DEN_Canute.jpg;
-DEN_Thorkell;Thorkell;G;1;2;1;1;1;DEN_Thorkell.jpg;
-DEN_Askeladd;Askeladd;G;1;1;1;1;1;DEN_Askeladd.jpg;
+DEN_Canute;Canute;FM;4;2;3;5;4;DEN_Canute.jpg;
+DEN_Thorkell;Thorkell;G;6;7;5;3;3;DEN_Thorkell.jpg;
+DEN_Askeladd;Askeladd;G;5;5;4;5;5;DEN_Askeladd.jpg;
