@@ -1,3 +1,3 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-GAN_tsuji_masanobu;Tsuji Masanobu;FM;3;3;2;4;2;GAN_tsuji_masanobu.jpg;Offensive Doctrine|Thorough Planner|Organization First
-GAN_Zhang_Lanfeng;Zhang Lanfeng;FM;3;3;2;4;2;GAN_Zhang_Lanfeng.jpg;Offensive Doctrine|Thorough Planner|Organization First
+GAN_Tokushirou_Tsurumi;Tokushirou Tsurumi;FM;4;5;4;5;4;GAN_Tokushirou_Tsurumi.jpg;Offensive Doctrine|Thorough Planner|Organization First
+GAN_Hyakunosuke_Ogata;Hyakunosuke Ogata;FM;4;5;4;3;3;GAN_Hyakunosuke_Ogata.jpg;Offensive Doctrine|Thorough Planner|Organization First

@@ -173,3 +173,13 @@ Order: skill / attack / defense / planning / logistics.
 | GAB | Erine Evou | 2 / 1 / 2 / 2 / 2 | 5 / 5 / 5 / 5 / 4 |
 | GAB | Ogun Montgomery | 2 / 2 / 2 / 1 / 2 | 6 / 6 / 5 / 3 / 3 |
 | GNB | Yasuke | 1 / 1 / 1 / 1 / 1 | 5 / 5 / 5 / 3 / 3 |
+| GAL | Riku Doldo III | 2 / 1 / 3 / 1 / 1 | 4 / 3 / 4 / 4 / 4 |
+| GAL | Kyros | 2 / 1 / 2 / 2 / 1 | 6 / 5 / 5 / 4 / 3 |
+| GAL | Scarlett | 2 / 1 / 1 / 1 / 1 | 2 / 2 / 2 / 2 / 3 |
+| GAL | Rebecca | 2 / 1 / 1 / 1 / 2 | 4 / 4 / 3 / 2 / 2 |
+| GAN | Tokushirou Tsurumi | 3 / 3 / 2 / 4 / 2 | 4 / 5 / 4 / 5 / 4 |
+| GAN | Hyakunosuke Ogata | 3 / 3 / 2 / 4 / 2 | 4 / 5 / 4 / 3 / 3 |
+| GUX | Kanki | 3 / 2 / 3 / 3 / 2 | 6 / 5 / 6 / 6 / 4 |
+| GUX | Tou | 3 / 3 / 3 / 2 / 2 | 6 / 5 / 5 / 5 / 5 |
+| GUY | Michiko Malandro | 2 / 1 / 3 / 2 / 1 | 3 / 3 / 3 / 3 / 3 |
+| GUY | Atsuko Jackson | 2 / 2 / 3 / 1 / 2 | 3 / 4 / 3 / 3 / 3 |
