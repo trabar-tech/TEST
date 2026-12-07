@@ -1598,3 +1598,10 @@ All 261/261 indexed country folders (`1,664` officers), `_generic/` (`60` region
 | `_generic` | Latin America Generic Slot 8 | Mondragon M1908 | Girls' Frontline, Mexican Mondragon Self-Loading Rifle T-Doll | `_generic/latam_generic_8.jpg` |
 | `_generic` | Latin America Generic Slot 9 | FNC | Girls' Frontline, FN FNC Latin American Service Assault Rifle T-Doll | `_generic/latam_generic_9.jpg` |
 | `_generic` | Latin America Generic Slot 10 | Ameli | Girls' Frontline, Spanish CETME Ameli Light Machine Gun T-Doll | `_generic/latam_generic_10.jpg` |
+
+## Batch 51 — Repo-Wide Close-Up Framing Pass (Head + Upper Torso)
+
+- Audited all `1,724` `300×400` RGB `.jpg` portraits (`1,664` country officers across `261` indexed tags + `60` `_generic/` portraits) with YOLOv8n anime-face + YuNet face detection and visual contact sheets to ensure readability in Age of History II's small bottom-bar general UI.
+- Re-cropped/updated **`892`** zoomed-out portraits (`851` country officers + `41` `_generic/` portraits) into tight **Head + Upper Torso** close-ups (`300×400` RGB `.jpg`, `quality=93, subsampling=0`, generous headroom preserving caps, helmets, crowns, and ears while trimming lower torso/waist/hips), leaving **`832`** already tight close-ups untouched at native resolution.
+- Rebuilt **`9`** pre-existing clipped/headless portraits (`BRD/BRD_Komana_Mwiinga.jpg`, `BRD/BRD_Temwe.jpg`, `BRD/BRD_Zee.jpg`, `BRY/BRY_Kiroranke.jpg`, `CHT/CHT_Sofia_Golden_Hand.jpg`, `CHT/CHT_Yuri_Plisetsky.jpg`, `COG/COG_Koko_Hekmatyar.jpg`, `CTL/CTL_Antonio_Fernandez_Carriedo.jpg`, `FIN/FIN_Mika.jpg`) and **`2`** wide-rigging shipgirl portraits (`DAH/DAH_Alsace.jpg`, `MPR/MPR_Admiral_Nakhimov.jpg`) from full uncropped high-resolution character artwork.
+
