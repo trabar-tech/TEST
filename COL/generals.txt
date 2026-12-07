@@ -1,19 +1,19 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-COL_Gustavo_Rojas_Pinilla;Gustavo Rojas Pinilla;FM;3;5;4;3;3;COL_Gustavo_Rojas_Pinilla.jpg;Charismatic|War Hero|Engineer|Media Personality
-COL_Luis_Carlos_Camacho_Leyva;Luis Carlos Camacho Leyva;FM;3;4;3;3;2;;Harsh Leader|Infantry Leader|Aggressive Assaulter
-COL_Regulo_Gaitan_Patino;Régulo Gaitán Patiño;FM;3;2;3;2;2;COL_Regulo_Gaitan_Patino.jpg;Politically Connected|Old Guard
-COL_Duarte_Blum;Alfredo Duarte Blum;FM;2;2;2;2;2;COL_Duarte_Blum.jpg;War Hero|Unyielding Defender
-COL_Paris_Gordillo;Gabriel París Gordillo;FM;2;4;3;1;1;COL_Paris_Gordillo.jpg;War Hero|Politically Connected|Offensive Doctrine
-COL_Alberto_Ruiz_Novoa;Alberto Ruiz Novoa;G;3;3;4;2;3;;Brilliant Strategist|War Hero|Infantry Officer|Organizer
-COL_Deogracias_Fonseca_Espinosa;Deogracias Fonseca Espinosa;G;3;2;2;3;3;;Politically Connected|Career Officer|Urban Assault Specialist
-COL_Alvaro_Valencia_Tovar;Álvaro Valencia Tovar;G;3;3;3;3;2;;War Hero|Cautious|Commando
-COL_Abraham_Varon;Abraham Varón;G;2;2;2;3;1;;Commando|Career Officer
-COL_Fernando_Landazabal_Reyes;Fernando Landazábal Reyes;G;2;2;1;1;2;;Career Officer|Bearer of Artillery
-COL_Gerado_Ayerbe_Chaux;Gerardo Ayerbe Chaux;G;2;3;2;2;2;;Old Guard
-COL_Gustavo_Berrio_Munoz;Gustavo Berrío Muñoz;G;2;3;2;3;1;;Politically Connected|Panzer Officer
-COL_Hernan_Hurtado_Vallejo;Hernán Hurtado Vallejo;G;2;3;2;3;2;;War Hero|Brilliant Strategist|Jungle Rat|Infantry Officer
-COL_Berrio_Jaramillo;Iván Berrío Jaramillo;G;2;2;2;2;2;;Politically Connected
-COL_Jaime_Fajardo_Pinzon;Jaime Fajardo Pinzón;G;2;2;2;2;2;;Infantry Leader
-COL_Jose_J_Matallana;José Joaquín Matallana;G;2;2;3;1;3;COL_Jose_J_Matallana.jpg;War Hero|Brilliant Strategist|Offensive Doctrine
-COL_Ramon_Arturo_Rincon_Quinones;Ramón Arturo Rincón Quiñones;G;2;2;2;1;1;;Cavalry Officer|Brilliant Strategist
-COL_Alvaro_Herrera_Calderon;Álvaro Herrera Calderón;G;2;3;2;1;2;;Career Officer|Commando|War Hero
+COL_Motoko_Kusanagi;Motoko Kusanagi;FM;3;5;4;3;3;COL_Motoko_Kusanagi.jpg;Charismatic|War Hero|Engineer|Media Personality
+COL_Batou;Batou;FM;3;4;3;3;2;COL_Batou.jpg;Harsh Leader|Infantry Leader|Aggressive Assaulter
+COL_Daisuke_Aramaki;Daisuke Aramaki;FM;3;2;3;2;2;COL_Daisuke_Aramaki.jpg;Politically Connected|Old Guard
+COL_Akira_Kubota;Akira Kubota;FM;2;2;2;2;2;COL_Akira_Kubota.jpg;War Hero|Unyielding Defender
+COL_Hideo_Kuze;Hideo Kuze;FM;2;4;3;1;1;COL_Hideo_Kuze.jpg;War Hero|Politically Connected|Offensive Doctrine
+COL_Togusa;Togusa;G;3;3;4;2;3;COL_Togusa.jpg;Brilliant Strategist|War Hero|Infantry Officer|Organizer
+COL_Ishikawa;Ishikawa;G;3;2;2;3;3;COL_Ishikawa.jpg;Politically Connected|Career Officer|Urban Assault Specialist
+COL_Saito;Saito;G;3;3;3;3;2;COL_Saito.jpg;War Hero|Cautious|Commando
+COL_Pazu;Pazu;G;2;2;2;3;1;COL_Pazu.jpg;Commando|Career Officer
+COL_Borma;Borma;G;2;2;1;1;2;COL_Borma.jpg;Career Officer|Bearer of Artillery
+COL_Kazundo_Gouda;Kazundo Gouda;G;2;3;2;2;2;COL_Kazundo_Gouda.jpg;Old Guard
+COL_Azuma;Azuma;G;2;3;2;3;1;COL_Azuma.jpg;Politically Connected|Panzer Officer
+COL_M16A1;M16A1;G;2;3;2;3;2;COL_M16A1.jpg;War Hero|Brilliant Strategist|Jungle Rat|Infantry Officer
+COL_X95;X95;G;2;2;2;2;2;COL_X95.jpg;Politically Connected
+COL_ST_AR_15;ST AR-15;G;2;2;2;2;2;COL_ST_AR_15.jpg;Infantry Leader
+COL_M4_SOPMOD_II;M4 SOPMOD II;G;2;2;3;1;3;COL_M4_SOPMOD_II.jpg;War Hero|Brilliant Strategist|Offensive Doctrine
+COL_Micro_Uzi;Micro Uzi;G;2;2;2;1;1;COL_Micro_Uzi.jpg;Cavalry Officer|Brilliant Strategist
+COL_M60;M60;G;2;3;2;1;2;COL_M60.jpg;Career Officer|Commando|War Hero

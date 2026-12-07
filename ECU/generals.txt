@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+ECU_Mavuika;Mavuika;FM;4;4;3;4;3;ECU_Mavuika.jpg;War Hero|Charismatic|Brilliant Strategist|Mountaineer
+ECU_Chasca;Chasca;G;3;4;2;3;2;ECU_Chasca.jpg;Mountaineer|Air Assault|Ranger
+ECU_Xilonen;Xilonen;G;3;2;3;3;4;ECU_Xilonen.jpg;Engineer|Logistics Wizard|Hill Fighter
+ECU_Mualani;Mualani;G;2;2;2;3;3;ECU_Mualani.jpg;Amphibious|Naval Liaison|Invader

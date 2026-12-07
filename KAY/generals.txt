@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-KAY_Abdoulaye_Soumare;Abdoulaye Soumaré;G;1;1;1;1;1;KAY_Abdoulaye_Soumare.jpg;
-KAY_Moussa_Traore;Moussa Traoré;G;1;1;1;1;1;KAY_Moussa_Traore.jpg;
-KAY_Tiecoro_Bagayoko;Tiécoro Bagayoko;G;1;1;1;1;1;KAY_Tiecoro_Bagayoko.jpg;
-KAY_Yoro_Diakite;Yoro Diakité;G;1;1;1;1;1;KAY_Yoro_Diakite.jpg;
+KAY_Julius_Novachrono;Julius Novachrono;G;1;1;1;1;1;KAY_Julius_Novachrono.jpg;
+KAY_Yami_Sukehiro;Yami Sukehiro;G;1;1;1;1;1;KAY_Yami_Sukehiro.jpg;
+KAY_Fuegoleon_Vermillion;Fuegoleon Vermillion;G;1;1;1;1;1;KAY_Fuegoleon_Vermillion.jpg;
+KAY_Mereoleona_Vermillion;Mereoleona Vermillion;G;1;1;1;1;1;KAY_Mereoleona_Vermillion.jpg;

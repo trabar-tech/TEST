@@ -1,0 +1,13 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+MCW_Reinhard_von_Lohengramm;Reinhard von Lohengramm;FM;6;6;5;6;5;MCW_Reinhard_von_Lohengramm.jpg;Brilliant Strategist|Charismatic|Offensive Doctrine|War Hero
+MCW_Siegfried_Kircheis;Siegfried Kircheis;FM;6;5;6;5;6;MCW_Siegfried_Kircheis.jpg;Brilliant Strategist|Organizer|Combined Arms Expert
+MCW_Gregor_von_Muckenberger;Gregor von Muckenberger;G;4;4;4;4;4;MCW_Gregor_von_Muckenberger.jpg;Old Guard|Career Officer|Inflexible Strategist
+MCW_Ernest_Eisenach;Ernest Eisenach;G;5;4;5;5;5;MCW_Ernest_Eisenach.jpg;Thorough Planner|Cautious|Logistics Wizard
+MCW_Anton_Ferner;Anton Ferner;G;4;4;3;4;4;MCW_Anton_Ferner.jpg;Trickster|Skilled Staffer|Adaptable
+MCW_Klaus_von_Lichtenlade;Klaus von Lichtenlade;G;3;2;3;4;4;MCW_Klaus_von_Lichtenlade.jpg;Old Guard|Politically Connected|Cautious
+MCW_Otho_von_Braunschweig;Otho von Braunschweig;G;2;2;2;2;3;MCW_Otho_von_Braunschweig.jpg;Politically Connected|Old Guard|Harsh Leader
+MCW_Wilhelm_von_Littenheim;Wilhelm von Littenheim;G;2;2;2;2;2;MCW_Wilhelm_von_Littenheim.jpg;Politically Connected|Reckless
+MCW_Hans_Eduard_Bergengrun;Hans Eduard Bergengrun;G;4;4;4;4;4;MCW_Hans_Eduard_Bergengrun.jpg;Career Officer|Infantry Leader
+MCW_Bruno_von_Silverberch;Bruno von Silverberch;G;4;2;3;5;6;MCW_Bruno_von_Silverberch.jpg;Engineer Officer|Logistics Wizard|Organizer
+MCW_Alfred_Grillparzer;Alfred Grillparzer;G;4;4;3;4;4;MCW_Alfred_Grillparzer.jpg;Career Officer|Ambusher|Ranger
+MCW_Ansbach;Ansbach;G;4;4;4;4;3;MCW_Ansbach.jpg;Unyielding Defender|Career Officer

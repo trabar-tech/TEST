@@ -1,0 +1,8 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+HUN_Kriemhild;Kriemhild;FM;5;6;5;4;4;HUN_Kriemhild.jpg;Harsh Leader|Offensive Doctrine|Charismatic
+HUN_Elizabeth_Bathory;Elizabeth Bathory;G;4;5;3;3;3;HUN_Elizabeth_Bathory.jpg;Charismatic|Cavalry Officer|Reckless
+HUN_Carmilla;Carmilla;G;5;5;4;4;3;HUN_Carmilla.jpg;Harsh Leader|Ambusher|Trickster
+HUN_Gyula_Kadar;Gyula Kadar;G;4;4;4;4;4;HUN_Gyula_Kadar.jpg;Politically Connected|Defensive Doctrine|Career Officer
+HUN_Ion_Fortuna;Ion Fortuna;G;4;3;4;4;4;HUN_Ion_Fortuna.jpg;Cavalry Officer|Skilled Staffer|Adaptable
+HUN_Mirka_Fortuna;Mirka Fortuna;G;4;3;4;5;4;HUN_Mirka_Fortuna.jpg;Old Guard|Organizer|Politically Connected
+HUN_Elizaveta_Hedervary;Elizaveta Hedervary;G;4;4;4;3;4;HUN_Elizaveta_Hedervary.jpg;Cavalry Leader|Infantry Leader|War Hero

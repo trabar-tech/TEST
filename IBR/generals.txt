@@ -1,18 +1,18 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-IBR_Agustin_Munoz_Grandes;Agustín Muñoz Grandes;FM;4;3;4;3;3;IBR_Agustin_Munoz_Grandes.jpg;Organizer|Thorough Planner|Old Guard
-IBR_Carlos_Asensio_Cabanillas;Carlos Asensio Cabanillas;G;4;3;3;3;4;IBR_Carlos_Asensio_Cabanillas.jpg;Desert Fox|Old Guard
-IBR_Antonio_Spinola;António de Spínola;G;3;2;3;3;2;IBR_Antonio_Spinola.jpg;
-IBR_Camilo_Alonso_Vega;Camilo Alonso Vega;G;3;3;2;4;3;IBR_Camilo_Alonso_Vega.jpg;Old Guard
-IBR_Mohammed_Mezziane;Mohammed ben Mizzian;G;3;5;2;1;3;IBR_Mohammed_Mezziane.jpg;Old Guard|Cavalry Officer
-IBR_Rafael_Garcia_Valino;Rafael García Valiño;G;3;3;2;1;4;IBR_Rafael_Garcia_Valino.jpg;Old Guard
-IBR_Santiago_Amado_Loriga;Santiago Amado Lóriga;G;3;5;4;1;3;IBR_Santiago_Amado_Loriga.jpg;Old Guard|Mountaineer
-IBR_Afonso_Almeida_Fernandes;Afonso Almeida Fernandes;G;2;2;2;2;1;IBR_Afonso_Almeida_Fernandes.jpg;Engineer
-IBR_Alberto_Andrade_Silva;Alberto de Andrade e Silva;G;2;2;2;1;2;IBR_Alberto_Andrade_Silva.jpg;
-IBR_Alfonso_Armada;Alfonso Armada;G;2;2;2;1;2;IBR_Alfonso_Armada.jpg;Politically Connected
-IBR_Camilo_Menendez_Tolosa;Camilo Menéndez Tolosa;G;2;2;3;1;2;IBR_Camilo_Menendez_Tolosa.jpg;
-IBR_Francisco_Coloma_Gallegos;Francisco Coloma Gallegos;G;2;3;2;2;3;IBR_Francisco_Coloma_Gallegos.jpg;Desert Fox
-IBR_Francisco_Costa_Gomes;Francisco da Costa Gomes;G;2;1;2;2;2;IBR_Francisco_Costa_Gomes.jpg;Infantry Officer
-IBR_Juan_Castanon_Mena;Juan Castañón de Mena;G;2;2;2;1;2;IBR_Juan_Castanon_Mena.jpg;
-IBR_Julio_Salvador_Diaz;Julio Salvador y Díaz-Benjumea;G;2;2;2;1;2;IBR_Julio_Salvador_Diaz.jpg;
-IBR_Manuel_Diez_Alegria;Manuel Díez-Alegría Gutiérrez;G;2;1;3;1;2;IBR_Manuel_Diez_Alegria.jpg;Engineer
-IBR_Angel_Gonzalez_Mendoza;Ángel González de Mendoza Dorvier;G;2;2;2;2;3;IBR_Angel_Gonzalez_Mendoza.jpg;Career Officer
+IBR_Sosuke_Aizen;Sosuke Aizen;FM;4;3;4;3;3;IBR_Sosuke_Aizen.jpg;Organizer|Thorough Planner|Old Guard
+IBR_Gin_Ichimaru;Gin Ichimaru;G;4;3;3;3;4;IBR_Gin_Ichimaru.jpg;Desert Fox|Old Guard
+IBR_Kaname_Tosen;Kaname Tosen;G;3;2;3;3;2;IBR_Kaname_Tosen.jpg;
+IBR_Dario;High Inquisitor Dario;G;3;3;2;4;3;IBR_Dario.jpg;Old Guard
+IBR_Cavendish;Cavendish;G;3;5;2;1;3;IBR_Cavendish.jpg;Old Guard|Cavalry Officer
+IBR_Vergo;Vergo;G;3;3;2;1;4;IBR_Vergo.jpg;Old Guard
+IBR_Pica;Pica;G;3;5;4;1;3;IBR_Pica.jpg;Old Guard|Mountaineer
+IBR_Avicebron;Avicebron;G;2;2;2;2;1;IBR_Avicebron.jpg;Engineer
+IBR_Tristana;Tristana;G;2;2;2;1;2;IBR_Tristana.jpg;
+IBR_Lucilla;Lucilla;G;2;2;2;1;2;IBR_Lucilla.jpg;Politically Connected
+IBR_Deepcolor;Deepcolor;G;2;2;3;1;2;IBR_Deepcolor.jpg;
+IBR_Christopher_Columbus;Christopher Columbus;G;2;3;2;2;3;IBR_Christopher_Columbus.jpg;Desert Fox
+IBR_Donquixote_Rosinante;Donquixote Rosinante;G;2;1;2;2;2;IBR_Donquixote_Rosinante.jpg;Infantry Officer
+IBR_Rose_Salt;Rose Salt;G;2;2;2;1;2;IBR_Rose_Salt.jpg;
+IBR_Purestream;Purestream;G;2;2;2;1;2;IBR_Purestream.jpg;
+IBR_Szayelaporro_Granz;Szayelaporro Granz;G;2;1;3;1;2;IBR_Szayelaporro_Granz.jpg;Engineer
+IBR_Senor_Pink;Senor Pink;G;2;2;2;2;3;IBR_Senor_Pink.jpg;Career Officer

@@ -1,8 +1,8 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-POR_Avelino_Cardoso;Avelino Barbieri Cardoso;FM;3;3;2;1;2;POR_Avelino_Cardoso.jpg;Old Guard
-POR_Kaulza_de_Arriaga;Kaúlza de Arriaga;G;4;2;3;3;5;POR_Kaulza_de_Arriaga.jpg;Logistics Wizard|Harsh Leader|Anti-Communist
-POR_Luis_Maria_Pina;Luís Maria da Câmara Pina;G;3;2;3;2;1;POR_Luis_Maria_Pina.jpg;Old Guard
-POR_Manuel_Gomes_de_Araujo;Manuel Gomes de Araújo;G;3;3;2;2;3;POR_Manuel_Gomes_de_Araujo.jpg;Politically Connected|Infantry Officer
-POR_Aires_Martins;Aires Fernandes Martins;G;2;1;2;1;2;POR_Aires_Martins.jpg;Engineer
-POR_Fernando_Pais;Fernando da Silva Pais;G;2;1;3;1;1;POR_Fernando_Pais.jpg;Anti-Communist|Harsh Leader
-POR_Jose_Vitoriano;José de Oliveira Vitoriano;G;2;2;1;1;2;POR_Jose_Vitoriano.jpg;Partisan Commander|Trickster|Guerrilla Fighter|Communist Vanguard
+POR_Saint_Carmen;Saint Carmen;FM;3;3;2;1;2;POR_Saint_Carmen.jpg;Old Guard
+POR_Gladiia;Gladiia;G;4;2;3;3;5;POR_Gladiia.jpg;Logistics Wizard|Harsh Leader|Anti-Communist
+POR_Ulpianus;Ulpianus;G;3;2;3;2;1;POR_Ulpianus.jpg;Old Guard
+POR_Skadi;Skadi;G;3;3;2;2;3;POR_Skadi.jpg;Politically Connected|Infantry Officer
+POR_Underflow;Underflow;G;2;1;2;1;2;POR_Underflow.jpg;Engineer
+POR_Specter;Specter;G;2;1;3;1;1;POR_Specter.jpg;Anti-Communist|Harsh Leader
+POR_Mizuki;Mizuki;G;2;2;1;1;2;POR_Mizuki.jpg;Partisan Commander|Trickster|Guerrilla Fighter|Communist Vanguard

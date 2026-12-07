@@ -1,3 +1,3 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-QIN_ma_jiyuan;Ma Jiyuan;G;3;4;2;3;3;QIN_ma_jiyuan.jpg;Cavalry Leader|Adaptable
-QIN_Ma_Chengxiang;Ma Chengxiang;G;2;3;2;2;2;QIN_Ma_Chengxiang.jpg;Cavalry Leader|Adaptable
+QIN_Huang_Feihu;Huang Feihu;G;3;4;2;3;3;QIN_Huang_Feihu.jpg;Cavalry Leader|Adaptable
+QIN_Huyan_Zhuo;Huyan Zhuo;G;2;3;2;2;2;QIN_Huyan_Zhuo.jpg;Cavalry Leader|Adaptable

@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-GGN_georg_von_kuchler;Georg von Küchler;FM;3;4;1;3;3;GGN_georg_von_kuchler.jpg;Bearer of Artillery|Old Guard|Long in the Tooth
-GGN_leo_geyr_von_schweppenburg;Leo Geyr von Schweppenburg;G;3;3;2;2;3;GGN_leo_geyr_von_schweppenburg.jpg;Armor Officer|Panzer Savant|Panzer Leader|Panzer Expert
-GGN_walter_fries;Walter Fries;G;3;5;1;3;2;GGN_walter_fries.jpg;Trickster|Ranger
-GGN_eccard_freiherr_von_gablenz;Eccard Freiherr von Gablenz;G;2;2;1;2;2;GGN_eccard_freiherr_von_gablenz.jpg;Politically Shunned
-GGN_walter_lichel;Walter Lichel;G;1;1;2;2;1;GGN_walter_lichel.jpg;Long in the Tooth
+GGN_Peter_Strasser;Peter Strasser;FM;3;4;1;3;3;GGN_Peter_Strasser.jpg;Bearer of Artillery|Old Guard|Long in the Tooth
+GGN_Roon;Roon;G;3;3;2;2;3;GGN_Roon.jpg;Armor Officer|Panzer Savant|Panzer Leader|Panzer Expert
+GGN_Mainz;Mainz;G;3;5;1;3;2;GGN_Mainz.jpg;Trickster|Ranger
+GGN_Odin;Odin;G;2;2;1;2;2;GGN_Odin.jpg;Politically Shunned
+GGN_Leipzig;Leipzig;G;1;1;2;2;1;GGN_Leipzig.jpg;Long in the Tooth

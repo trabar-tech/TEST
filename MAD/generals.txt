@@ -1,9 +1,9 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-MDG_Erhard_Milch;Erhard Milch;FM;4;4;4;3;2;MDG_Erhard_Milch.jpg;Old Guard|Engineer|Scavenger
-MDG_Alexander_Lohr;Alexander Löhr;FM;2;2;1;2;2;MDG_Alexander_Lohr.jpg;War Hero|Trickster
-MDG_Horst_von_Oppenfeld;Horst von Oppenfeld;FM;2;2;3;1;1;MDG_Horst_von_Oppenfeld.jpg;War Hero|Trickster
-MDG_Hans_Joachim_Marseille;Hans-Joachim Marseille;FM;1;1;1;1;1;MDG_Hans_Joachim_Marseille.jpg;War Hero|Brilliant Strategist
-MDG_Werner_Goldberg;Werner Goldberg;G;3;4;2;3;1;MDG_Werner_Goldberg.jpg;Media Personality|Cautious|Trickster
-MDG_Paul_Ludwig_Hirschfeld;Paul-Ludwig Hirschfeld;G;2;2;2;2;1;MDG_Paul_Ludwig_Hirschfeld.jpg;
-MDG_Walter_Hollaender;Walter Hollaender;G;2;1;2;3;1;MDG_Walter_Hollaender.jpg;Infantry Leader
-MDG_Willi_Stoph;Willi Stoph;G;2;1;2;2;2;MDG_Willi_Stoph.jpg;Politically Connected|Infantry Leader|Jungle Rat
+MAD_Adolfine_Galland;Adolfine Galland;FM;4;4;4;3;2;MAD_Adolfine_Galland.jpg;Old Guard|Engineer|Scavenger
+MAD_Heinrike_Sayn_Wittgenstein;Heinrike Sayn-Wittgenstein;FM;2;2;1;2;2;MAD_Heinrike_Sayn_Wittgenstein.jpg;War Hero|Trickster
+MAD_Helma_Lennartz;Helma Lennartz;FM;2;2;3;1;1;MAD_Helma_Lennartz.jpg;War Hero|Trickster
+MAD_Raisa_Pottgen;Raisa Pottgen;FM;1;1;1;1;1;MAD_Raisa_Pottgen.jpg;War Hero|Brilliant Strategist
+MAD_Viviana;Viviana;G;3;4;2;3;1;MAD_Viviana.jpg;Media Personality|Cautious|Trickster
+MAD_Ebenholz;Ebenholz;G;2;2;2;2;1;MAD_Ebenholz.jpg;
+MAD_Czerny;Czerny;G;2;1;2;3;1;MAD_Czerny.jpg;Infantry Leader
+MAD_Lessing;Lessing;G;2;1;2;2;2;MAD_Lessing.jpg;Politically Connected|Infantry Leader|Jungle Rat

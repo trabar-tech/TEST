@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+CAM_Meltryllis;Meltryllis;FM;4;4;2;3;3;CAM_Meltryllis.jpg;Brilliant Strategist|Aggressive Assaulter|Swamp Fox
+CAM_Passionlip;Passionlip;G;3;4;3;1;2;CAM_Passionlip.jpg;Fortress Buster|Unyielding Defender
+CAM_Kingprotea;Kingprotea;G;3;3;4;2;2;CAM_Kingprotea.jpg;Defensive Doctrine|Jungle Rat

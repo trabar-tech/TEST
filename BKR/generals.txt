@@ -1,0 +1,2 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BKR_Tatsuma_Ushiyama;Tatsuma Ushiyama;FM;5;6;6;2;3;BKR_Tatsuma_Ushiyama.jpg;Unyielding Defender|Infantry Expert|Winter Specialist

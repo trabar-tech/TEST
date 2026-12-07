@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-MLY_Chin_Peng;Chin Peng;FM;4;3;3;4;3;MLY_Chin_Peng.jpg;Politically Connected|Skilled Staffer
-MLY_Yeop_Mahidin;Yeop Mahidin;FM;3;4;2;2;3;MLY_Yeop_Mahidin.jpg;Politically Connected|Skilled Staffer
-MLY_Rashid_Maidin;Rashid Maidin;G;3;3;3;2;2;MLY_Rashid_Maidin.jpg;
-MLY_Muhammed_Indera;Muhammed Indera;G;2;2;3;2;1;MLY_Muhammed_Indera.jpg;
-MLY_Tunku_Osman;Tunku Osman;G;2;2;1;1;2;MLY_Tunku_Osman.jpg;
+MLY_Bai_Ji_Shin_Chang;Bai Ji-Shin Chang;FM;4;3;3;4;3;MLY_Bai_Ji_Shin_Chang.jpg;Politically Connected|Skilled Staffer
+MLY_Dutch;Dutch;FM;3;4;2;2;3;MLY_Dutch.jpg;Politically Connected|Skilled Staffer
+MLY_Revy;Revy;G;3;3;3;2;2;MLY_Revy.jpg;
+MLY_Shenhua;Shenhua;G;2;2;3;2;1;MLY_Shenhua.jpg;
+MLY_Rock;Rock;G;2;2;1;1;2;MLY_Rock.jpg;

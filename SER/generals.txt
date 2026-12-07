@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SER_Nikola_Tesla;Nikola Tesla;FM;6;5;4;6;5;SER_Nikola_Tesla.jpg;Brilliant Strategist|Engineer|Bearer of Artillery
+SER_Dragan_Nikolaevich;Dragan Nikolaevich;G;4;4;5;3;4;SER_Dragan_Nikolaevich.jpg;Mountaineer|Hill Fighter|Guerrilla Veteran
+SER_Welkin_Gunther;Welkin Gunther;G;5;4;5;5;4;SER_Welkin_Gunther.jpg;Combined Arms Expert|Panzer Leader|Adaptable
+SER_Alicia_Melchiott;Alicia Melchiott;G;4;5;4;4;4;SER_Alicia_Melchiott.jpg;Infantry Leader|Ranger|War Hero
+SER_Kurt_Irving;Kurt Irving;G;5;5;4;5;4;SER_Kurt_Irving.jpg;Commando|Improvisation Expert|Thorough Planner

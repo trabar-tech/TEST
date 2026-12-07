@@ -1,29 +1,29 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CHL_Bernardino_Parada;Bernardino Parada Moreno;FM;4;3;4;3;2;CHL_Bernardino_Parada.jpg;Career Officer|Thorough Planner|Inflexible Strategist
-CHL_Oscar_Izurieta;Óscar Izurieta Molina;FM;4;4;2;2;3;CHL_Oscar_Izurieta.jpg;Organization First|Career Officer|Politically Connected
-CHL_Carlos_Hepp;Carlos Hepp;G;3;2;4;4;3;CHL_Carlos_Hepp.jpg;Infantry Officer
-CHL_Carlos_Pollarolo;Carlos Pollarolo;G;3;3;3;2;3;CHL_Carlos_Pollarolo.jpg;Infantry Officer
-CHL_Felix_Guerrero;Félix Guerrero Salcedo;G;3;2;3;3;3;;Organizer
-CHL_Luis_Miqueles;Luis Miqueles;G;3;1;3;4;4;CHL_Luis_Miqueles.jpg;Career Officer|Skilled Staffer
-CHL_Rene_Cabrera;René Cabrera Soto;G;3;2;2;4;2;CHL_Rene_Cabrera.jpg;
-CHL_Alfredo_Mahn;Alfredo Mahn;G;2;2;2;2;2;;Infantry Officer
-CHL_Augusto_Pinochet;Augusto Pinochet;G;2;3;2;4;2;CHL_Augusto_Pinochet.jpg;Career Officer
-CHL_Camilo_Valenzuela;Camilo Valenzuela;G;2;3;1;4;1;CHL_Camilo_Valenzuela.jpg;Reckless
-CHL_Carlos_Prats;Carlos Prats;G;2;2;2;3;2;CHL_Carlos_Prats.jpg;Career Officer
-CHL_Fernando_Bascunan;Fernando Bascuñan Arancibia;G;2;2;2;4;4;;Invader
-CHL_Hector_Martinez;Héctor Martínez Amaro;G;2;2;1;3;1;CHL_Hector_Martinez.jpg;
-CHL_Cheyre_Toutin;Juan Emilio Cheyre Toutin;G;2;2;2;2;2;CHL_Cheyre_Toutin.jpg;Cautious
-CHL_Luis_Urzua;Luis Urzúa Merino;G;2;3;1;2;2;CHL_Luis_Urzua.jpg;Invader
-CHL_Manuel_Pinochet;Manuel Pinochet;G;2;2;3;3;3;;Harsh Leader
-CHL_Manuel_Torres;Manuel Torres de la Cruz;G;2;3;2;3;2;CHL_Manuel_Torres.jpg;Bearer of Artillery
-CHL_Pablo_Wunderlich;Pablo Wunderlich Piderit;G;2;2;3;3;2;;Invader|Harsh Leader
-CHL_Ramon_Martinez;Ramón Valdés Martínez;G;2;2;2;3;2;CHL_Ramon_Martinez.jpg;
-CHL_Rene_Schneider;René Schneider;G;2;2;2;3;2;CHL_Rene_Schneider.jpg;Career Officer
-CHL_Roberto_Viaux;Roberto Viaux;G;2;3;3;2;4;CHL_Roberto_Viaux.jpg;Career Officer|Infantry Officer
-CHL_Sergio_Castillo;Sergio Castillo Aránguiz;G;2;2;2;2;2;CHL_Sergio_Castillo.jpg;Career Officer|Politically Connected
-CHL_Sergio_Cid;Sergio Cid Araya;G;2;1;3;3;4;;Invader|Inflexible Strategist
-CHL_Sergio_Huidobro;Sergio Huidobro Justiniano;G;2;2;4;3;3;CHL_Sergio_Huidobro.jpg;Invader
-CHL_Tomas_Opazo;Tomás Opazo Santander;G;2;4;2;1;2;;Bearer of Artillery
-CHL_Tulio_Marambio;Tulio Marambio;G;2;1;3;2;1;CHL_Tulio_Marambio.jpg;Cautious
-CHL_Lisandro_Contreras;Lisandro Contreras Tapia;G;1;2;1;2;1;CHL_Lisandro_Contreras.jpg;
-CHL_Roberto_Souper;Roberto Souper Onfray;G;1;3;1;2;1;;Armor Officer|Trickster
+CHL_Olivier_Mira_Armstrong;Olivier Mira Armstrong;FM;4;3;4;3;2;CHL_Olivier_Mira_Armstrong.jpg;Career Officer|Thorough Planner|Inflexible Strategist
+CHL_Grumman;Grumman;FM;4;4;2;2;3;CHL_Grumman.jpg;Organization First|Career Officer|Politically Connected
+CHL_Miles;Miles;G;3;2;4;4;3;CHL_Miles.jpg;Infantry Officer
+CHL_Buccaneer;Buccaneer;G;3;3;3;2;3;CHL_Buccaneer.jpg;Infantry Officer
+CHL_Vato_Falman;Vato Falman;G;3;2;3;3;3;CHL_Vato_Falman.jpg;Organizer
+CHL_Heymans_Breda;Heymans Breda;G;3;1;3;4;4;CHL_Heymans_Breda.jpg;Career Officer|Skilled Staffer
+CHL_Hakuro;Hakuro;G;3;2;2;4;2;CHL_Hakuro.jpg;
+CHL_Jean_Havoc;Jean Havoc;G;2;2;2;2;2;CHL_Jean_Havoc.jpg;Infantry Officer
+CHL_King_Bradley;King Bradley;G;2;3;2;4;2;CHL_King_Bradley.jpg;Career Officer
+CHL_Solf_J_Kimblee;Solf J. Kimblee;G;2;3;1;4;1;CHL_Solf_J_Kimblee.jpg;Reckless
+CHL_Roy_Mustang;Roy Mustang;G;2;2;2;3;2;CHL_Roy_Mustang.jpg;Career Officer
+CHL_Brooklyn;Brooklyn;G;2;2;2;4;4;CHL_Brooklyn.jpg;Invader
+CHL_Kain_Fuery;Kain Fuery;G;2;2;1;3;1;CHL_Kain_Fuery.jpg;
+CHL_Maria_Ross;Maria Ross;G;2;2;2;2;2;CHL_Maria_Ross.jpg;Cautious
+CHL_Radford;Radford;G;2;3;1;2;2;CHL_Radford.jpg;Invader
+CHL_Raven;Raven;G;2;2;3;3;3;CHL_Raven.jpg;Harsh Leader
+CHL_Alex_Louis_Armstrong;Alex Louis Armstrong;G;2;3;2;3;2;CHL_Alex_Louis_Armstrong.jpg;Bearer of Artillery
+CHL_St_Louis;St. Louis;G;2;2;3;3;2;CHL_St_Louis.jpg;Invader|Harsh Leader
+CHL_Denny_Brosh;Denny Brosh;G;2;2;2;3;2;CHL_Denny_Brosh.jpg;
+CHL_Rebecca_Catalina;Rebecca Catalina;G;2;2;2;3;2;CHL_Rebecca_Catalina.jpg;Career Officer
+CHL_SIG_556;SIG-556;G;2;3;3;2;4;CHL_SIG_556.jpg;Career Officer|Infantry Officer
+CHL_SIG_MCX;SIG MCX;G;2;2;2;2;2;CHL_SIG_MCX.jpg;Career Officer|Politically Connected
+CHL_Honolulu;Honolulu;G;2;1;3;3;4;CHL_Honolulu.jpg;Invader|Inflexible Strategist
+CHL_Fletcher;Fletcher;G;2;2;4;3;3;CHL_Fletcher.jpg;Invader
+CHL_Basque_Grand;Basque Grand;G;2;4;2;1;2;CHL_Basque_Grand.jpg;Bearer of Artillery
+CHL_G3;G3;G;2;1;3;2;1;CHL_G3.jpg;Cautious
+CHL_MG3;MG3;G;1;2;1;2;1;CHL_MG3.jpg;
+CHL_M14;M14;G;1;3;1;2;1;CHL_M14.jpg;Armor Officer|Trickster

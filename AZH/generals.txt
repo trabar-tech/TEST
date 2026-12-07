@@ -1,0 +1,10 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+AZH_Durga;Durga;FM;6;6;5;5;4;AZH_Durga.jpg;War Hero|Charismatic|Offensive Doctrine
+AZH_Shiva;Shiva;FM;6;7;5;4;4;AZH_Shiva.jpg;Aggressive Assaulter|Charismatic|Infantry Leader
+AZH_Kali;Kali;G;6;7;4;3;3;AZH_Kali.jpg;Reckless|Aggressive Assaulter|Harsh Leader
+AZH_Parvati;Parvati;G;5;4;5;4;5;AZH_Parvati.jpg;Organizer|Logistics Wizard|Defensive Doctrine
+AZH_Sita;Sita;G;4;4;4;4;4;AZH_Sita.jpg;Ambusher|Jungle Rat|Cautious
+AZH_Buddha;Buddha;G;6;6;6;5;4;AZH_Buddha.jpg;Brilliant Strategist|Adaptable|Unyielding Defender
+AZH_Rudra;Rudra;G;5;5;5;3;3;AZH_Rudra.jpg;Infantry Leader|Mountaineer|War Hero
+AZH_Scandinavia_Peperoncino;Scandinavia Peperoncino;G;5;4;4;5;4;AZH_Scandinavia_Peperoncino.jpg;Thorough Planner|Trickster|Skilled Staffer
+AZH_Rani_VIII;Rani VIII;G;4;3;4;5;5;AZH_Rani_VIII.jpg;Logistics Wizard|Engineer Officer|Skilled Staffer

@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+GUA_Camazotz;Camazotz;FM;4;4;4;2;2;GUA_Camazotz.jpg;Unyielding Defender|Jungle Rat|Mountaineer|War Hero
+GUA_Xbalanque;Xbalanque;G;3;4;2;3;2;GUA_Xbalanque.jpg;Aggressive Assaulter|Jungle Rat|Charismatic
+GUA_Kinich;Kinich;G;3;3;2;3;2;GUA_Kinich.jpg;Jungle Rat|Ambusher|Commando

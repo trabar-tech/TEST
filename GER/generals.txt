@@ -1,57 +1,57 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-GER_Eduard_Dietl;Eduard Dietl;FM;4;4;3;3;2;GER_Eduard_Dietl.jpg;Mountaineer|Organization First|Politically Connected
-GER_eduard_wagner;Eduard Wagner;FM;4;2;2;3;5;GER_eduard_wagner.jpg;Old Guard|Organizer|Logistics Wizard|Thorough Planner
-GER_ferdinand_schorner;Ferdinand Schörner;FM;4;4;3;4;2;GER_ferdinand_schorner.jpg;Harsh Leader|War Hero|Skilled Staffer|Mountaineer|Expert Delegator
-GER_hans_speidel;Hans Speidel;FM;4;3;3;4;4;GER_hans_speidel.jpg;Cautious|Organizer|Skilled Staffer|Thorough Planner
-GER_henning_von_tresckow;Henning von Tresckow;FM;4;2;3;1;2;GER_henning_von_tresckow.jpg;Old Guard|Infantry Officer|Politically Connected|Organizer|Thorough Planner
-GER_herbert_otto_gille;Herbert Otto Gille;FM;4;4;3;2;4;GER_herbert_otto_gille.jpg;War Hero|Panzer Leader|Winter Specialist|Aggressive Assaulter
-GER_wilhelm_burgdorf;Wilhelm Burgdorf;FM;4;2;2;3;3;GER_wilhelm_burgdorf.jpg;Military High Command|Old Guard|Infantry Officer|Organizer|Infantry Leader|Infantry Expert
-GER_johann_von_kielmansegg;Johann von Kielmansegg;FM;3;3;2;3;2;GER_johann_von_kielmansegg.jpg;Career Officer|Cavalry Officer|Infantry Leader|Offensive Doctrine
-GER_walther_wenck;Walther Wenck;FM;3;2;3;3;2;GER_walther_wenck.jpg;Brilliant Strategist|Armor Officer|Trickster|Aggressive Assaulter|Improvisation Expert
-GER_karl_hanke;Karl Hanke;FM;2;2;1;3;1;GER_karl_hanke.jpg;Old Guard|Panzer Leader|Defensive Doctrine
-GER_robert_ritter_von_greim;Robert Ritter von Greim;FM;2;2;2;4;3;GER_robert_ritter_von_greim.jpg;War Hero|Inflexible Strategist
-GER_rudolfchristoph_freiherr_von_gersdorff;Rudolf-Christoph Freiherr von Gersdorff;FM;2;2;1;3;3;GER_rudolfchristoph_freiherr_von_gersdorff.jpg;Career Officer|Cavalry Officer|Trickster|Engineer
-GER_fritz_bayerlein;Fritz Bayerlein;G;4;4;3;4;2;GER_fritz_bayerlein.jpg;Panzer Leader|Desert Fox|Mountaineer
-GER_gerhard_von_schwerin;Gerhard von Schwerin;G;4;4;3;2;4;GER_gerhard_von_schwerin.jpg;Commando|Winter Specialist|Desert Fox
-GER_theodor_tolsdorff;Theodor Tolsdorff;G;4;3;1;2;2;GER_theodor_tolsdorff.jpg;Reckless|Panzer Leader|Winter Specialist
-GER_adolf_heusinger;Adolf Heusinger;G;3;2;1;4;3;GER_adolf_heusinger.jpg;Career Officer|Organizer
-GER_albert_schnez;Albert Schnez;G;3;4;2;1;3;GER_albert_schnez.jpg;Reckless|Trickster|Guerrilla Fighter
-GER_friedrich_august_freiherr_von_der_heydte;Friedrich August Freiherr von der Heydte;G;3;3;2;3;2;GER_friedrich_august_freiherr_von_der_heydte.jpg;Media Personality|Commando|Air Assault
-GER_friedrich_foertsch;Friedrich Foertsch;G;3;2;3;2;3;GER_friedrich_foertsch.jpg;Old Guard|Infantry Officer|Infantry Leader|Winter Specialist
-GER_friedrich_klausing;Friedrich Klausing;G;3;3;2;1;2;GER_friedrich_klausing.jpg;Winter Specialist|Urban Assault Specialist
-GER_georg_bochmann;Georg Bochmann;G;3;2;2;3;3;GER_georg_bochmann.jpg;Panzer Leader|Winter Specialist|Combined Arms Expert
-GER_hans_krebs;Hans Krebs;G;3;4;3;1;2;GER_hans_krebs.jpg;Career Officer|Infantry Officer|Infantry Leader
-GER_heinrich_trettner;Heinrich Trettner;G;3;3;2;3;2;GER_heinrich_trettner.jpg;War Hero|Commando|Air Assault
-GER_hellmuth_stieff;Hellmuth Stieff;G;3;3;2;4;2;GER_hellmuth_stieff.jpg;Infantry Officer|Organizer|Infantry Leader
-GER_hermann_priess;Hermann Prieß;G;3;3;2;2;3;GER_hermann_priess.jpg;Career Officer|Trickster|Panzer Leader
-GER_hugo_kraas;Hugo Kraas;G;3;2;2;3;3;GER_hugo_kraas.jpg;Commando|Hill Fighter
-GER_karladolf_hollidt;Karl-Adolf Hollidt;G;3;3;4;2;4;GER_karladolf_hollidt.jpg;Old Guard|Infantry Leader|Infantry Expert
-GER_otto_ernst_remer;Otto Ernst Remer;G;3;2;3;2;2;GER_otto_ernst_remer.jpg;Infantry Leader|Urban Assault Specialist
-GER_otto_hitzfeld;Otto Hitzfeld;G;3;3;3;2;2;GER_otto_hitzfeld.jpg;Infantry Officer|Infantry Leader|Infantry Expert
-GER_otto_kumm;Otto Kumm;G;3;3;3;2;2;GER_otto_kumm.jpg;Reckless|Infantry Leader
-GER_sylvester_stadler;Sylvester Stadler;G;3;4;2;1;3;GER_sylvester_stadler.jpg;Infantry Leader|Winter Specialist|Ranger
-GER_ulrich_de_maiziere;Ulrich de Maizière;G;3;2;2;1;2;GER_ulrich_de_maiziere.jpg;Inflexible Strategist|Infantry Leader
-GER_werner_mummert;Werner Mummert;G;3;2;2;3;1;GER_werner_mummert.jpg;Reckless|Trickster|Panzer Leader
-GER_wolf_graf_von_baudissin;Wolf Graf von Baudissin;G;3;3;2;3;2;GER_wolf_graf_von_baudissin.jpg;Armor Officer|Trickster|Desert Fox
-GER_alexis_von_roenne;Alexis von Roenne;G;2;1;2;4;2;GER_alexis_von_roenne.jpg;Politically Connected|Organizer|Trickster
-GER_alfred_becker;Alfred Becker;G;2;2;1;2;2;GER_alfred_becker.jpg;Bearer of Artillery|Engineer
-GER_alfred_zerbel;Alfred Zerbel;G;2;1;1;2;3;GER_alfred_zerbel.jpg;Infantry Officer|Panzer Leader|Winter Specialist
-GER_axel_von_dem_bussche;Axel von dem Bussche;G;2;1;2;3;1;GER_axel_von_dem_bussche.jpg;Cautious|Infantry Officer|Trickster|Engineer
-GER_bern_von_baer;Bern von Baer;G;2;2;1;2;2;GER_bern_von_baer.jpg;Commando|Skirmisher
-GER_erich_barenfanger;Erich Bärenfänger;G;2;1;3;2;1;GER_erich_barenfanger.jpg;Reckless|Infantry Officer|Urban Assault Specialist
-GER_ernst_barkmann;Ernst Barkmann;G;2;3;2;1;1;GER_ernst_barkmann.jpg;Brilliant Strategist|Armor Officer|Panzer Leader
-GER_ewaldheinrich_von_kleistschmenzin;Ewald-Heinrich von Kleist-Schmenzin;G;2;2;2;1;3;GER_ewaldheinrich_von_kleistschmenzin.jpg;Politically Connected|Panzer Leader
-GER_georg_von_boeslager;Georg von Boeslager;G;2;2;1;3;1;GER_georg_von_boeslager.jpg;Harsh Leader|Cavalry Officer|Urban Assault Specialist
-GER_gunther_smend;Günther Smend;G;2;2;1;2;2;GER_gunther_smend.jpg;Bearer of Artillery|Infantry Officer|Hill Fighter
-GER_hans_ulrich_von_oertzen;Hans Ulrich von Oertzen;G;2;2;1;3;1;GER_hans_ulrich_von_oertzen.jpg;Trickster|Guerrilla Fighter
-GER_hansjoachim_hajo_herrmann;Hans-Joachim 'Hajo' Herrmann;G;2;2;2;1;1;GER_hansjoachim_hajo_herrmann.jpg;Infantry Officer|Politically Connected|Commando|Camouflage Expert
-GER_harald_von_hirschfeld;Harald von Hirschfeld;G;2;2;2;2;3;GER_harald_von_hirschfeld.jpg;Harsh Leader|Mountaineer
-GER_heinz_harmel;Heinz Harmel;G;2;2;2;2;1;GER_heinz_harmel.jpg;Inflexible Strategist|Ranger|Urban Assault Specialist
-GER_heinzgeorg_lemm;Heinz-Georg Lemm;G;2;3;2;1;1;GER_heinzgeorg_lemm.jpg;Trickster|Panzer Leader
-GER_joachim_sadrozinski;Joachim Sadrozinski;G;2;1;2;2;2;GER_joachim_sadrozinski.jpg;Career Officer|Organizer|Skilled Staffer
-GER_leo_hepp;Leo Hepp;G;2;2;1;1;3;GER_leo_hepp.jpg;Infantry Officer|Organizer|Hill Fighter
-GER_philipp_von_boeselager;Philipp von Boeselager;G;2;2;1;2;2;GER_philipp_von_boeselager.jpg;Cautious|Cavalry Officer|Ranger
-GER_wessel_freytag_von_loringhoven;Wessel Freytag von Loringhoven;G;2;2;2;1;1;GER_wessel_freytag_von_loringhoven.jpg;Cautious|Infantry Leader
-GER_hans_ulrich_rudel;hans ulrich rudel;G;2;1;2;2;2;GER_hans_ulrich_rudel.jpg;War Hero|Trickster|Improvisation Expert
-GER_carl_szokoll;Carl Szokoll;G;1;1;1;2;3;GER_carl_szokoll.jpg;Infantry Leader|Urban Assault Specialist
-GER_erich_naumann;Erich Naumann;G;1;1;1;1;1;GER_erich_naumann.jpg;Organizer|Trickster
+GER_Bismarck;Bismarck;FM;4;4;3;3;2;GER_Bismarck.jpg;Mountaineer|Organization First|Politically Connected
+GER_Friedrich_der_Grosse;Friedrich der Grosse;FM;4;2;2;3;5;GER_Friedrich_der_Grosse.jpg;Old Guard|Organizer|Logistics Wizard|Thorough Planner
+GER_Erika_Itsumi;Erika Itsumi;FM;4;4;3;4;2;GER_Erika_Itsumi.jpg;Old Guard|Harsh Leader|Aggressive Assaulter
+GER_Ulrich_von_Hutten;Ulrich von Hutten;FM;4;3;3;4;4;GER_Ulrich_von_Hutten.jpg;Cautious|Organizer|Skilled Staffer|Thorough Planner
+GER_Gneisenau;Gneisenau;FM;4;2;3;1;2;GER_Gneisenau.jpg;Old Guard|Infantry Officer|Politically Connected|Organizer|Thorough Planner
+GER_Tirpitz;Tirpitz;FM;4;4;3;2;4;GER_Tirpitz.jpg;War Hero|Panzer Leader|Winter Specialist|Aggressive Assaulter
+GER_Agir;Agir;FM;4;2;2;3;3;GER_Agir.jpg;Military High Command|Old Guard|Infantry Officer|Organizer|Infantry Leader|Infantry Expert
+GER_Hindenburg;Hindenburg;FM;3;3;2;3;2;GER_Hindenburg.jpg;Career Officer|Cavalry Officer|Infantry Leader|Offensive Doctrine
+GER_Prinz_Eugen;Prinz Eugen;FM;3;2;3;3;2;GER_Prinz_Eugen.jpg;Brilliant Strategist|Armor Officer|Trickster|Aggressive Assaulter|Improvisation Expert
+GER_Thuringen;Thuringen;FM;2;2;1;3;1;GER_Thuringen.jpg;Old Guard|Panzer Leader|Defensive Doctrine
+GER_Graf_Zeppelin;Graf Zeppelin;FM;2;2;2;4;3;GER_Graf_Zeppelin.jpg;War Hero|Inflexible Strategist
+GER_August_von_Parseval;August von Parseval;FM;2;2;1;3;3;GER_August_von_Parseval.jpg;Career Officer|Cavalry Officer|Trickster|Engineer
+GER_Scharnhorst;Scharnhorst;G;4;4;3;4;2;GER_Scharnhorst.jpg;Panzer Leader|Desert Fox|Mountaineer
+GER_Fritz_Rumey;Fritz Rumey;G;4;4;3;2;4;GER_Fritz_Rumey.jpg;Commando|Winter Specialist|Desert Fox
+GER_Prinz_Rupprecht;Prinz Rupprecht;G;4;3;1;2;2;GER_Prinz_Rupprecht.jpg;Reckless|Panzer Leader|Winter Specialist
+GER_Z23;Z23;G;3;2;1;4;3;GER_Z23.jpg;Career Officer|Organizer
+GER_UMP45;UMP45;G;3;4;2;1;3;GER_UMP45.jpg;Reckless|Trickster|Guerrilla Fighter
+GER_Gundula_Rall;Gundula Rall;G;3;3;2;3;2;GER_Gundula_Rall.jpg;Media Personality|Commando|Air Assault
+GER_Admiral_Hipper;Admiral Hipper;G;3;2;3;2;3;GER_Admiral_Hipper.jpg;Old Guard|Infantry Officer|Infantry Leader|Winter Specialist
+GER_HK416;HK416;G;3;3;2;1;2;GER_HK416.jpg;Winter Specialist|Urban Assault Specialist
+GER_Deutschland;Deutschland;G;3;2;2;3;3;GER_Deutschland.jpg;Panzer Leader|Winter Specialist|Combined Arms Expert
+GER_Admiral_Graf_Spee;Admiral Graf Spee;G;3;4;3;1;2;GER_Admiral_Graf_Spee.jpg;Career Officer|Infantry Officer|Infantry Leader
+GER_Z52;Z52;G;3;3;2;3;2;GER_Z52.jpg;War Hero|Commando|Air Assault
+GER_G36;G36;G;3;3;2;4;2;GER_G36.jpg;Infantry Officer|Organizer|Infantry Leader
+GER_Prinz_Heinrich;Prinz Heinrich;G;3;3;2;2;3;GER_Prinz_Heinrich.jpg;Career Officer|Trickster|Panzer Leader
+GER_Prinz_Adalbert;Prinz Adalbert;G;3;2;2;3;3;GER_Prinz_Adalbert.jpg;Commando|Hill Fighter
+GER_Friedrich_Carl;Friedrich Carl;G;3;3;4;2;4;GER_Friedrich_Carl.jpg;Old Guard|Infantry Leader|Infantry Expert
+GER_G36C;G36C;G;3;2;3;2;2;GER_G36C.jpg;Infantry Leader|Urban Assault Specialist
+GER_Z1;Z1;G;3;3;3;2;2;GER_Z1.jpg;Infantry Officer|Infantry Leader|Infantry Expert
+GER_Z47;Z47;G;3;3;3;2;2;GER_Z47.jpg;Reckless|Infantry Leader
+GER_WA2000;WA2000;G;3;4;2;1;3;GER_WA2000.jpg;Infantry Leader|Winter Specialist|Ranger
+GER_Z2;Z2;G;3;2;2;1;2;GER_Z2.jpg;Inflexible Strategist|Infantry Leader
+GER_U_96;U-96;G;3;2;2;3;1;GER_U_96.jpg;Reckless|Trickster|Panzer Leader
+GER_U_81;U-81;G;3;3;2;3;2;GER_U_81.jpg;Armor Officer|Trickster|Desert Fox
+GER_U_110;U-110;G;2;1;2;4;2;GER_U_110.jpg;Politically Connected|Organizer|Trickster
+GER_MG5;MG5;G;2;2;1;2;2;GER_MG5.jpg;Bearer of Artillery|Engineer
+GER_Z16;Z16;G;2;1;1;2;3;GER_Z16.jpg;Infantry Officer|Panzer Leader|Winter Specialist
+GER_U_73;U-73;G;2;1;2;3;1;GER_U_73.jpg;Cautious|Infantry Officer|Trickster|Engineer
+GER_UMP9;UMP9;G;2;2;1;2;2;GER_UMP9.jpg;Commando|Skirmisher
+GER_G11;G11;G;2;1;3;2;1;GER_G11.jpg;Reckless|Infantry Officer|Urban Assault Specialist
+GER_Emma_Hida;Emma Hida;G;2;3;2;1;1;GER_Emma_Hida.jpg;Brilliant Strategist|Armor Officer|Panzer Leader
+GER_U_556;U-556;G;2;2;2;1;3;GER_U_556.jpg;Politically Connected|Panzer Leader
+GER_Z43;Z43;G;2;2;1;3;1;GER_Z43.jpg;Harsh Leader|Cavalry Officer|Urban Assault Specialist
+GER_Z26;Z26;G;2;2;1;2;2;GER_Z26.jpg;Bearer of Artillery|Infantry Officer|Hill Fighter
+GER_U_37;U-37;G;2;2;1;3;1;GER_U_37.jpg;Trickster|Guerrilla Fighter
+GER_Heidemarie_Schnaufer;Heidemarie Schnaufer;G;2;2;2;1;1;GER_Heidemarie_Schnaufer.jpg;Infantry Officer|Politically Connected|Commando|Camouflage Expert
+GER_Z19;Z19;G;2;2;2;2;3;GER_Z19.jpg;Harsh Leader|Mountaineer
+GER_Z20;Z20;G;2;2;2;2;1;GER_Z20.jpg;Inflexible Strategist|Ranger|Urban Assault Specialist
+GER_U_101;U-101;G;2;3;2;1;1;GER_U_101.jpg;Trickster|Panzer Leader
+GER_Z28;Z28;G;2;1;2;2;2;GER_Z28.jpg;Career Officer|Organizer|Skilled Staffer
+GER_Z11;Z11;G;2;2;1;1;3;GER_Z11.jpg;Infantry Officer|Organizer|Hill Fighter
+GER_Z9;Z9;G;2;2;1;2;2;GER_Z9.jpg;Cautious|Cavalry Officer|Ranger
+GER_Z21;Z21;G;2;2;2;1;1;GER_Z21.jpg;Cautious|Infantry Leader
+GER_Edytha_Rossmann;Edytha Rossmann;G;2;1;2;2;2;GER_Edytha_Rossmann.jpg;War Hero|Trickster|Improvisation Expert
+GER_Z18;Z18;G;1;1;1;2;3;GER_Z18.jpg;Infantry Leader|Urban Assault Specialist
+GER_U_410;U-410;G;1;1;1;1;1;GER_U_410.jpg;Organizer|Trickster

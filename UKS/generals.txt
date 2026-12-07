@@ -1,7 +1,7 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-UKS_Zakhar_Slyusarenko;Zakhar Slyusarenko;FM;3;3;2;2;3;UKS_Zakhar_Slyusarenko.jpg;War Hero|Offensive Doctrine|Panzer Leader
-UKS_Oleksiy_Roman;Oleksiy Roman;G;3;3;2;3;2;UKS_Oleksiy_Roman.jpg;Armor Officer|Politically Connected
-UKS_Mykola_Taranushchenko;Mykola Taranushchenko;G;2;1;1;2;3;UKS_Mykola_Taranushchenko.jpg;Partisan Commander
-UKS_Vasyl_Horban;Vasyl Horban;G;2;2;2;1;2;UKS_Vasyl_Horban.jpg;Armor Officer|Panzer Leader
-UKS_Mykola_Simonenko;Mykola Symonenko;G;1;1;1;1;1;UKS_Mykola_Simonenko.jpg;Guerrilla Fighter
-UKS_Oleksiy_Fedorov;Oleksiy Fedorov;G;1;1;1;1;1;UKS_Oleksiy_Fedorov.jpg;Guerrilla Fighter
+UKS_Sevastopol;Sevastopol;FM;3;3;2;2;3;UKS_Sevastopol.jpg;War Hero|Offensive Doctrine|Panzer Leader
+UKS_Poltava;Poltava;G;3;3;2;3;2;UKS_Poltava.jpg;Armor Officer|Politically Connected
+UKS_Kiev;Kiev;G;2;1;1;2;3;UKS_Kiev.jpg;Partisan Commander
+UKS_Voroshilov;Voroshilov;G;2;2;2;1;2;UKS_Voroshilov.jpg;Armor Officer|Panzer Leader
+UKS_Soobrazitelny;Soobrazitelny;G;1;1;1;1;1;UKS_Soobrazitelny.jpg;Guerrilla Fighter
+UKS_Ognevoy;Ognevoy;G;1;1;1;1;1;UKS_Ognevoy.jpg;Guerrilla Fighter

@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-KRS_Nikolai_Andreev;Nikolai Andreev;FM;2;2;1;3;1;KRS_Nikolai_Andreev.jpg;Cautious|Infantry Leader|Winter Specialist
-KRS_Aleksandra_Samusenko;Aleksandra Samusenko;G;3;2;1;4;3;KRS_Aleksandra_Samusenko.jpg;Media Personality|Panzer Leader|Winter Specialist
-KRS_Nikolai_Lyashchenko;Nikolai Lyashchenko;G;3;3;2;2;3;KRS_Nikolai_Lyashchenko.jpg;Commando|Ranger
-KRS_Alexey_Pesterev;Alexey Pesterev;G;2;2;2;2;1;KRS_Alexey_Pesterev.jpg;Brilliant Strategist|Engineer
+KRS_Isao_Shinomiya;Isao Shinomiya;FM;2;2;1;3;1;KRS_Isao_Shinomiya.jpg;Cautious|Infantry Leader|Winter Specialist
+KRS_Mina_Ashiro;Mina Ashiro;G;3;2;1;4;3;KRS_Mina_Ashiro.jpg;Media Personality|Panzer Leader|Winter Specialist
+KRS_Soshiro_Hoshina;Soshiro Hoshina;G;3;3;2;2;3;KRS_Soshiro_Hoshina.jpg;Commando|Ranger
+KRS_Gen_Narumi;Gen Narumi;G;2;2;2;2;1;KRS_Gen_Narumi.jpg;Brilliant Strategist|Engineer

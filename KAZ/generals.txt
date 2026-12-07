@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-KAZ_Bauryzhan_Momyshuly;Bauryzhan Momyshuly;FM;4;4;3;4;2;KAZ_Bauryzhan_Momyshuly.jpg;War Hero|Brilliant Strategist|Charismatic|Organizer
-KAZ_Serikkazy_Bekbosunov;Serikkazy Bekbosunov;G;3;3;2;3;2;KAZ_Serikkazy_Bekbosunov.jpg;Reckless|Trickster
-KAZ_Mao_Anying;Mao Anying;G;2;3;1;1;2;KAZ_Mao_Anying.jpg;Bearer of Artillery|Engineer
-KAZ_Rakhimzhan_Qoshqarbaev;Rakhimzhan Qoshqarbaev;G;2;1;1;2;3;KAZ_Rakhimzhan_Qoshqarbaev.jpg;Infantry Officer|Skilled Staffer
-KAZ_Sagadat_Nurmagambetov;Sagadat Nurmagambetov;G;2;1;3;1;2;KAZ_Sagadat_Nurmagambetov.jpg;Inflexible Strategist|War Hero|Organizer
+KAZ_Katyusha;Katyusha;FM;4;4;3;4;2;KAZ_Katyusha.jpg;War Hero|Brilliant Strategist|Charismatic|Organizer
+KAZ_Nonna;Nonna;G;3;3;2;3;2;KAZ_Nonna.jpg;Reckless|Trickster
+KAZ_Klara;Klara;G;2;3;1;1;2;KAZ_Klara.jpg;Bearer of Artillery|Engineer
+KAZ_Nina;Nina;G;2;1;1;2;3;KAZ_Nina.jpg;Infantry Officer|Skilled Staffer
+KAZ_Alina;Alina;G;2;1;3;1;2;KAZ_Alina.jpg;Inflexible Strategist|War Hero|Organizer

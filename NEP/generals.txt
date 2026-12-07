@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+NEP_Virgo_Shaka;Virgo Shaka;FM;4;4;4;3;2;NEP_Virgo_Shaka.jpg;Mountaineer|Brilliant Strategist|Unyielding Defender
+NEP_Virgo_Asmita;Virgo Asmita;G;3;3;3;4;2;NEP_Virgo_Asmita.jpg;Mountaineer|Thorough Planner|Defensive Doctrine
+NEP_Haruo_Kono;Haruo Kono;G;3;4;2;1;2;NEP_Haruo_Kono.jpg;Mountaineer|Aggressive Assaulter|Hill Fighter

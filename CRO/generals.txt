@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+CRO_Maximilian;Maximilian;FM;5;5;4;5;4;CRO_Maximilian.jpg;Charismatic|Offensive Doctrine|Politically Connected
+CRO_Selvaria_Bles;Selvaria Bles;G;6;6;5;4;3;CRO_Selvaria_Bles.jpg;War Hero|Aggressive Assaulter|Infantry Expert
+CRO_Radi_Jaeger;Radi Jaeger;G;5;5;5;4;4;CRO_Radi_Jaeger.jpg;Panzer Leader|Armor Officer|Combined Arms Expert
+CRO_Berthold_Gregor;Berthold Gregor;G;4;5;4;4;3;CRO_Berthold_Gregor.jpg;Harsh Leader|Fortress Buster|Inflexible Strategist
+CRO_VHS;VHS;G;4;4;4;4;4;CRO_VHS.jpg;Infantry Officer|Urban Assault Specialist|Amphibious

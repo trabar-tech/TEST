@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-STC_Julio_Prado_Montano;Julio Prado Montaño;FM;3;4;4;3;3;STC_Julio_Prado_Montano.jpg;Old Guard|War Hero|Unyielding Defender
-STC_Saul_Pinto_Landivar;Saúl Pinto Landívar;G;3;3;3;2;2;STC_Saul_Pinto_Landivar.jpg;Politically Connected|Media Personality|Reckless
-STC_Hugo_Banzer;Hugo Banzer;G;2;3;2;2;3;STC_Hugo_Banzer.jpg;Career Officer|Cavalry Leader|Politically Connected
+STC_Jet_Black;Jet Black;FM;3;4;4;3;3;STC_Jet_Black.jpg;Old Guard|War Hero|Unyielding Defender
+STC_Spike_Spiegel;Spike Spiegel;G;3;3;3;2;2;STC_Spike_Spiegel.jpg;Politically Connected|Media Personality|Reckless
+STC_Vicious;Vicious;G;2;3;2;2;3;STC_Vicious.jpg;Career Officer|Cavalry Leader|Politically Connected

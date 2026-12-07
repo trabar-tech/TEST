@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+OMO_Shiro_Fujimoto;Shiro Fujimoto;FM;5;5;5;5;4;OMO_Shiro_Fujimoto.jpg;Charismatic|Unyielding Defender|Winter Specialist
+OMO_Rin_Okumura;Rin Okumura;G;5;6;4;3;3;OMO_Rin_Okumura.jpg;Aggressive Assaulter|War Hero|Adaptable
+OMO_Yukio_Okumura;Yukio Okumura;G;4;4;4;5;4;OMO_Yukio_Okumura.jpg;Skilled Staffer|Thorough Planner|Career Officer
+OMO_Shura_Kirigakure;Shura Kirigakure;G;5;5;4;4;3;OMO_Shura_Kirigakure.jpg;Commando|Ranger|Improvisation Expert

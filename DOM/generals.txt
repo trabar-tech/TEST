@@ -1,8 +1,8 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-DOM_Rafael_Trujillo;Rafael Leónidas Trujillo;FM;3;2;2;2;2;DOM_Rafael_Trujillo.jpg;Old Guard|Inflexible Strategist|Harsh Leader|Fascist Vanguard
-DOM_Elias_Wessin_Wessin;Elías Wessin y Wessin;G;2;2;1;2;2;DOM_Elias_Wessin_Wessin.jpg;Career Officer|Infantry Leader|Camouflage Expert
-DOM_Hector_Trujillo;Héctor Trujillo;G;2;2;2;1;1;DOM_Hector_Trujillo.jpg;Old Guard|Politically Connected
-DOM_Pepe_San_Roman;José San Román;G;2;2;2;3;2;;Mercenary|Anti-Communist|Reckless|Commando
-DOM_Antonio_Imbert;Antonio Imbert Barrera;G;1;1;1;3;1;DOM_Antonio_Imbert.jpg;Trickster|Reckless
-DOM_Francisco_Caamano;Francisco Caamaño;G;1;1;1;2;1;DOM_Francisco_Caamano.jpg;Reckless|Hill Fighter
-DOM_Pedro_Benoit;Pedro Bartolomé Benoit;G;1;2;1;2;2;DOM_Pedro_Benoit.jpg;Cautious|Infantry Officer
+DOM_Sakazuki;Sakazuki;FM;3;2;2;2;2;DOM_Sakazuki.jpg;Old Guard|Inflexible Strategist|Harsh Leader|Fascist Vanguard
+DOM_Rob_Lucci;Rob Lucci;G;2;2;1;2;2;DOM_Rob_Lucci.jpg;Career Officer|Infantry Leader|Camouflage Expert
+DOM_Borsalino;Borsalino;G;2;2;2;1;1;DOM_Borsalino.jpg;Old Guard|Politically Connected
+DOM_Sir_Crocodile;Sir Crocodile;G;2;2;2;3;2;DOM_Sir_Crocodile.jpg;Mercenary|Anti-Communist|Reckless|Commando
+DOM_Trafalgar_Law;Trafalgar Law;G;1;1;1;3;1;DOM_Trafalgar_Law.jpg;Trickster|Reckless
+DOM_Smoker;Smoker;G;1;1;1;2;1;DOM_Smoker.jpg;Reckless|Hill Fighter
+DOM_Issho;Issho;G;1;2;1;2;2;DOM_Issho.jpg;Cautious|Infantry Officer

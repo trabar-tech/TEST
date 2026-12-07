@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-FRA_Charles_Huntziger;Charles Huntziger;FM;4;4;3;2;4;FRA_Charles_Huntziger.jpg;Old Guard|Offensive Doctrine
-FRA_Marcel_Carpentier;Marcel Carpentier;FM;3;3;3;2;2;FRA_Marcel_Carpentier.jpg;Offensive Doctrine
-FRA_Raoul_Salan;Raoul Salan;FM;3;4;3;1;2;FRA_Raoul_Salan.jpg;Organizer|Fast Planner|Charismatic
-FRA_Paul_Ely;Paul Ély;G;2;2;2;1;2;FRA_Paul_Ely.jpg;Commando|Desert Fox
-FRA_Marcel_Alessandri;Marcel Alessandri;G;1;1;1;1;1;FRA_Marcel_Alessandri.jpg;Old Guard|Jungle Rat
+FRS_Jeanne_dArc;Jeanne d'Arc;FM;4;4;3;2;4;FRS_Jeanne_dArc.jpg;Old Guard|Offensive Doctrine
+FRS_Jeanne_dArc_Alter;Jeanne d'Arc Alter;FM;3;3;3;2;2;FRS_Jeanne_dArc_Alter.jpg;Offensive Doctrine
+FRS_Napoleon;Napoléon;FM;3;4;3;1;2;FRS_Napoleon.jpg;Organizer|Fast Planner|Charismatic
+FRS_Chevalier_dEon;Chevalier d'Eon;G;2;2;2;1;2;FRS_Chevalier_dEon.jpg;Commando|Desert Fox
+FRS_Gilles_de_Rais;Gilles de Rais;G;1;1;1;1;1;FRS_Gilles_de_Rais.jpg;Old Guard|Jungle Rat

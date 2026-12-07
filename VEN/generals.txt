@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+VEN_Hayato_Kobayashi;Hayato Kobayashi;FM;4;3;3;4;4;VEN_Hayato_Kobayashi.jpg;Organizer|Brilliant Strategist|Logistics Wizard|Jungle Rat
+VEN_Henken_Bekkener;Henken Bekkener;G;3;3;3;3;3;VEN_Henken_Bekkener.jpg;Career Officer|Naval Liaison|Charismatic
+VEN_Beltorchika_Irma;Beltorchika Irma;G;3;2;2;3;4;VEN_Beltorchika_Irma.jpg;Air Assault|Logistics Wizard|Media Personality
+VEN_Apolly_Bay;Apolly Bay;G;3;3;3;2;2;VEN_Apolly_Bay.jpg;Armor Officer|Jungle Rat|Career Officer
+VEN_Roberto;Roberto;G;2;3;2;2;2;VEN_Roberto.jpg;Infantry Officer|Jungle Rat

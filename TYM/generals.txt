@@ -1,10 +1,10 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-TYM_Filipp_Golikov;Filipp Golikov;FM;4;3;3;3;4;TYM_Filipp_Golikov.jpg;Logistics Wizard|Organizer|Inflexible Strategist|Career Officer
-TYM_Ivan_Konev;Ivan Konev;FM;4;4;3;2;5;TYM_Ivan_Konev.jpg;Security Minister|Brilliant Strategist|Aggressive Assaulter|Career Officer|Panzer Leader
-TYM_Artyom_Sergeyev;Artyom Sergeyev;G;3;3;2;2;3;TYM_Artyom_Sergeyev.jpg;Infantry Leader|Career Officer|Skilled Staffer|Mountaineer
-TYM_Ivan_Fedyuninsky;Ivan Fedyuninsky;G;3;4;2;2;2;TYM_Ivan_Fedyuninsky.jpg;Infantry Leader|Career Officer|War Hero|Urban Assault Specialist
-TYM_Oleg_Losik;Oleg Losik;G;3;2;3;2;3;TYM_Oleg_Losik.jpg;Organizer|Armor Officer|Panzer Leader
-TYM_Vasily_Kuznetsov;Vasily Kuznetsov;G;3;3;2;2;3;TYM_Vasily_Kuznetsov.jpg;Media Personality|Infantry Leader|Career Officer
-TYM_Alexander_Logunov;Alexander Logunov;G;2;2;2;2;1;TYM_Alexander_Logunov.jpg;Infantry Officer|Winter Specialist
-TYM_Pyotr_Lushev;Pyotr Lushev;G;2;1;1;3;2;TYM_Pyotr_Lushev.jpg;Old Guard|Career Officer|Skilled Staffer
-TYM_Sergey_Shtemenko;Sergey Shtemenko;G;2;2;1;2;2;TYM_Sergey_Shtemenko.jpg;Career Officer|Bearer of Artillery
+TYM_Kishibe;Kishibe;FM;4;3;3;3;4;TYM_Kishibe.jpg;Logistics Wizard|Organizer|Inflexible Strategist|Career Officer
+TYM_Makima;Makima;FM;4;4;3;2;5;TYM_Makima.jpg;Security Minister|Brilliant Strategist|Aggressive Assaulter|Career Officer|Panzer Leader
+TYM_Aki_Hayakawa;Aki Hayakawa;G;3;3;2;2;3;TYM_Aki_Hayakawa.jpg;Infantry Leader|Career Officer|Skilled Staffer|Mountaineer
+TYM_Denji;Denji;G;3;4;2;2;2;TYM_Denji.jpg;Infantry Leader|Career Officer|War Hero|Urban Assault Specialist
+TYM_Himeno;Himeno;G;3;2;3;2;3;TYM_Himeno.jpg;Organizer|Armor Officer|Panzer Leader
+TYM_Power;Power;G;3;3;2;2;3;TYM_Power.jpg;Media Personality|Infantry Leader|Career Officer
+TYM_Reze;Reze;G;2;2;2;2;1;TYM_Reze.jpg;Infantry Officer|Winter Specialist
+TYM_Hirofumi_Yoshida;Hirofumi Yoshida;G;2;1;1;3;2;TYM_Hirofumi_Yoshida.jpg;Old Guard|Career Officer|Skilled Staffer
+TYM_Quanxi;Quanxi;G;2;2;1;2;2;TYM_Quanxi.jpg;Career Officer|Bearer of Artillery

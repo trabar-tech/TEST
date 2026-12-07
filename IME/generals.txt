@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-IME_Carlo_Alberto_dalla_Chiesa;Carlo Alberto dalla Chiesa;FM;4;2;2;5;4;IME_Carlo_Alberto_dalla_Chiesa.jpg;Career Officer|Media Personality|Organizer|Charismatic|Organization First
-IME_Goffredo_Tonini;Goffredo Tonini;G;4;3;5;3;4;IME_Goffredo_Tonini.jpg;Infantry Officer|War Hero|Reckless|Commando|Air Assault|Trickster|Infantry Leader
-IME_Alberto_Fantacone;Alberto Fantacone;G;3;3;3;2;2;IME_Alberto_Fantacone.jpg;Infantry Officer|War Hero|Mountaineer|Infantry Leader
+IME_Jean_Croce;Jean Croce;FM;4;2;2;5;4;IME_Jean_Croce.jpg;Career Officer|Media Personality|Organizer|Charismatic|Organization First
+IME_Triela;Triela;G;4;3;5;3;4;IME_Triela.jpg;Infantry Officer|War Hero|Reckless|Commando|Air Assault|Trickster|Infantry Leader
+IME_Henrietta;Henrietta;G;3;3;3;2;2;IME_Henrietta.jpg;Infantry Officer|War Hero|Mountaineer|Infantry Leader

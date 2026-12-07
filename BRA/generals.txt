@@ -1,0 +1,26 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BRA_Koichiro_Marito;Koichiro Marito;FM;4;4;4;4;4;BRA_Koichiro_Marito.jpg;War Hero|Infantry Leader|Career Officer
+BRA_Darzana_Magbaredge;Darzana Magbaredge;FM;4;3;4;5;5;BRA_Darzana_Magbaredge.jpg;Organizer|Skilled Staffer|Naval Liaison
+BRA_Holland_Novak;Holland Novak;FM;5;5;4;4;4;BRA_Holland_Novak.jpg;Charismatic|Aggressive Assaulter|Air Assault
+BRA_Dewey_Novak;Dewey Novak;FM;5;4;4;6;5;BRA_Dewey_Novak.jpg;Brilliant Strategist|Politically Connected|Harsh Leader
+BRA_Inaho_Kaizuka;Inaho Kaizuka;G;5;5;5;6;4;BRA_Inaho_Kaizuka.jpg;Brilliant Strategist|Improvisation Expert|Combined Arms Expert
+BRA_Yuki_Kaizuka;Yuki Kaizuka;G;3;3;3;4;4;BRA_Yuki_Kaizuka.jpg;Career Officer|Skilled Staffer
+BRA_Inko_Amifumi;Inko Amifumi;G;4;4;4;3;4;BRA_Inko_Amifumi.jpg;Armor Officer|Career Officer
+BRA_Rayet_Areash;Rayet Areash;G;4;4;3;3;3;BRA_Rayet_Areash.jpg;Commando|Ambusher
+BRA_Calm_Craftman;Calm Craftman;G;3;3;3;3;4;BRA_Calm_Craftman.jpg;Engineer|Logistics Wizard
+BRA_Kisaki_Matsuribi;Kisaki Matsuribi;G;3;3;4;3;3;BRA_Kisaki_Matsuribi.jpg;Infantry Officer|Defensive Doctrine
+BRA_Slaine_Troyard;Slaine Troyard;G;5;5;4;4;3;BRA_Slaine_Troyard.jpg;Reckless|Aggressive Assaulter|Panzer Leader
+BRA_Cruhteo;Cruhteo;G;4;4;4;4;4;BRA_Cruhteo.jpg;Old Guard|Cavalry Leader|Inflexible Strategist
+BRA_Harklight;Harklight;G;4;4;4;3;4;BRA_Harklight.jpg;Career Officer|Cavalry Officer
+BRA_Saazbaum;Saazbaum;G;4;4;4;5;4;BRA_Saazbaum.jpg;Thorough Planner|Armor Officer|Politically Connected
+BRA_Talho_Yuki;Talho Yuki;G;4;3;4;4;5;BRA_Talho_Yuki.jpg;Organizer|Air Assault|Adaptable
+BRA_Dominic_Sorel;Dominic Sorel;G;4;3;3;4;4;BRA_Dominic_Sorel.jpg;Career Officer|Skilled Staffer|Cautious
+BRA_Renton_Thurston;Renton Thurston;G;4;5;4;3;3;BRA_Renton_Thurston.jpg;Adaptable|Improvisation Expert
+BRA_Charles_Beams;Charles Beams;G;4;5;4;4;3;BRA_Charles_Beams.jpg;Special Forces Leader|Commando|Jungle Rat
+BRA_Ray_Beams;Ray Beams;G;4;4;4;3;3;BRA_Ray_Beams.jpg;Commando|Skirmisher
+BRA_Hiroshi_Morenos;Hiroshi Morenos;G;3;3;3;3;3;BRA_Hiroshi_Morenos.jpg;Jungle Rat|Trickster
+BRA_Boise;Boise;G;4;4;5;4;4;BRA_Boise.jpg;Naval Liaison|Amphibious|Cautious
+BRA_Phoenix;Phoenix;G;4;5;4;3;4;BRA_Phoenix.jpg;Naval Liaison|Invader|Aggressive Assaulter
+BRA_Nicholas;Nicholas;G;4;4;4;3;4;BRA_Nicholas.jpg;Naval Liaison|Amphibious
+BRA_Bache;Bache;G;3;4;3;3;3;BRA_Bache.jpg;Naval Liaison|Reckless
+BRA_Kimberly;Kimberly;G;3;3;4;3;4;BRA_Kimberly.jpg;Naval Liaison|Adaptable

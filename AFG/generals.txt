@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+AFG_Gauron;Gauron;FM;5;6;5;4;3;AFG_Gauron.jpg;Mountaineer|Guerrilla Veteran|Harsh Leader|Ambusher
+AFG_Zaied;Zaied;G;5;5;4;4;3;AFG_Zaied.jpg;Mountaineer|Hill Fighter|Panzer Officer
+AFG_Massoud_Rachmadi;Massoud Rachmadi;G;4;3;5;5;4;AFG_Massoud_Rachmadi.jpg;Charismatic|Defensive Doctrine|Politically Connected
+AFG_Azel_Halgal;Azel Halgal;G;5;5;4;3;4;AFG_Azel_Halgal.jpg;Cavalry Leader|Mountaineer|Ranger
+AFG_Karluk_Eihon;Karluk Eihon;G;3;3;4;4;4;AFG_Karluk_Eihon.jpg;Hill Fighter|Cautious|Cavalry Officer

@@ -1,13 +1,13 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-SAM_Sergey_Bunyachenko;Sergey Bunyachenko;FM;4;4;2;4;3;SAM_Sergey_Bunyachenko.jpg;Offensive Doctrine|Brilliant Strategist|Aggressive Assaulter
-SAM_Andrey_Vlasov;Andrey Vlasov;FM;3;3;2;3;2;SAM_Andrey_Vlasov.jpg;Offensive Doctrine|Inflexible Strategist|Politically Connected
-SAM_Mikhail_Meandrov;Mikhail Meandrov;G;4;4;3;4;2;SAM_Mikhail_Meandrov.jpg;Politically Connected|Cautious|Winter Specialist
-SAM_Fyodor_Trukhin;Fyodor Trukhin;G;3;3;3;2;2;SAM_Fyodor_Trukhin.jpg;Politically Connected|Career Officer|Infantry Leader
-SAM_Konstantin_Kromiadi;Konstantin Kromiadi;G;3;2;3;2;3;SAM_Konstantin_Kromiadi.jpg;Old Guard|Reckless|Trickster
-SAM_Pavel_Butkov;Pavel Butkov;G;3;2;3;2;3;SAM_Pavel_Butkov.jpg;Cautious|Infantry Leader
-SAM_Vasily_Malyshkin;Vasily Malyshkin;G;3;3;2;3;2;SAM_Vasily_Malyshkin.jpg;War Hero|Reckless|Trickster
-SAM_Viktor_Maltsev;Viktor Maltsev;G;3;2;3;3;2;SAM_Viktor_Maltsev.jpg;Commando|Air Assault
-SAM_Vladimir_Bayersky;Vladimir Bayersky;G;3;2;1;3;4;SAM_Vladimir_Bayersky.jpg;War Hero|Politically Connected|Engineer
-SAM_Alexander_Scheglov;Alexander Scheglov;G;2;2;1;3;1;SAM_Alexander_Scheglov.jpg;Old Guard|Organizer
-SAM_Georgy_Zhilenikov;Georgy Zhilenkov;G;2;2;1;2;2;SAM_Georgy_Zhilenikov.jpg;Infantry Leader|Hill Fighter
-SAM_Nikolay_Tarasov;Nikolay Tarasov;G;2;2;2;1;2;SAM_Nikolay_Tarasov.jpg;Harsh Leader|Infantry Leader
+SAM_Chrollo_Lucilfer;Chrollo Lucilfer;FM;4;4;2;4;3;SAM_Chrollo_Lucilfer.jpg;Offensive Doctrine|Brilliant Strategist|Aggressive Assaulter
+SAM_Hisoka_Morow;Hisoka Morow;FM;3;3;2;3;2;SAM_Hisoka_Morow.jpg;Offensive Doctrine|Inflexible Strategist|Politically Connected
+SAM_Feitan_Portor;Feitan Portor;G;4;4;3;4;2;SAM_Feitan_Portor.jpg;Politically Connected|Cautious|Winter Specialist
+SAM_Phinks_Magcub;Phinks Magcub;G;3;3;3;2;2;SAM_Phinks_Magcub.jpg;Politically Connected|Career Officer|Infantry Leader
+SAM_Nobunaga_Hazama;Nobunaga Hazama;G;3;2;3;2;3;SAM_Nobunaga_Hazama.jpg;Old Guard|Reckless|Trickster
+SAM_Machi_Komacine;Machi Komacine;G;3;2;3;2;3;SAM_Machi_Komacine.jpg;Cautious|Infantry Leader
+SAM_Uvogin;Uvogin;G;3;3;2;3;2;SAM_Uvogin.jpg;War Hero|Reckless|Trickster
+SAM_Shalnark;Shalnark;G;3;2;3;3;2;SAM_Shalnark.jpg;Commando|Air Assault
+SAM_Franklin_Bordeau;Franklin Bordeau;G;3;2;1;3;4;SAM_Franklin_Bordeau.jpg;War Hero|Politically Connected|Engineer
+SAM_Pakunoda;Pakunoda;G;2;2;1;3;1;SAM_Pakunoda.jpg;Old Guard|Organizer
+SAM_Shizuku_Murasaki;Shizuku Murasaki;G;2;2;1;2;2;SAM_Shizuku_Murasaki.jpg;Infantry Leader|Hill Fighter
+SAM_Illumi_Zoldyck;Illumi Zoldyck;G;2;2;2;1;2;SAM_Illumi_Zoldyck.jpg;Harsh Leader|Infantry Leader

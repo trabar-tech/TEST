@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+OMA_Canaan;Canaan;FM;6;6;5;4;4;OMA_Canaan.jpg;Commando|Desert Fox|Improvisation Expert
+OMA_Alphard_Al_Sheya;Alphard Al Sheya;G;5;6;4;5;4;OMA_Alphard_Al_Sheya.jpg;Guerrilla Fighter|Ambusher|Trickster
+OMA_Siam;Siam;G;5;4;5;4;4;OMA_Siam.jpg;Guerrilla Veteran|Mountaineer|Desert Fox
+OMA_Mystras_Leoxses;Mystras Leoxses;G;4;5;4;3;4;OMA_Mystras_Leoxses.jpg;Amphibious|Aggressive Assaulter|Cavalry Officer

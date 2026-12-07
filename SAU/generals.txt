@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SAU_Saki_Vashtar;Saki Vashtar;FM;5;5;4;5;5;SAU_Saki_Vashtar.jpg;Desert Fox|Air Assault|Organizer|Politically Connected
+SAU_Rashid;Rashid;G;5;5;4;4;4;SAU_Rashid.jpg;Desert Fox|Fast Planner|Improvisation Expert
+SAU_Shaheen;Shaheen;G;5;5;5;4;4;SAU_Shaheen.jpg;Commando|Desert Fox|Career Officer
+SAU_Pullum_Purna;Pullum Purna;G;4;4;4;3;4;SAU_Pullum_Purna.jpg;Desert Fox|Skirmisher|Charismatic
+SAU_Shin_Kazama;Shin Kazama;G;5;6;4;4;3;SAU_Shin_Kazama.jpg;Air Assault|War Hero|Desert Fox

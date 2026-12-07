@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SPH_Lolong_Donaire;Lolong Donaire;FM;4;4;3;3;3;SPH_Lolong_Donaire.jpg;War Hero|Infantry Expert|Jungle Rat|Brilliant Strategist
+SPH_Talim;Talim;G;3;3;3;2;3;SPH_Talim.jpg;Jungle Rat|Amphibious|Charismatic
+SPH_Josie_Rizal;Josie Rizal;G;3;3;2;2;2;SPH_Josie_Rizal.jpg;Aggressive Assaulter|Infantry Officer
+SPH_Kiritsugu_Emiya;Kiritsugu Emiya;G;3;4;2;4;2;SPH_Kiritsugu_Emiya.jpg;Commando|Trickster|Ambusher|Improvisation Expert
+SPH_Natalia_Kaminski;Natalia Kaminski;G;3;3;2;3;3;SPH_Natalia_Kaminski.jpg;Mercenary|Commando|Logistics Wizard

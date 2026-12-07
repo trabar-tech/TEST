@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-NOR_Eduard_Dietl;Eduard Dietl;FM;4;4;3;3;2;NOR_Eduard_Dietl.jpg;Mountaineer|Organization First|Politically Connected
-NOR_Max_Josef_Pemsel;Max-Josef Pemsel;G;3;2;3;2;3;NOR_Max_Josef_Pemsel.jpg;Infantry Leader|Career Officer
-NOR_Paul_Klatt;Paul Klatt;G;2;3;2;2;1;NOR_Paul_Klatt.jpg;Mountaineer|Infantry Leader
+NOR_Minna_Dietlinde_Wilcke;Minna-Dietlinde Wilcke;FM;4;4;3;3;2;NOR_Minna_Dietlinde_Wilcke.jpg;Mountaineer|Organization First|Politically Connected
+NOR_Gertrud_Barkhorn;Gertrud Barkhorn;G;3;2;3;2;3;NOR_Gertrud_Barkhorn.jpg;Infantry Leader|Career Officer
+NOR_Eila_Ilmatar_Juutilainen;Eila Ilmatar Juutilainen;G;2;3;2;2;1;NOR_Eila_Ilmatar_Juutilainen.jpg;Mountaineer|Infantry Leader

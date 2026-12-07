@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BHU_Yona;Yona;FM;4;4;4;4;4;BHU_Yona.jpg;Charismatic|Mountaineer|Guerrilla Veteran
+BHU_Son_Hak;Son Hak;G;6;6;5;4;3;BHU_Son_Hak.jpg;War Hero|Mountaineer|Aggressive Assaulter
+BHU_Shin_Ah;Shin-Ah;G;5;5;5;3;3;BHU_Shin_Ah.jpg;Mountaineer|Hill Fighter|Camouflage Expert

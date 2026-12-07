@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BUL_Spartacus;Spartacus;FM;5;7;5;2;3;BUL_Spartacus.jpg;Unyielding Defender|Aggressive Assaulter|Reckless
+BUL_Tigrevurmud_Vorn;Tigrevurmud Vorn;G;5;5;4;4;4;BUL_Tigrevurmud_Vorn.jpg;Mountaineer|Hill Fighter|Ambusher
+BUL_Eleonora_Viltaria;Eleonora Viltaria;G;5;6;4;4;4;BUL_Eleonora_Viltaria.jpg;Offensive Doctrine|Cavalry Leader|War Hero
+BUL_Ludmila_Lourie;Ludmila Lourie;G;5;4;6;4;4;BUL_Ludmila_Lourie.jpg;Defensive Doctrine|Fortress Buster|Winter Specialist
+BUL_Sofya_Obertas;Sofya Obertas;G;4;3;4;5;5;BUL_Sofya_Obertas.jpg;Organizer|Logistics Wizard|Skilled Staffer
+BUL_Elizaveta_Fomina;Elizaveta Fomina;G;4;5;4;3;3;BUL_Elizaveta_Fomina.jpg;Aggressive Assaulter|Bearer of Artillery

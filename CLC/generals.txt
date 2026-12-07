@@ -1,13 +1,13 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CLC_Cesar_Cuellar_Velandia;César Augusto Cuellar Velandia;FM;3;2;4;3;3;CLC_Cesar_Cuellar_Velandia.jpg;Old Guard|War Hero|Infantry Leader|Mountaineer
-CLC_Luis_Carlos_Camacho_Leyva;Luis Carlos Camacho Leyva;FM;3;4;3;3;2;;Harsh Leader|Infantry Leader|Aggressive Assaulter
-CLC_Alberto_Gomez_Arenas;Alberto Gómez Arenas;G;2;2;2;2;2;;Infantry Officer|Politically Connected
-CLC_Efrain_Gonzalez;Efraín González;G;2;1;1;1;2;;Guerilla Fighter|Cavalry Officer
-CLC_Harold_Bedoya_Pizarro;Harold Bedoya Pizarro;G;2;2;2;2;2;;Infantry Officer|Politically Connected
-CLC_Hernando_Currea_Cubides;Hernando Currea Cubides;G;2;2;3;2;2;CLC_Hernando_Currea_Cubides.jpg;Old Guard|Politically Connected|Harsh Leader
-CLC_Hernando_Forero_Gomez;Hernando Forero Gómez;G;2;2;2;1;2;CLC_Hernando_Forero_Gomez.jpg;
-CLC_Jair_Giraldo;Jair Giraldo;G;2;1;1;1;2;;Guerilla Fighter|Cavalry Officer
-CLC_Jesus_Maria_Oviedo;Jesus Maria Oviedo;G;2;2;2;2;2;CLC_Jesus_Maria_Oviedo.jpg;
-CLC_Jose_Gonzallo_Delgadillo;José Gonzalo Forero Delgadillo;G;2;2;3;2;2;;Infantry Leader|Career Officer|Mountaineer
-CLC_Manuel_Jaime_Guerrero;Manuel Jaime Guerrero Paz;G;2;2;2;2;2;;Infantry Officer|Politically Connected|Harsh Leader
-CLC_Miguel_Francisco_Vega;Miguel Francisco Vega Uribe;G;2;2;2;1;2;;Harsh Leader|Old Guard|Politically Connected
+CLC_Tomomi_Masaoka;Tomomi Masaoka;FM;3;2;4;3;3;CLC_Tomomi_Masaoka.jpg;Old Guard|War Hero|Infantry Leader|Mountaineer
+CLC_Shinya_Kogami;Shinya Kogami;FM;3;4;3;3;2;CLC_Shinya_Kogami.jpg;Harsh Leader|Infantry Leader|Aggressive Assaulter
+CLC_Nobuchika_Ginoza;Nobuchika Ginoza;G;2;2;2;2;2;CLC_Nobuchika_Ginoza.jpg;Infantry Officer|Politically Connected
+CLC_Shusei_Kagari;Shusei Kagari;G;2;1;1;1;2;CLC_Shusei_Kagari.jpg;Guerilla Fighter|Cavalry Officer
+CLC_Teppei_Sugou;Teppei Sugou;G;2;2;2;2;2;CLC_Teppei_Sugou.jpg;Infantry Officer|Politically Connected
+CLC_Frederica_Hanashiro;Frederica Hanashiro;G;2;2;3;2;2;CLC_Frederica_Hanashiro.jpg;Old Guard|Politically Connected|Harsh Leader
+CLC_Yayoi_Kunizuka;Yayoi Kunizuka;G;2;2;2;1;2;CLC_Yayoi_Kunizuka.jpg;
+CLC_Shogo_Makishima;Shogo Makishima;G;2;1;1;1;2;CLC_Shogo_Makishima.jpg;Guerilla Fighter|Cavalry Officer
+CLC_Arata_Shindo;Arata Shindo;G;2;2;2;2;2;CLC_Arata_Shindo.jpg;
+CLC_Kei_Mikhail_Ignatov;Kei Mikhail Ignatov;G;2;2;3;2;2;CLC_Kei_Mikhail_Ignatov.jpg;Infantry Leader|Career Officer|Mountaineer
+CLC_Mika_Shimotsuki;Mika Shimotsuki;G;2;2;2;2;2;CLC_Mika_Shimotsuki.jpg;Infantry Officer|Politically Connected|Harsh Leader
+CLC_Akane_Tsunemori;Akane Tsunemori;G;2;2;2;1;2;CLC_Akane_Tsunemori.jpg;Harsh Leader|Old Guard|Politically Connected

@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-GRO_Hans_Huttig;Hans Hüttig;FM;3;2;1;3;4;GRO_Hans_Huttig.jpg;Harsh Leader|Politically Connected|Organizer|Thorough Planner
-GRO_Otto_Forschner;Otto Förschner;FM;3;3;2;3;2;GRO_Otto_Forschner.jpg;War Hero|Panzer Leader|Desert Fox
-GRO_Arthur_Liebehenschel;Arthur Liebehenschel;G;2;2;2;1;2;GRO_Arthur_Liebehenschel.jpg;Cautious|Infantry Leader
-GRO_Karl_Chmielewski;Karl Chmielewski;G;2;3;1;1;2;GRO_Karl_Chmielewski.jpg;Harsh Leader|Engineer
-GRO_Richard_Baer;Richard Baer;G;2;2;1;3;1;GRO_Richard_Baer.jpg;Organizer|Trickster
+GRO_Tareus;Tareus;FM;3;2;1;3;4;GRO_Tareus.jpg;Harsh Leader|Politically Connected|Organizer|Thorough Planner
+GRO_Narciss;Narciss;FM;3;3;2;3;2;GRO_Narciss.jpg;War Hero|Panzer Leader|Desert Fox
+GRO_Nimogen;Nimogen;G;2;2;2;1;2;GRO_Nimogen.jpg;Cautious|Infantry Leader
+GRO_Mercurows;Mercurows;G;2;3;1;1;2;GRO_Mercurows.jpg;Harsh Leader|Engineer
+GRO_Bramedb;Bramedb;G;2;2;1;3;1;GRO_Bramedb.jpg;Organizer|Trickster

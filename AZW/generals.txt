@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+AZW_Aladdin;Aladdin;FM;6;5;5;5;5;AZW_Aladdin.jpg;Brilliant Strategist|Desert Fox|Charismatic
+AZW_Judar;Judar;G;6;6;4;3;3;AZW_Judar.jpg;Aggressive Assaulter|Reckless|Desert Fox
+AZW_Hakuei_Ren;Hakuei Ren;G;5;5;4;4;4;AZW_Hakuei_Ren.jpg;Cavalry Leader|Desert Fox|Organizer
+AZW_Kougyoku_Ren;Kougyoku Ren;G;5;6;4;3;3;AZW_Kougyoku_Ren.jpg;Aggressive Assaulter|Charismatic
+AZW_Kouha_Ren;Kouha Ren;G;5;6;4;3;3;AZW_Kouha_Ren.jpg;Bearer of Artillery|Irregulars Officer

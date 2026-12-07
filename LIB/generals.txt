@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-LIB_Alford_Russ;Alford Russ;FM;3;2;2;4;3;LIB_Alford_Russ.jpg;Organization First|Inflexible Strategist|Unyielding Defender
-LIB_George_T_Washington;George T. Washington;G;2;1;2;2;2;LIB_George_T_Washington.jpg;Urban Assault Specialist|Infantry Leader|Ambusher
-LIB_Jenkins_Yancey;Jenkins Yancey;G;2;2;2;1;2;LIB_Jenkins_Yancey.jpg;Trickster|Guerrilla Fighter
-LIB_David_Nimley;David Nimley;G;1;1;1;1;1;LIB_David_Nimley.jpg;Ranger
+LIB_Saria;Saria;FM;3;2;2;4;3;LIB_Saria.jpg;Organization First|Inflexible Strategist|Unyielding Defender
+LIB_Liskarm;Liskarm;G;2;1;2;2;2;LIB_Liskarm.jpg;Urban Assault Specialist|Infantry Leader|Ambusher
+LIB_Franka;Franka;G;2;2;2;1;2;LIB_Franka.jpg;Trickster|Guerrilla Fighter
+LIB_Jessica;Jessica;G;1;1;1;1;1;LIB_Jessica.jpg;Ranger

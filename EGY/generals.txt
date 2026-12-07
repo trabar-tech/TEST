@@ -1,0 +1,9 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+EGY_Atem;Atem;FM;6;6;5;6;5;EGY_Atem.jpg;Brilliant Strategist|Charismatic|Desert Fox|War Hero
+EGY_Tutankhamun;Tutankhamun;FM;5;5;4;5;5;EGY_Tutankhamun.jpg;Desert Fox|Organizer|Politically Connected
+EGY_Seto_Kaiba;Seto Kaiba;G;6;6;4;6;5;EGY_Seto_Kaiba.jpg;Offensive Doctrine|Panzer Leader|Logistics Wizard
+EGY_Mahad;Mahad;G;5;5;5;5;4;EGY_Mahad.jpg;Unyielding Defender|Desert Fox|Career Officer
+EGY_Mana;Mana;G;4;5;4;3;4;EGY_Mana.jpg;Adaptable|Desert Fox|Skirmisher
+EGY_Ishizu_Ishtar;Ishizu Ishtar;G;5;3;5;6;5;EGY_Ishizu_Ishtar.jpg;Thorough Planner|Skilled Staffer|Defensive Doctrine
+EGY_Marik_Ishtar;Marik Ishtar;G;5;6;3;4;3;EGY_Marik_Ishtar.jpg;Harsh Leader|Trickster|Desert Fox
+EGY_Odion;Odion;G;4;4;5;4;4;EGY_Odion.jpg;Ambusher|Desert Fox|Career Officer

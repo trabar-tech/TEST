@@ -1,41 +1,41 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-ITA_Andrea_Viglione;Andrea Viglione;FM;4;4;4;3;2;ITA_Andrea_Viglione.jpg;War Hero|Armor Officer|Skilled Staffer|Organizer
-ITA_Enrico_Frattini;Enrico Frattini;FM;4;2;5;3;3;ITA_Enrico_Frattini.jpg;Old Guard|War Hero|Organizer|Thorough Planner
-ITA_Guido_Vedovato;Guido Vedovato;FM;4;3;3;3;4;ITA_Guido_Vedovato.jpg;Career Officer|Infantry Officer|Organizer|Fast Planner
-ITA_Giuseppe_Aloia;Giuseppe Aloia;FM;3;4;2;2;2;ITA_Giuseppe_Aloia.jpg;War Hero|Organizer|Fast Planner|Charismatic
-ITA_Alberto_Li_Gobbi;Alberto Li Gobbi;G;4;5;1;4;3;ITA_Alberto_Li_Gobbi.jpg;Brilliant Strategist|War Hero|Old Guard|Infantry Leader
-ITA_Giovanni_De_Lorenzo;Giovanni De Lorenzo;G;4;3;4;3;3;ITA_Giovanni_De_Lorenzo.jpg;Old Guard|Politically Connected|Trickster|Organizer
-ITA_Adriano_Guerrieri;Adriano Guerrieri;G;3;2;2;3;3;ITA_Adriano_Guerrieri.jpg;Cautious|Career Officer|Skilled Staffer|Organizer
-ITA_Aldo_Magri;Aldo Magri;G;3;2;2;3;3;ITA_Aldo_Magri.jpg;Armor Officer|War Hero
-ITA_Aldo_Resega;Aldo Resega;G;3;3;2;2;3;ITA_Aldo_Resega.jpg;Politically Connected|War Hero
-ITA_Andrea_Cucino;Andrea Cucino;G;3;1;2;2;5;ITA_Andrea_Cucino.jpg;Old Guard|Infantry Officer|Engineer
-ITA_Antonio_Scaramuzza;Antonio Scaramuzza De Marco;G;3;3;2;2;3;ITA_Antonio_Scaramuzza.jpg;War Hero|Brilliant Strategist|Mountaineer
-ITA_Arconovaldo_Bonacorsi;Arconovaldo Bonacorsi;G;3;3;2;3;2;ITA_Arconovaldo_Bonacorsi.jpg;War Hero|Reckless
-ITA_Enrico_Martini;Enrico 'Mauri' Martini;G;3;3;2;3;2;ITA_Enrico_Martini.jpg;War Hero|Infantry Officer|Mountaineer|Trickster|Guerrilla Fighter
-ITA_Enzo_Marchesi;Enzo Marchesi;G;3;2;2;2;4;ITA_Enzo_Marchesi.jpg;Career Officer|Infantry Officer|Infantry Leader|Organizer
-ITA_Ermacora_Zuliani;Ermacora Zuliani;G;3;4;1;4;1;ITA_Ermacora_Zuliani.jpg;Media Personality|War Hero|Harsh Leader|Mountaineer
-ITA_Franco_Magnani;Franco Magnani;G;3;3;3;2;2;ITA_Franco_Magnani.jpg;War Hero|Infantry Officer
-ITA_Giuseppe_Palumbo;Giuseppe 'Peppino' Palumbo;G;3;4;2;1;3;ITA_Giuseppe_Palumbo.jpg;Politically Connected|Reckless|Mountaineer|Invader
-ITA_Giuseppe_Izzo;Giuseppe Izzo;G;3;3;2;2;3;ITA_Giuseppe_Izzo.jpg;War Hero|Infantry Officer|Engineer|Fortress Buster
-ITA_Giuseppe_Mancinelli;Giuseppe Mancinelli;G;3;2;4;2;2;ITA_Giuseppe_Mancinelli.jpg;Career Officer|Cautious|Skilled Staffer|Infantry Leader
-ITA_Giuseppe_Santovito;Giuseppe Santovito;G;3;1;1;4;4;ITA_Giuseppe_Santovito.jpg;Politically Connected|Career Officer|Cavalry Leader|Combined Arms Expert
-ITA_Lorenzo_Valditara;Lorenzo Valditara;G;3;3;3;2;2;ITA_Lorenzo_Valditara.jpg;War Hero|Infantry Officer
-ITA_Marco_Bianco;Marco Bianco;G;3;2;3;2;3;ITA_Marco_Bianco.jpg;Old Guard|War Hero|Cavalry Leader
-ITA_Piero_Parini;Piero Parini;G;3;4;1;3;2;ITA_Piero_Parini.jpg;Politically Connected|Reckless|Mountaineer|Invader
-ITA_Pietro_Corsini;Pietro Corsini;G;3;2;3;2;3;ITA_Pietro_Corsini.jpg;Infantry Officer|Career Officer|Infantry Leader|Cavalry Leader
-ITA_Raffaele_Caccavale;Raffaele Caccavale;G;3;3;2;3;2;ITA_Raffaele_Caccavale.jpg;Infantry Officer|War Hero|Infantry Leader
-ITA_Tito_Agosti;Tito Agosti;G;3;3;3;3;1;ITA_Tito_Agosti.jpg;Old Guard|War Hero
-ITA_Alberto_Liuzzi;Alberto Liuzzi;G;2;2;2;2;1;ITA_Alberto_Liuzzi.jpg;Old Guard|War Hero
-ITA_Aldo_Vidussoni;Aldo Vidussoni;G;2;3;1;1;2;ITA_Aldo_Vidussoni.jpg;War Hero|Politically Connected|Mountaineer
-ITA_Andrea_Baroni;Andrea Baroni;G;2;1;2;3;1;ITA_Andrea_Baroni.jpg;Media Personality|Trickster|Skilled Staffer
-ITA_Carlo_Borsani;Carlo Borsani;G;2;2;2;1;2;ITA_Carlo_Borsani.jpg;War Hero|Infantry Officer|Politically Connected|Media Personality|Organizer
-ITA_Carlo_Ciglieri;Carlo Ciglieri;G;2;1;3;1;2;ITA_Carlo_Ciglieri.jpg;Old Guard|War Hero|Cautious|Cavalry Leader
-ITA_Climente_Primieri;Climente Primieri;G;2;2;2;1;2;ITA_Climente_Primieri.jpg;Engineer|Fortress Buster|War Hero
-ITA_Eugenio_Rambaldi;Eugenio Rambaldi;G;2;1;2;2;2;ITA_Eugenio_Rambaldi.jpg;Infantry Officer|Cautious|Infantry Leader
-ITA_Ezio_Pistotti;Ezio Pistotti;G;2;1;2;2;2;ITA_Ezio_Pistotti.jpg;Infantry Officer|Career Officer|Infantry Leader|Ambusher
-ITA_Franco_Angioni;Franco Angioni;G;2;3;1;1;2;ITA_Franco_Angioni.jpg;Career Officer|Infantry Officer|Desert Fox
-ITA_Giovanni_Annoni;Giovanni Annoni;G;2;1;1;2;3;ITA_Giovanni_Annoni.jpg;War Hero|Cautious
-ITA_Giuseppe_Fabre;Giuseppe Fabre;G;2;2;3;1;1;ITA_Giuseppe_Fabre.jpg;War Hero|Career Officer|Adaptable|Mountaineer
-ITA_Igino_Ghisellini;Igino Ghisellini;G;2;1;1;2;3;ITA_Igino_Ghisellini.jpg;Old Guard|Politically Connected
-ITA_Marcello_Floriani;Marcello Floriani;G;2;1;2;2;2;ITA_Marcello_Floriani.jpg;Old Guard
-ITA_Renato_Ricci;Renato Ricci;G;2;2;1;2;2;ITA_Renato_Ricci.jpg;Politically Connected|War Hero
+ITA_Vittorio_Veneto;Vittorio Veneto;FM;4;4;4;3;2;ITA_Vittorio_Veneto.jpg;War Hero|Armor Officer|Skilled Staffer|Organizer
+ITA_Marco_Polo;Marco Polo;FM;4;2;5;3;3;ITA_Marco_Polo.jpg;Old Guard|War Hero|Organizer|Thorough Planner
+ITA_Littorio;Littorio;FM;4;3;3;3;4;ITA_Littorio.jpg;Career Officer|Infantry Officer|Organizer|Fast Planner
+ITA_Anchovy;Anchovy;FM;3;4;2;2;2;ITA_Anchovy.jpg;Politically Connected|Charismatic|Media Personality
+ITA_Roma;Roma;G;4;5;1;4;3;ITA_Roma.jpg;Brilliant Strategist|War Hero|Old Guard|Infantry Leader
+ITA_Raffaello;Raffaello;G;4;3;4;3;3;ITA_Raffaello.jpg;Old Guard|Politically Connected|Trickster|Organizer
+ITA_Duca_degli_Abruzzi;Duca degli Abruzzi;G;3;2;2;3;3;ITA_Duca_degli_Abruzzi.jpg;Cautious|Career Officer|Skilled Staffer|Organizer
+ITA_Amaretto;Amaretto;G;3;2;2;3;3;ITA_Amaretto.jpg;Armor Officer|War Hero
+ITA_Impero;Impero;G;3;3;2;2;3;ITA_Impero.jpg;Politically Connected|War Hero
+ITA_Conte_di_Cavour;Conte di Cavour;G;3;1;2;2;5;ITA_Conte_di_Cavour.jpg;Old Guard|Infantry Officer|Engineer
+ITA_Aquila;Aquila;G;3;3;2;2;3;ITA_Aquila.jpg;War Hero|Brilliant Strategist|Mountaineer
+ITA_Giulio_Cesare;Giulio Cesare;G;3;3;2;3;2;ITA_Giulio_Cesare.jpg;War Hero|Reckless
+ITA_Leonardo_da_Vinci;Leonardo da Vinci;G;3;3;2;3;2;ITA_Leonardo_da_Vinci.jpg;War Hero|Infantry Officer|Mountaineer|Trickster|Guerrilla Fighter
+ITA_Zara;Zara;G;3;2;2;2;4;ITA_Zara.jpg;Career Officer|Infantry Officer|Infantry Leader|Organizer
+ITA_Napoli;Napoli;G;3;4;1;4;1;ITA_Napoli.jpg;Media Personality|War Hero|Harsh Leader|Mountaineer
+ITA_Pola;Pola;G;3;3;3;2;2;ITA_Pola.jpg;War Hero|Infantry Officer
+ITA_Giuseppe_Garibaldi;Giuseppe Garibaldi;G;3;4;2;1;3;ITA_Giuseppe_Garibaldi.jpg;Politically Connected|Reckless|Mountaineer|Invader
+ITA_Andrea_Doria;Andrea Doria;G;3;3;2;2;3;ITA_Andrea_Doria.jpg;War Hero|Infantry Officer|Engineer|Fortress Buster
+ITA_Trieste;Trieste;G;3;2;4;2;2;ITA_Trieste.jpg;Career Officer|Cautious|Skilled Staffer|Infantry Leader
+ITA_Trento;Trento;G;3;1;1;4;4;ITA_Trento.jpg;Politically Connected|Career Officer|Cavalry Leader|Combined Arms Expert
+ITA_Gorizia;Gorizia;G;3;3;3;2;2;ITA_Gorizia.jpg;War Hero|Infantry Officer
+ITA_Bolzano;Bolzano;G;3;2;3;2;3;ITA_Bolzano.jpg;Old Guard|War Hero|Cavalry Leader
+ITA_Bartolomeo_Colleoni;Bartolomeo Colleoni;G;3;4;1;3;2;ITA_Bartolomeo_Colleoni.jpg;Politically Connected|Reckless|Mountaineer|Invader
+ITA_Pompeo_Magno;Pompeo Magno;G;3;2;3;2;3;ITA_Pompeo_Magno.jpg;Infantry Officer|Career Officer|Infantry Leader|Cavalry Leader
+ITA_Carcano_M1891;Carcano M1891;G;3;3;2;3;2;ITA_Carcano_M1891.jpg;Infantry Officer|War Hero|Infantry Leader
+ITA_Carcano_M91_38;Carcano M91/38;G;3;3;3;3;1;ITA_Carcano_M91_38.jpg;Old Guard|War Hero
+ITA_Beretta_Model_38;Beretta Model 38;G;2;2;2;2;1;ITA_Beretta_Model_38.jpg;Old Guard|War Hero
+ITA_Maggiore_Baracca;Maggiore Baracca;G;2;3;1;1;2;ITA_Maggiore_Baracca.jpg;War Hero|Politically Connected|Mountaineer
+ITA_Alfredo_Oriani;Alfredo Oriani;G;2;1;2;3;1;ITA_Alfredo_Oriani.jpg;Media Personality|Trickster|Skilled Staffer
+ITA_Giosue_Carducci;Giosue Carducci;G;2;2;2;1;2;ITA_Giosue_Carducci.jpg;War Hero|Infantry Officer|Politically Connected|Media Personality|Organizer
+ITA_Carabiniere;Carabiniere;G;2;1;3;1;2;ITA_Carabiniere.jpg;Old Guard|War Hero|Cautious|Cavalry Leader
+ITA_SAT8;S.A.T.8;G;2;2;2;1;2;ITA_SAT8.jpg;Engineer|Fortress Buster|War Hero
+ITA_Maestrale;Maestrale;G;2;1;2;2;2;ITA_Maestrale.jpg;Infantry Officer|Cautious|Infantry Leader
+ITA_Torricelli;Torricelli;G;2;1;2;2;2;ITA_Torricelli.jpg;Infantry Officer|Career Officer|Infantry Leader|Ambusher
+ITA_Nicoloso_da_Recco;Nicoloso da Recco;G;2;3;1;1;2;ITA_Nicoloso_da_Recco.jpg;Career Officer|Infantry Officer|Desert Fox
+ITA_Emanuele_Pessagno;Emanuele Pessagno;G;2;1;1;2;3;ITA_Emanuele_Pessagno.jpg;War Hero|Cautious
+ITA_Attilio_Regolo;Attilio Regolo;G;2;2;3;1;1;ITA_Attilio_Regolo.jpg;War Hero|Career Officer|Adaptable|Mountaineer
+ITA_Vincenzo_Gioberti;Vincenzo Gioberti;G;2;1;1;2;3;ITA_Vincenzo_Gioberti.jpg;Old Guard|Politically Connected
+ITA_Libeccio;Libeccio;G;2;1;2;2;2;ITA_Libeccio.jpg;Old Guard
+ITA_Px4_Storm;Px4 Storm;G;2;2;1;2;2;ITA_Px4_Storm.jpg;Politically Connected|War Hero

@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+YEM_Shamna;Shamna;FM;5;4;5;6;5;YEM_Shamna.jpg;Brilliant Strategist|Thorough Planner|Politically Connected
+YEM_Shalio;Shalio;G;5;5;4;4;3;YEM_Shalio.jpg;Panzer Leader|Mountaineer|Desert Fox
+YEM_Shesthaal_Forgnar;Shesthaal Forgnar;G;4;4;4;4;4;YEM_Shesthaal_Forgnar.jpg;Career Officer|Desert Fox|Hill Fighter
+YEM_Zafina;Zafina;G;4;5;4;4;3;YEM_Zafina.jpg;Ambusher|Desert Fox|Mountaineer

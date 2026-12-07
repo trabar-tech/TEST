@@ -1,7 +1,7 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-PPR_Vasco_Goncalves;Vasco Gonçalves;FM;2;2;1;1;1;PPR_Vasco_Goncalves.jpg;Politically Connected
-PPR_Carlos_Antunes;Carlos Antunes;FM;1;1;1;1;1;PPR_Carlos_Antunes.jpg;Politically Connected|Communist Vanguard
-PPR_Antonio_Metello;António Arnao Metello;G;2;1;3;1;1;PPR_Antonio_Metello.jpg;Engineer
-PPR_Antonio_Ferreira;António Pedro Ferreira;G;2;1;1;2;2;PPR_Antonio_Ferreira.jpg;
-PPR_Mario_Tome;Mário Tomé;G;1;1;1;1;1;PPR_Mario_Tome.jpg;Anti-Fascist|Guerrilla Veteran|Trickster
-PPR_Rui_Espiney;Rui d'Espiney;G;1;1;1;1;1;PPR_Rui_Espiney.jpg;
+PPR_Francis_Drake;Francis Drake;FM;2;2;1;1;1;PPR_Francis_Drake.jpg;Politically Connected
+PPR_Bartholomew_Roberts;Bartholomew Roberts;FM;1;1;1;1;1;PPR_Bartholomew_Roberts.jpg;Politically Connected|Communist Vanguard
+PPR_Andreana;Andreana;G;2;1;3;1;1;PPR_Andreana.jpg;Engineer
+PPR_Whisperain;Whisperain;G;2;1;1;2;2;PPR_Whisperain.jpg;
+PPR_Blue_Poison;Blue Poison;G;1;1;1;1;1;PPR_Blue_Poison.jpg;Anti-Fascist|Guerrilla Veteran|Trickster
+PPR_Tulip;Tulip;G;1;1;1;1;1;PPR_Tulip.jpg;

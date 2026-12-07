@@ -1,11 +1,11 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-UKR_Paul_Reichelt;Paul Reichelt;FM;3;1;3;3;2;UKR_Paul_Reichelt.jpg;Infantry Expert|Infantry Officer|Infantry Leader|War Hero
-UKR_Theodor_Kretschmer;Theodor Kretschmer;FM;3;3;1;2;2;UKR_Theodor_Kretschmer.jpg;Armor Officer|Panzer Leader|Panzer Expert|Organization First
-UKR_Albert_Brux;Albert Brux;G;2;3;1;2;1;UKR_Albert_Brux.jpg;Armor Officer|Panzer Leader
-UKR_Albrecht_Mertz_von_Quirnheim;Albrecht Mertz von Quirnheim;G;2;2;2;3;2;UKR_Albrecht_Mertz_von_Quirnheim.jpg;Politically Connected|Organizer
-UKR_Gerhard_Franz;Gerhard Franz;G;2;1;2;2;2;UKR_Gerhard_Franz.jpg;Trickster|Harsh Leader
-UKR_Hermann_Heinrich_Behrend;Hermann-Heinrich Behrend;G;2;2;2;1;1;UKR_Hermann_Heinrich_Behrend.jpg;Old Guard|War Hero|Infantry Leader
-UKR_Karl_Koetz;Karl Koetz;G;2;2;3;2;2;UKR_Karl_Koetz.jpg;Infantry Officer|Infantry Leader
-UKR_Alexander_Conrady;Alexander Conrady;G;1;2;2;1;1;UKR_Alexander_Conrady.jpg;Infantry Officer
-UKR_Hans_Joachim_Kahler;Hans-Joachim Kahler;G;1;1;3;1;1;UKR_Hans_Joachim_Kahler.jpg;Old Guard|Cautious
-UKR_Willy_Riedel;Willy Riedel;G;1;3;1;1;1;UKR_Willy_Riedel.jpg;Armor Officer|Panzer Leader|Combined Arms Expert
+UKR_Kar98k;Kar98k;FM;3;1;3;3;2;UKR_Kar98k.jpg;Infantry Expert|Infantry Officer|Infantry Leader|War Hero
+UKR_StG44;StG44;FM;3;3;1;2;2;UKR_StG44.jpg;Armor Officer|Panzer Leader|Panzer Expert|Organization First
+UKR_MP40;MP40;G;2;3;1;2;1;UKR_MP40.jpg;Armor Officer|Panzer Leader
+UKR_P08;P08;G;2;2;2;3;2;UKR_P08.jpg;Politically Connected|Organizer
+UKR_MG42;MG42;G;2;1;2;2;2;UKR_MG42.jpg;Trickster|Harsh Leader
+UKR_G43;G43;G;2;2;2;1;1;UKR_G43.jpg;Old Guard|War Hero|Infantry Leader
+UKR_FG42;FG42;G;2;2;3;2;2;UKR_FG42.jpg;Infantry Officer|Infantry Leader
+UKR_P38;P38;G;1;2;2;1;1;UKR_P38.jpg;Infantry Officer
+UKR_MG34;MG34;G;1;1;3;1;1;UKR_MG34.jpg;Old Guard|Cautious
+UKR_PzB_39;PzB 39;G;1;3;1;1;1;UKR_PzB_39.jpg;Armor Officer|Panzer Leader|Combined Arms Expert

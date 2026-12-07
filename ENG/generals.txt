@@ -1,28 +1,28 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-ENG_Bernard_Montgomery;Bernard Montgomery;FM;4;2;4;3;4;ENG_Bernard_Montgomery.jpg;Organizer|Logistics Wizard|Media Personality|Cautious|Inflexible Strategist
-ENG_Gerald_Templer;Gerald Templer;FM;4;5;3;2;4;ENG_Gerald_Templer.jpg;Trickster|Improvisation Expert|Aggressive Assaulter|Hill Fighter|Swamp Fox|Harsh Leader|Brilliant Strategist|Adaptable
-ENG_Rudolf_Wulf;Rudolf Wulf;FM;4;3;5;4;4;ENG_Rudolf_Wulf.jpg;Organizer|Thorough Planner|Organization First|Trickster
-ENG_Frank_Simpson;Frank Simpson;FM;3;2;4;3;3;ENG_Frank_Simpson.jpg;Old Guard|Engineer|Organization First
-ENG_Walter_Walker;Walter Walker;FM;3;3;4;2;3;ENG_Walter_Walker.jpg;Trickster|Offensive Doctrine
-ENG_Michael_Carver;Michael Carver;G;5;4;3;4;5;ENG_Michael_Carver.jpg;Organizer|Skilled Staffer|Engineer|Cavalry Leader|Panzer Leader
-ENG_Charles_Harington;Charles Harington;G;4;4;5;3;2;ENG_Charles_Harington.jpg;Career Officer|Commando|Engineer Officer
-ENG_Evelyn_Hugh_Barker;Evelyn Hugh Barker;G;4;5;4;2;3;ENG_Evelyn_Hugh_Barker.jpg;Organizer|Infantry Leader|Urban Assault Specialist
-ENG_Geoffrey_Baker;Geoffrey Baker;G;4;5;2;3;2;ENG_Geoffrey_Baker.jpg;Skilled Staffer|Engineer|Fortress Buster|Infantry Leader
-ENG_James_Cassels;James Cassels;G;4;4;4;3;4;ENG_James_Cassels.jpg;Infantry Leader|Ranger|Commando
-ENG_Orde_Wingate;Orde Wingate;G;4;2;4;4;3;ENG_Orde_Wingate.jpg;Trickster|Desert Fox|Jungle Rat
-ENG_Ronald_Gibbs;Ronald Gibbs;G;4;4;2;5;3;ENG_Ronald_Gibbs.jpg;Infantry Leader|Urban Assault Specialist|Commando
-ENG_Antony_Read;Antony Read;G;3;3;4;3;3;ENG_Antony_Read.jpg;Ranger|Hill Fighter|Adaptable
-ENG_Charles_Frederic_Keightley;Charles Frederic Keightley;G;3;4;3;1;1;ENG_Charles_Frederic_Keightley.jpg;Panzer Leader|Cavalry Leader
-ENG_Edmund_Bacon;Edmund Bacon;G;3;4;2;3;1;ENG_Edmund_Bacon.jpg;Politically Connected|Bearer of Artillery
-ENG_Gunther_Pape;Gunther Pape;G;3;4;2;3;2;ENG_Gunther_Pape.jpg;Panzer Expert|Panzer Leader|Brilliant Strategist
-ENG_Hugh_Charles_Stockwell;Hugh Charles Stockwell;G;3;4;3;2;1;ENG_Hugh_Charles_Stockwell.jpg;Skilled Staffer|Infantry Leader|Mountaineer
-ENG_James_Bowes_Lyon;James Bowes-Lyon;G;3;2;3;4;2;ENG_James_Bowes_Lyon.jpg;Urban Assault Specialist|Cautious
-ENG_John_Cowley;John Cowley;G;3;4;1;3;1;ENG_John_Cowley.jpg;Engineer Officer|Trickster|Charismatic
-ENG_John_Nelson;John Nelson;G;3;4;2;2;3;ENG_John_Nelson.jpg;Panzer Leader
-ENG_Max_Sachsenhimer;Max Sachsenheimer;G;3;4;2;3;1;ENG_Max_Sachsenhimer.jpg;Infantry Leader|Trickster|Improvisation Expert|Ranger
-ENG_Thomas_Pearson;Thomas Pearson;G;3;2;3;4;2;ENG_Thomas_Pearson.jpg;Old Guard|Commando
-ENG_Cecil_Blacker;Cecil Blacker;G;2;2;2;4;2;ENG_Cecil_Blacker.jpg;Career Officer
-ENG_Ian_Robertson;Ian Robertson;G;2;3;2;2;2;ENG_Ian_Robertson.jpg;Engineer
-ENG_Roland_Gibbs;Roland Gibbs;G;2;3;2;2;3;ENG_Roland_Gibbs.jpg;Infantry Leader|Commando
-ENG_Thomas_Haller_Cooper;Thomas Haller Cooper;G;2;2;1;1;1;ENG_Thomas_Haller_Cooper.jpg;Organizer|Infantry Officer
-ENG_Thomas_Mitford;Thomas Mitford;G;2;2;2;3;1;ENG_Thomas_Mitford.jpg;Politically Connected|Media Personality|Reckless
+ENG_Queen_Elizabeth;Queen Elizabeth;FM;4;2;4;3;4;ENG_Queen_Elizabeth.jpg;Organizer|Logistics Wizard|Media Personality|Cautious|Inflexible Strategist
+ENG_Warspite;Warspite;FM;4;5;3;2;4;ENG_Warspite.jpg;Trickster|Improvisation Expert|Aggressive Assaulter|Hill Fighter|Swamp Fox|Harsh Leader|Brilliant Strategist|Adaptable
+ENG_Belfast;Belfast;FM;4;3;5;4;4;ENG_Belfast.jpg;Organizer|Thorough Planner|Organization First|Trickster
+ENG_Nelson;Nelson;FM;3;2;4;3;3;ENG_Nelson.jpg;Old Guard|Engineer|Organization First
+ENG_Hood;Hood;FM;3;3;4;2;3;ENG_Hood.jpg;Trickster|Offensive Doctrine
+ENG_Illustrious;Illustrious;G;5;4;3;4;5;ENG_Illustrious.jpg;Organizer|Skilled Staffer|Engineer|Cavalry Leader|Panzer Leader
+ENG_Formidable;Formidable;G;4;4;5;3;2;ENG_Formidable.jpg;Career Officer|Commando|Engineer Officer
+ENG_Victorious;Victorious;G;4;5;4;2;3;ENG_Victorious.jpg;Organizer|Infantry Leader|Urban Assault Specialist
+ENG_Indomitable;Indomitable;G;4;5;2;3;2;ENG_Indomitable.jpg;Skilled Staffer|Engineer|Fortress Buster|Infantry Leader
+ENG_Dido;Dido;G;4;4;4;3;4;ENG_Dido.jpg;Infantry Leader|Ranger|Commando
+ENG_Sirius;Sirius;G;4;2;4;4;3;ENG_Sirius.jpg;Trickster|Desert Fox|Jungle Rat
+ENG_Scylla;Scylla;G;4;4;2;5;3;ENG_Scylla.jpg;Infantry Leader|Urban Assault Specialist|Commando
+ENG_Hermione;Hermione;G;3;3;4;3;3;ENG_Hermione.jpg;Ranger|Hill Fighter|Adaptable
+ENG_Charybdis;Charybdis;G;3;4;3;1;1;ENG_Charybdis.jpg;Panzer Leader|Cavalry Leader
+ENG_Valiant;Valiant;G;3;4;2;3;1;ENG_Valiant.jpg;Politically Connected|Bearer of Artillery
+ENG_Rodney;Rodney;G;3;4;2;3;2;ENG_Rodney.jpg;Panzer Expert|Panzer Leader|Brilliant Strategist
+ENG_Edinburgh;Edinburgh;G;3;4;3;2;1;ENG_Edinburgh.jpg;Skilled Staffer|Infantry Leader|Mountaineer
+ENG_Gloucester;Gloucester;G;3;2;3;4;2;ENG_Gloucester.jpg;Urban Assault Specialist|Cautious
+ENG_Newcastle;Newcastle;G;3;4;1;3;1;ENG_Newcastle.jpg;Engineer Officer|Trickster|Charismatic
+ENG_London;London;G;3;4;2;2;3;ENG_London.jpg;Panzer Leader
+ENG_Exeter;Exeter;G;3;4;2;3;1;ENG_Exeter.jpg;Infantry Leader|Trickster|Improvisation Expert|Ranger
+ENG_York;York;G;3;2;3;4;2;ENG_York.jpg;Old Guard|Commando
+ENG_Norfolk;Norfolk;G;2;2;2;4;2;ENG_Norfolk.jpg;Career Officer
+ENG_Dorsetshire;Dorsetshire;G;2;3;2;2;2;ENG_Dorsetshire.jpg;Engineer
+ENG_Glasgow;Glasgow;G;2;3;2;2;3;ENG_Glasgow.jpg;Infantry Leader|Commando
+ENG_Curacoa;Curacoa;G;2;2;1;1;1;ENG_Curacoa.jpg;Organizer|Infantry Officer
+ENG_Suffolk;Suffolk;G;2;2;2;3;1;ENG_Suffolk.jpg;Politically Connected|Media Personality|Reckless

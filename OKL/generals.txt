@@ -1,2 +1,2 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-HWL_Johannes_Steinhoff;Johannes Steinhoff;G;2;2;1;2;2;HWL_Johannes_Steinhoff.jpg;Media Personality|Commando|Air Assault
+OKL_Waltrud_Krupinski;Waltrud Krupinski;G;2;2;1;2;2;OKL_Waltrud_Krupinski.jpg;Media Personality|Commando|Air Assault

@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-PAN_Boris_Martinez;Boris Martínez;FM;4;3;4;2;2;PAN_Boris_Martinez.jpg;Organizer|Fast Planner|Infantry Leader|Infantry Expert|Brilliant Strategist
-PAN_Omar_Torrijos;Omar Torrijos Herrera;FM;3;4;2;2;2;PAN_Omar_Torrijos.jpg;Offensive Doctrine|Trickster|Media Personality
-PAN_Jose_Humberto_Ramos;José Humberto Ramos;G;3;3;2;2;3;PAN_Jose_Humberto_Ramos.jpg;Organizer|Old Guard
-PAN_Ruben_Dario_Paredes;José Humberto Ramos;G;2;2;2;1;1;PAN_Ruben_Dario_Paredes.jpg;Organizer|Old Guard
+PAN_Dobermann;Dobermann;FM;4;3;4;2;2;PAN_Dobermann.jpg;Organizer|Fast Planner|Infantry Leader|Infantry Expert|Brilliant Strategist
+PAN_Tequila;Tequila;FM;3;4;2;2;2;PAN_Tequila.jpg;Offensive Doctrine|Trickster|Media Personality
+PAN_La_Pluma;La Pluma;G;3;3;2;2;3;PAN_La_Pluma.jpg;Organizer|Old Guard
+PAN_Caper;Caper;G;2;2;2;1;1;PAN_Caper.jpg;Organizer|Old Guard

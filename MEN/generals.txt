@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+MEN_Liu_Fuheng;Liu Fuheng;FM;4;3;3;4;3;MEN_Liu_Fuheng.jpg;Cavalry Leader|Brilliant Strategist|Organizer
+MEN_Uriyangqadai;Uriyangqadai;G;3;3;3;2;3;MEN_Uriyangqadai.jpg;Cavalry Officer|Bearer of Artillery|Career Officer
+MEN_Naidan_Monkhbat;Naidan Monkhbat;G;3;4;3;2;2;MEN_Naidan_Monkhbat.jpg;Unyielding Defender|Infantry Expert|Cavalry Officer
+MEN_Yurul;Yurul;G;2;2;2;4;3;MEN_Yurul.jpg;Politically Connected|Thorough Planner|Logistics Wizard

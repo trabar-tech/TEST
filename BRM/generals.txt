@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BRM_Saw_Paing_Yoroizuka;Saw Paing Yoroizuka;FM;3;4;3;2;2;BRM_Saw_Paing_Yoroizuka.jpg;War Hero|Unyielding Defender|Jungle Rat|Charismatic
+BRM_Karen_Joshua;Karen Joshua;G;3;3;3;2;2;BRM_Karen_Joshua.jpg;Jungle Rat|Armor Officer|Career Officer
+BRM_Terry_Sanders_Jr;Terry Sanders Jr.;G;3;3;3;2;2;BRM_Terry_Sanders_Jr.jpg;Bearer of Artillery|Jungle Rat|Defensive Doctrine
+BRM_Eledore_Massis;Eledore Massis;G;2;1;2;3;3;BRM_Eledore_Massis.jpg;Logistics Wizard|Skilled Staffer
+BRM_Michel_Ninorich;Michel Ninorich;G;2;1;2;2;3;BRM_Michel_Ninorich.jpg;Organizer|Engineer Officer

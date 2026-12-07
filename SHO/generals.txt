@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-SHO_Kinugasa_Hayao;Kinugasa Hayao;FM;4;3;3;4;3;SHO_Kinugasa_Hayao.jpg;Politically Connected|Skilled Staffer
-SHO_Yamamoto_Moichiro;Yamamoto Moichirō;G;4;3;2;2;3;SHO_Yamamoto_Moichiro.jpg;Politically Connected|Skilled Staffer
-SHO_Sugita_Ichiji;Sugita Ichiji;G;3;3;2;1;2;SHO_Sugita_Ichiji.jpg;
-SHO_Takashina_Takehiko;Takashina Takehiko;G;2;2;2;3;2;SHO_Takashina_Takehiko.jpg;
+SHO_Chokai;Chokai;FM;4;3;3;4;3;SHO_Chokai.jpg;Politically Connected|Skilled Staffer
+SHO_Takao;Takao;G;4;3;2;2;3;SHO_Takao.jpg;Politically Connected|Skilled Staffer
+SHO_Myoko;Myoko;G;3;3;2;1;2;SHO_Myoko.jpg;
+SHO_Haguro;Haguro;G;2;2;2;3;2;SHO_Haguro.jpg;

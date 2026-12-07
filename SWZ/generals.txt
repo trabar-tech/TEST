@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-SWZ_Sobhuza_II;Sobhuza II;FM;3;2;3;3;2;SWZ_Sobhuza_II.jpg;
-SWZ_JMB_Sukati;J. M. B. Sukati;G;2;1;2;2;2;SWZ_JMB_Sukati.jpg;
-SWZ_Makhosini_Dlamini;Makhosini Dlamini;G;2;1;2;2;2;SWZ_Makhosini_Dlamini.jpg;
-SWZ_Maphevu_Dlamini;Maphevu Dlamini;G;2;2;2;2;1;SWZ_Maphevu_Dlamini.jpg;
-SWZ_Bhekimpi_Dlamini;Bhekimpi Dlamini;G;1;1;1;1;1;SWZ_Bhekimpi_Dlamini.jpg;
+SWZ_Yoruichi_Shihoin;Yoruichi Shihoin;FM;3;2;3;3;2;SWZ_Yoruichi_Shihoin.jpg;
+SWZ_Soi_Fon;Soi Fon;G;2;1;2;2;2;SWZ_Soi_Fon.jpg;
+SWZ_Kisuke_Urahara;Kisuke Urahara;G;2;1;2;2;2;SWZ_Kisuke_Urahara.jpg;
+SWZ_Yushiro_Shihoin;Yushiro Shihoin;G;2;2;2;2;1;SWZ_Yushiro_Shihoin.jpg;
+SWZ_Tessai_Tsukabishi;Tessai Tsukabishi;G;1;1;1;1;1;SWZ_Tessai_Tsukabishi.jpg;

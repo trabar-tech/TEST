@@ -1,15 +1,23 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-JAP_Ayabe_Kitsuju;Ayabe Kitsuju;FM;3;2;3;3;2;JAP_Ayabe_Kitsuju.jpg;War Hero|Inflexible Strategist|Unyielding Defender
-JAP_Muto_Akira;Mutō Akira;FM;3;3;2;2;2;JAP_Muto_Akira.jpg;Old Guard|Harsh Leader|Aggressive Assaulter
-JAP_Anami_Korechika;Anami Korechika;FM;2;2;1;2;2;JAP_Anami_Korechika.jpg;Old Guard|Career Officer|Organizer|Thorough Planner
-JAP_Homma_Masaharu;Homma Masaharu;G;4;3;2;3;1;JAP_Homma_Masaharu.jpg;Organizer|Hill Fighter|Mountaineer|Adaptable
-JAP_Takeda_Tsuneyoshi;Takeda Tsuneyoshi;G;4;3;2;3;1;JAP_Takeda_Tsuneyoshi.jpg;Media Personality|Politically Connected
-JAP_Mori_Takeshi;Mori Takeshi;G;3;2;3;3;1;JAP_Mori_Takeshi.jpg;Cautious|Jungle Rat|Urban Assault Specialist|Adaptable
-JAP_Nishi_Takeichi;Nishi Takeichi;G;3;3;3;2;2;JAP_Nishi_Takeichi.jpg;Old Guard|Media Personality|Cavalry Officer|War Hero
-JAP_Tatsui_Eiichi;Tatsui Eiichi;G;3;3;2;3;1;JAP_Tatsui_Eiichi.jpg;Infantry Officer|Trickster
-JAP_Yahara_Hiromichi;Yahara Hiromichi;G;3;2;3;3;2;JAP_Yahara_Hiromichi.jpg;Cautious|Skilled Staffer
-JAP_Arao_Okikatsu;Arao Okikatsu;G;2;1;2;2;2;JAP_Arao_Okikatsu.jpg;Reckless
-JAP_Tanaka_Ryukichi;Tanaka Ryukichi;G;2;1;2;2;1;JAP_Tanaka_Ryukichi.jpg;Politically Connected|Organizer
-JAP_Ushijima_Mitsuru;Ushijima Mitsuru;G;2;2;2;2;1;JAP_Ushijima_Mitsuru.jpg;Old Guard|Skilled Staffer
-JAP_Cho_Isamu;Chō Isamu;G;1;2;1;1;1;JAP_Cho_Isamu.jpg;Old Guard|Reckless|Harsh Leader|Infantry Officer
-JAP_Fujiwara_Iwaichi;Fujiwara Iwaichi;G;1;1;2;2;1;JAP_Fujiwara_Iwaichi.jpg;Infantry Leader
+JAP_Leila_Rou;Leila Rou;FM;3;2;3;3;2;JAP_Leila_Rou.jpg;War Hero|Inflexible Strategist|Unyielding Defender
+JAP_Shiho_Nishizumi;Shiho Nishizumi;FM;3;3;2;2;2;JAP_Shiho_Nishizumi.jpg;Old Guard|Harsh Leader|Aggressive Assaulter
+JAP_Miho_Nishizumi;Miho Nishizumi;FM;2;2;1;2;2;JAP_Miho_Nishizumi.jpg;Old Guard|Career Officer|Organizer|Thorough Planner
+JAP_Nagato;Nagato;FM;4;3;4;4;3;JAP_Nagato.jpg;Politically Connected|Brilliant Strategist|Naval Liaison|Charismatic
+JAP_Mikasa;Mikasa;FM;4;3;3;4;3;JAP_Mikasa.jpg;Old Guard|War Hero|Defensive Doctrine|Organizer
+JAP_Erwin_Knaus;Erwin Knaus;G;4;3;2;3;1;JAP_Erwin_Knaus.jpg;Organizer|Adaptable|Skilled Staffer
+JAP_Hana_Isuzu;Hana Isuzu;G;4;3;2;3;1;JAP_Hana_Isuzu.jpg;Media Personality|Politically Connected
+JAP_Mako_Reizei;Mako Reizei;G;3;2;3;3;1;JAP_Mako_Reizei.jpg;Cautious|Adaptable
+JAP_Anzu_Kadotani;Anzu Kadotani;G;3;3;3;2;2;JAP_Anzu_Kadotani.jpg;Media Personality|Politically Connected|Charismatic
+JAP_Kay;Kay;G;3;3;2;3;1;JAP_Kay.jpg;Trickster|Charismatic
+JAP_Saori_Takebe;Saori Takebe;G;3;2;3;3;2;JAP_Saori_Takebe.jpg;Cautious|Skilled Staffer
+JAP_Caesar;Caesar;G;2;1;2;2;2;JAP_Caesar.jpg;Reckless
+JAP_Momo_Kawashima;Momo Kawashima;G;2;1;2;2;1;JAP_Momo_Kawashima.jpg;Politically Connected|Organizer
+JAP_Koume_Akaboshi;Koume Akaboshi;G;2;2;2;2;1;JAP_Koume_Akaboshi.jpg;Old Guard|Skilled Staffer
+JAP_Emi_Kojima;Emi Kojima;G;1;2;1;1;1;JAP_Emi_Kojima.jpg;Old Guard|Reckless|Harsh Leader|Infantry Officer
+JAP_Anna_Iruma;Anna Iruma;G;1;1;2;2;1;JAP_Anna_Iruma.jpg;Panzer Leader|Armor Officer
+JAP_Musashi;Musashi;G;4;4;4;3;2;JAP_Musashi.jpg;Unyielding Defender|Fortress Buster|Bearer of Artillery
+JAP_Shinano;Shinano;G;3;2;4;4;3;JAP_Shinano.jpg;Thorough Planner|Defensive Doctrine|Air Assault
+JAP_Akagi;Akagi;G;3;4;2;3;2;JAP_Akagi.jpg;Aggressive Assaulter|Air Assault|Offensive Doctrine
+JAP_Kaga;Kaga;G;3;4;3;2;2;JAP_Kaga.jpg;Air Assault|Combined Arms Expert|Career Officer
+JAP_Zuikaku;Zuikaku;G;3;4;2;2;3;JAP_Zuikaku.jpg;Air Assault|Invader|Reckless
+JAP_Kinuyo_Nishi;Kinuyo Nishi;G;2;3;1;2;2;JAP_Kinuyo_Nishi.jpg;Aggressive Assaulter|Panzer Officer|Reckless

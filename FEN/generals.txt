@@ -1,34 +1,34 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-FEN_Claude_Auchinleck;Claude Auchinleck;FM;5;4;4;4;5;FEN_Claude_Auchinleck.jpg;Inflexible Strategist|Cautious|Logistics Wizard|War Hero
-FEN_Bill_Alexander;Bill Alexander;FM;4;4;2;4;5;FEN_Bill_Alexander.jpg;Politically Connected|War Hero|Old Guard|Commando
-FEN_David_Stirling;David Stirling;FM;4;4;3;3;3;FEN_David_Stirling.jpg;Commando|Trickster|Special Forces Leader
-FEN_Gerald_Lathbury;Gerald Lathbury;FM;4;4;3;5;3;FEN_Gerald_Lathbury.jpg;Commando|Air Assault|Charismatic
-FEN_James_Cassels;James Cassels;FM;4;4;5;3;4;FEN_James_Cassels.jpg;Infantry Leader|Ranger|Commando
-FEN_Richard_Hull;Richard Hull;FM;4;4;4;3;3;FEN_Richard_Hull.jpg;Infantry Officer|Skilled Staffer|Armor Officer
-FEN_Terence_Airey;Terence Airey;G;5;3;4;4;5;FEN_Terence_Airey.jpg;Career Officer|Brilliant Strategist|Urban Assault Specialist
-FEN_Douglas_Kendrew;Douglas Kendrew;G;4;3;3;4;4;FEN_Douglas_Kendrew.jpg;Cautious|Old Guard|Infantry Officer|Commando
-FEN_Geoffrey_Bourne;Geoffrey Bourne;G;4;3;4;5;3;FEN_Geoffrey_Bourne.jpg;Infantry Officer|Bearer of Artillery
-FEN_Michael_Carver;Michael Carver;G;4;4;3;4;5;FEN_Michael_Carver.jpg;Organizer|Engineer Officer|Panzer Leader
-FEN_Robert_Bray;Robert Bray;G;4;4;3;3;5;FEN_Robert_Bray.jpg;Career Officer|Infantry Officer|Armor Officer
-FEN_Derek_Lang;Derek Lang;G;3;3;2;3;3;FEN_Derek_Lang.jpg;Infantry Officer|Mountaineer|Reckless
-FEN_Fitzroy_Maclean;Fitzroy Maclean;G;3;3;3;4;3;FEN_Fitzroy_Maclean.jpg;Commando|Trickster|Special Forces Leader
-FEN_Frank_Kitson;Frank Kitson;G;3;5;2;1;3;FEN_Frank_Kitson.jpg;Reckless|Career Officer|Urban Assault Specialist
-FEN_George_William_Symes;George William Symes;G;3;3;2;2;2;FEN_George_William_Symes.jpg;Infantry Leader|Infantry Officer|Inflexible Strategist
-FEN_Guy_Campbell;Guy Campbell;G;3;3;4;3;2;FEN_Guy_Campbell.jpg;Career Officer|Infantry Officer|Infantry Leader
-FEN_Jack_Jones;Jack Jones;G;3;3;4;3;3;FEN_Jack_Jones.jpg;Guerrilla Fighter|Politically Connected|Urban Assault Specialist
-FEN_Jack_dAvigdor_Goldsmid;Jack d'Avigdor-Goldsmid;G;3;3;3;4;3;FEN_Jack_dAvigdor_Goldsmid.jpg;Career Officer|Infantry Officer|Infantry Leader
-FEN_John_Frost;John Frost;G;3;4;3;3;2;FEN_John_Frost.jpg;Commando|Air Assault|War Hero
-FEN_John_Hackett;John Hackett;G;3;3;2;2;4;FEN_John_Hackett.jpg;Brilliant Strategist|Old Guard|Armor Officer|Panzer Leader
-FEN_Reginald_Hewetson;Reginald Hewetson;G;3;3;4;2;3;FEN_Reginald_Hewetson.jpg;Career Officer|Bearer of Artillery
-FEN_Richard_McCreery;Richard McCreery;G;3;3;2;4;1;FEN_Richard_McCreery.jpg;Brilliant Strategist|Armor Officer|Cavalry Officer|Panzer Leader
-FEN_Christopher_Lee;Christopher Lee;G;2;3;2;2;2;FEN_Christopher_Lee.jpg;Commando|Special Forces Leader
-FEN_Edward_Heath;Edward Heath;G;2;3;2;1;2;FEN_Edward_Heath.jpg;Bearer of Artillery
-FEN_Eileen_Nolan;Eileen Nolan;G;2;1;2;2;2;FEN_Eileen_Nolan.jpg;Career Officer
-FEN_Frank_King;Frank King;G;2;2;2;4;2;FEN_Frank_King.jpg;Infantry Officer|Skirmisher
-FEN_George_Jellicoe;George Jellicoe;G;2;3;2;2;2;FEN_George_Jellicoe.jpg;Commando|Politically Connected|Naval Liaison
-FEN_Grahame_Vivian;Grahame Vivian;G;2;3;3;2;2;FEN_Grahame_Vivian.jpg;Reckless|Adaptable|War Hero
-FEN_Ian_Gourlay;Ian Gourlay;G;2;2;3;2;2;FEN_Ian_Gourlay.jpg;Commando|Invader
-FEN_James_Klugmann;James Klugmann;G;2;2;1;3;3;FEN_James_Klugmann.jpg;Politically Connected
-FEN_Peter_Kerrigan;Peter Kerrigan;G;2;2;1;3;3;FEN_Peter_Kerrigan.jpg;Politically Connected|Infantry Officer|Mountaineer
-FEN_Stephen_Spender;Stephen Spender;G;2;2;2;1;2;FEN_Stephen_Spender.jpg;Politically Connected
-FEN_Will_Paynter;Will Paynter;G;2;2;2;1;2;FEN_Will_Paynter.jpg;Politically Connected|Adaptable
+FEN_King_George_V;King George V;FM;5;4;4;4;5;FEN_King_George_V.jpg;Inflexible Strategist|Cautious|Logistics Wizard|War Hero
+FEN_Prince_of_Wales;Prince of Wales;FM;4;4;2;4;5;FEN_Prince_of_Wales.jpg;Politically Connected|War Hero|Old Guard|Commando
+FEN_Integra_Hellsing;Integra Hellsing;FM;4;4;3;3;3;FEN_Integra_Hellsing.jpg;Commando|Trickster|Special Forces Leader
+FEN_Implacable;Implacable;FM;4;4;3;5;3;FEN_Implacable.jpg;Commando|Air Assault|Charismatic
+FEN_Vanguard;Vanguard;FM;4;4;5;3;4;FEN_Vanguard.jpg;Infantry Leader|Ranger|Commando
+FEN_Monarch;Monarch;FM;4;4;4;3;3;FEN_Monarch.jpg;Infantry Officer|Skilled Staffer|Armor Officer
+FEN_Duke_of_York;Duke of York;G;5;3;4;4;5;FEN_Duke_of_York.jpg;Career Officer|Brilliant Strategist|Urban Assault Specialist
+FEN_Howe;Howe;G;4;3;3;4;4;FEN_Howe.jpg;Cautious|Old Guard|Infantry Officer|Commando
+FEN_Renown;Renown;G;4;3;4;5;3;FEN_Renown.jpg;Infantry Officer|Bearer of Artillery
+FEN_Ajax;Ajax;G;4;4;3;4;5;FEN_Ajax.jpg;Organizer|Engineer Officer|Panzer Leader
+FEN_Plymouth;Plymouth;G;4;4;3;3;5;FEN_Plymouth.jpg;Career Officer|Infantry Officer|Armor Officer
+FEN_Repulse;Repulse;G;3;3;2;3;3;FEN_Repulse.jpg;Infantry Officer|Mountaineer|Reckless
+FEN_Sheffield;Sheffield;G;3;3;3;4;3;FEN_Sheffield.jpg;Commando|Trickster|Special Forces Leader
+FEN_Cheshire;Cheshire;G;3;5;2;1;3;FEN_Cheshire.jpg;Reckless|Career Officer|Urban Assault Specialist
+FEN_Swiftsure;Swiftsure;G;3;3;2;2;2;FEN_Swiftsure.jpg;Infantry Leader|Infantry Officer|Inflexible Strategist
+FEN_Neptune;Neptune;G;3;3;4;3;2;FEN_Neptune.jpg;Career Officer|Infantry Officer|Infantry Leader
+FEN_Ange;Ange;G;3;3;4;3;3;FEN_Ange.jpg;Guerrilla Fighter|Politically Connected|Urban Assault Specialist
+FEN_Aurora;Aurora;G;3;3;3;4;3;FEN_Aurora.jpg;Career Officer|Infantry Officer|Infantry Leader
+FEN_Albion;Albion;G;3;4;3;3;2;FEN_Albion.jpg;Commando|Air Assault|War Hero
+FEN_Ark_Royal;Ark Royal;G;3;3;2;2;4;FEN_Ark_Royal.jpg;Brilliant Strategist|Old Guard|Armor Officer|Panzer Leader
+FEN_Perseus;Perseus;G;3;3;4;2;3;FEN_Perseus.jpg;Career Officer|Bearer of Artillery
+FEN_Centaur;Centaur;G;3;3;2;4;1;FEN_Centaur.jpg;Brilliant Strategist|Armor Officer|Cavalry Officer|Panzer Leader
+FEN_Alucard;Alucard;G;2;3;2;2;2;FEN_Alucard.jpg;Commando|Special Forces Leader
+FEN_Unicorn;Unicorn;G;2;3;2;1;2;FEN_Unicorn.jpg;Bearer of Artillery
+FEN_Seras_Victoria;Seras Victoria;G;2;1;2;2;2;FEN_Seras_Victoria.jpg;Career Officer
+FEN_Javelin;Javelin;G;2;2;2;4;2;FEN_Javelin.jpg;Infantry Officer|Skirmisher
+FEN_Jervis;Jervis;G;2;3;2;2;2;FEN_Jervis.jpg;Commando|Politically Connected|Naval Liaison
+FEN_Janus;Janus;G;2;3;3;2;2;FEN_Janus.jpg;Reckless|Adaptable|War Hero
+FEN_Theseus;Theseus;G;2;2;3;2;2;FEN_Theseus.jpg;Commando|Invader
+FEN_Dorothy;Dorothy;G;2;2;1;3;3;FEN_Dorothy.jpg;Politically Connected
+FEN_Fiji;Fiji;G;2;2;1;3;3;FEN_Fiji.jpg;Politically Connected|Infantry Officer|Mountaineer
+FEN_Penelope;Penelope;G;2;2;2;1;2;FEN_Penelope.jpg;Politically Connected
+FEN_Southampton;Southampton;G;2;2;2;1;2;FEN_Southampton.jpg;Politically Connected|Adaptable

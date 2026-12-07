@@ -1,12 +1,12 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-NOV_Alexander_Novikov;Alexander Novikov;FM;4;4;3;3;3;NOV_Alexander_Novikov.jpg;War Hero|Brilliant Strategist|Organization First|Skilled Staffer
-NOV_Mikhail_Evseev;Mikhail Evseev;G;3;2;2;3;3;NOV_Mikhail_Evseev.jpg;Career Officer|Infantry Leader|Ambusher
-NOV_Nestor_Kozin;Nestor Kozin;G;3;4;2;3;1;NOV_Nestor_Kozin.jpg;War Hero|Infantry Leader|Infantry Expert
-NOV_Dmitry_Glinka;Dmitry Glinka;G;2;2;1;2;2;NOV_Dmitry_Glinka.jpg;Politically Connected|Engineer|Scavenger
-NOV_Georgy_Langemak;Georgy Langemak;G;2;1;3;2;1;NOV_Georgy_Langemak.jpg;Politically Connected|Engineer|Fortress Buster
-NOV_Ivan_Tarasov;Ivan Tarasov;G;2;3;1;2;1;NOV_Ivan_Tarasov.jpg;Media Personality|Urban Assault Specialist
-NOV_Matvei_Batrakov;Matvei Batrakov;G;2;3;2;1;1;NOV_Matvei_Batrakov.jpg;Infantry Officer|Hill Fighter|Mountaineer|Adaptable
-NOV_Mikhail_Baganov;Mikhail Baganov;G;2;1;3;2;1;NOV_Mikhail_Baganov.jpg;Cautious|Infantry Officer|Winter Specialist
-NOV_Nikolay_Skomorokhov;Nikolay Skomorokhov;G;2;1;1;2;3;NOV_Nikolay_Skomorokhov.jpg;Politically Connected|Infantry Leader|Ambusher
-NOV_Valery_Polunovsky;Valery Polunovsky;G;2;3;1;1;2;NOV_Valery_Polunovsky.jpg;War Hero|Engineer|Reckless
-NOV_Vasily_Margelov;Vasily Margelov;G;2;1;1;3;2;NOV_Vasily_Margelov.jpg;War Hero|Trickster|Commando
+NOV_Satoru_Gojo;Satoru Gojo;FM;4;4;3;3;3;NOV_Satoru_Gojo.jpg;War Hero|Brilliant Strategist|Organization First|Skilled Staffer
+NOV_Kento_Nanami;Kento Nanami;G;3;2;2;3;3;NOV_Kento_Nanami.jpg;Career Officer|Infantry Leader|Ambusher
+NOV_Yuta_Okkotsu;Yuta Okkotsu;G;3;4;2;3;1;NOV_Yuta_Okkotsu.jpg;War Hero|Infantry Leader|Infantry Expert
+NOV_Suguru_Geto;Suguru Geto;G;2;2;1;2;2;NOV_Suguru_Geto.jpg;Politically Connected|Engineer|Scavenger
+NOV_Kokichi_Muta;Kokichi Muta;G;2;1;3;2;1;NOV_Kokichi_Muta.jpg;Politically Connected|Engineer|Fortress Buster
+NOV_Aoi_Todo;Aoi Todo;G;2;3;1;2;1;NOV_Aoi_Todo.jpg;Media Personality|Urban Assault Specialist
+NOV_Maki_Zenin;Maki Zenin;G;2;3;2;1;1;NOV_Maki_Zenin.jpg;Infantry Officer|Hill Fighter|Mountaineer|Adaptable
+NOV_Megumi_Fushiguro;Megumi Fushiguro;G;2;1;3;2;1;NOV_Megumi_Fushiguro.jpg;Cautious|Infantry Officer|Winter Specialist
+NOV_Choso;Choso;G;2;1;1;2;3;NOV_Choso.jpg;Politically Connected|Infantry Leader|Ambusher
+NOV_Yuji_Itadori;Yuji Itadori;G;2;3;1;1;2;NOV_Yuji_Itadori.jpg;War Hero|Engineer|Reckless
+NOV_Toji_Fushiguro;Toji Fushiguro;G;2;1;1;3;2;NOV_Toji_Fushiguro.jpg;War Hero|Trickster|Commando

@@ -1,0 +1,9 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+ROM_Vlad_III;Vlad III;FM;6;6;5;5;4;ROM_Vlad_III.jpg;Charismatic|Unyielding Defender|Harsh Leader|War Hero
+ROM_Darnic_Prestone_Yggdmillennia;Darnic Prestone Yggdmillennia;FM;5;4;5;5;5;ROM_Darnic_Prestone_Yggdmillennia.jpg;Thorough Planner|Politically Connected|Organizer
+ROM_Fiore_Forvedge_Yggdmillennia;Fiore Forvedge Yggdmillennia;G;4;4;4;5;4;ROM_Fiore_Forvedge_Yggdmillennia.jpg;Skilled Staffer|Engineer Officer|Career Officer
+ROM_Caules_Forvedge_Yggdmillennia;Caules Forvedge Yggdmillennia;G;3;3;4;4;4;ROM_Caules_Forvedge_Yggdmillennia.jpg;Adaptable|Engineer Officer|Cautious
+ROM_Gordes_Musik_Yggdmillennia;Gordes Musik Yggdmillennia;G;3;4;3;3;4;ROM_Gordes_Musik_Yggdmillennia.jpg;Old Guard|Politically Connected|Armor Officer
+ROM_Trevor_Belmont;Trevor Belmont;G;5;6;5;3;3;ROM_Trevor_Belmont.jpg;War Hero|Hill Fighter|Improvisation Expert
+ROM_Sypha_Belnades;Sypha Belnades;G;5;5;4;5;4;ROM_Sypha_Belnades.jpg;Brilliant Strategist|Bearer of Artillery|Mountaineer
+ROM_Adrian_Tepes;Adrian Tepes;G;5;6;5;4;4;ROM_Adrian_Tepes.jpg;Commando|Ambusher|Fast Planner

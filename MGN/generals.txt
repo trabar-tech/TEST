@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-MGN_Stepan_Bunkov;Stepan Bunkov;FM;2;2;1;2;2;MGN_Stepan_Bunkov.jpg;Cautious|Engineer
-MGN_Andrey_Golovko;Andrey Golovko;G;3;2;2;3;2;MGN_Andrey_Golovko.jpg;Head of Government|Old Guard|Organization First|Panzer Leader|Combined Arms Expert
-MGN_Nikolay_Vasilyev;Nikolay Vasilyev;G;2;2;2;2;1;MGN_Nikolay_Vasilyev.jpg;Trickster|Guerrilla Fighter
+MGN_Bondrewd;Bondrewd;FM;2;2;1;2;2;MGN_Bondrewd.jpg;Cautious|Engineer
+MGN_Ozen;Ozen;G;3;2;2;3;2;MGN_Ozen.jpg;Head of Government|Old Guard|Organization First|Panzer Leader|Combined Arms Expert
+MGN_Reg;Reg;G;2;2;2;2;1;MGN_Reg.jpg;Trickster|Guerrilla Fighter

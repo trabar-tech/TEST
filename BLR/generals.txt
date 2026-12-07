@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BLR_PPSh_41;PPSh-41;FM;4;4;4;3;4;BLR_PPSh_41.jpg;Partisan Commander|Infantry Leader|Winter Specialist
+BLR_PPS_43;PPS-43;G;3;4;3;3;4;BLR_PPS_43.jpg;Guerrilla Fighter|Swamp Fox|Skirmisher
+BLR_PTRD;PTRD;G;4;5;4;3;3;BLR_PTRD.jpg;Ambusher|Camouflage Expert|Bearer of Artillery
+BLR_SKS;SKS;G;3;3;4;3;4;BLR_SKS.jpg;Ranger|Winter Specialist|Infantry Officer

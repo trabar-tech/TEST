@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-ZLT_Mikhail_Kalashnikov;Mikhail Kalashnikov;FM;2;1;1;2;3;ZLT_Mikhail_Kalashnikov.jpg;Politically Connected|Media Personality|Organization First|Engineer
-ZLT_Pavel_Shiryaev;Pavel Shiryaev;G;3;2;4;2;2;ZLT_Pavel_Shiryaev.jpg;Career Officer|Infantry Officer|Infantry Leader
-ZLT_Lev_Gitman;Lev Gitman;G;2;2;1;3;1;ZLT_Lev_Gitman.jpg;Reckless|Trickster
-ZLT_Vasily_Boyarshinov;Vasily Boyarshinov;G;2;3;2;1;1;ZLT_Vasily_Boyarshinov.jpg;Cautious|Mountaineer|Hill Fighter|Adaptable
+ZLT_AKS_74U;AKS-74U;FM;2;1;1;2;3;ZLT_AKS_74U.jpg;Politically Connected|Media Personality|Organization First|Engineer
+ZLT_Saiga_12;Saiga-12;G;3;2;4;2;2;ZLT_Saiga_12.jpg;Career Officer|Infantry Officer|Infantry Leader
+ZLT_PP_19;PP-19;G;2;2;1;3;1;ZLT_PP_19.jpg;Reckless|Trickster
+ZLT_KSVK;KSVK;G;2;3;2;1;1;ZLT_KSVK.jpg;Cautious|Mountaineer|Hill Fighter|Adaptable

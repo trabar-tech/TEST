@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+TIB_Aries_Shion;Aries Shion;FM;4;3;4;4;2;TIB_Aries_Shion.jpg;Mountaineer|Old Guard|Defensive Doctrine|Brilliant Strategist
+TIB_Aries_Mu;Aries Mu;G;3;3;4;3;2;TIB_Aries_Mu.jpg;Mountaineer|Unyielding Defender|Engineer
+TIB_Aries_Kiki;Aries Kiki;G;2;2;3;3;2;TIB_Aries_Kiki.jpg;Mountaineer|Engineer Officer

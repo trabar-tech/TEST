@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+IRQ_Gilgamesh;Gilgamesh;FM;6;6;5;6;6;IRQ_Gilgamesh.jpg;Brilliant Strategist|Charismatic|Bearer of Artillery|Logistics Wizard
+IRQ_Enkidu;Enkidu;FM;6;6;6;4;4;IRQ_Enkidu.jpg;Adaptable|Desert Fox|Unyielding Defender
+IRQ_Ishtar;Ishtar;G;5;6;4;4;4;IRQ_Ishtar.jpg;Aggressive Assaulter|Bearer of Artillery|Air Assault
+IRQ_Ereshkigal;Ereshkigal;G;5;4;6;5;5;IRQ_Ereshkigal.jpg;Defensive Doctrine|Organizer|Fortress Buster
+IRQ_Semiramis;Semiramis;G;5;5;5;6;4;IRQ_Semiramis.jpg;Thorough Planner|Trickster|Fortress Buster
+IRQ_Tiamat;Tiamat;G;6;6;6;3;4;IRQ_Tiamat.jpg;Amphibious|Unyielding Defender|War Hero

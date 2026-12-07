@@ -1,8 +1,8 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-DAH_Christophe_Soglo;Christophe Soglo;FM;1;1;1;1;1;DAH_Christophe_Soglo.jpg;
-DAH_Ibrahim_Babangida;Ibrahim Babangida;FM;1;1;1;1;1;DAH_Ibrahim_Babangida.jpg;
-DAH_Alphonse_Alley;Alphonse Alley;G;1;1;1;1;1;DAH_Alphonse_Alley.jpg;
-DAH_Iropa_Maurice_Kouandete;Iropa Maurice Kouandété;G;1;1;1;1;1;DAH_Iropa_Maurice_Kouandete.jpg;
-DAH_Mathieu_Kerekou;Mathieu Kérékou;G;1;1;1;1;1;DAH_Mathieu_Kerekou.jpg;
-DAH_Paul_Emile_de_Souza;Paul-Émile de Souza;G;1;1;1;1;1;DAH_Paul_Emile_de_Souza.jpg;
-DAH_Phillipe_Akpo;Phillipe Akpo;G;1;1;1;1;1;DAH_Phillipe_Akpo.jpg;
+DAH_Alsace;Alsace;FM;1;1;1;1;1;DAH_Alsace.jpg;
+DAH_Bayard;Bayard;FM;1;1;1;1;1;DAH_Bayard.jpg;
+DAH_Mogador;Mogador;G;1;1;1;1;1;DAH_Mogador.jpg;
+DAH_Brennus;Brennus;G;1;1;1;1;1;DAH_Brennus.jpg;
+DAH_Strasbourg;Strasbourg;G;1;1;1;1;1;DAH_Strasbourg.jpg;
+DAH_Marseillaise;Marseillaise;G;1;1;1;1;1;DAH_Marseillaise.jpg;
+DAH_Flandre;Flandre;G;1;1;1;1;1;DAH_Flandre.jpg;

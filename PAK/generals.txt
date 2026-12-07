@@ -1,3 +1,3 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-PAK_Muhammad_Akbar_Khan;Muhammad Akbar Khan;FM;3;2;2;2;2;PAK_Muhammad_Akbar_Khan.jpg;Career Officer
-PAK_Yahya_Khan;Yahya Khan;G;2;2;1;1;1;PAK_Yahya_Khan.jpg;Infantry Leader
+PAK_Rajendra;Rajendra;FM;3;2;2;2;2;PAK_Rajendra.jpg;Career Officer
+PAK_Gadevi;Gadevi;G;2;2;1;1;1;PAK_Gadevi.jpg;Infantry Leader

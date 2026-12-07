@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SWI_William_Tell;William Tell;FM;5;5;6;4;4;SWI_William_Tell.jpg;Mountaineer|Unyielding Defender|Ambusher|War Hero
+SWI_Paracelsus_von_Hohenheim;Paracelsus von Hohenheim;G;4;3;4;5;6;SWI_Paracelsus_von_Hohenheim.jpg;Logistics Wizard|Engineer Officer|Skilled Staffer
+SWI_Vash_Zwingli;Vash Zwingli;G;5;4;6;5;4;SWI_Vash_Zwingli.jpg;Defensive Doctrine|Mountaineer|Fortress Buster
+SWI_Lili_Zwingli;Lili Zwingli;G;3;3;4;4;5;SWI_Lili_Zwingli.jpg;Cautious|Organizer|Hill Fighter
+SWI_K31;K31;G;4;5;5;3;4;SWI_K31.jpg;Mountaineer|Winter Specialist|Infantry Expert

@@ -1,9 +1,9 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-KEM_Rurik_II;Rurik II;FM;4;3;4;4;2;KEM_Rurik_II.jpg;War Hero|Brilliant Strategist|Charismatic|Trickster
-KEM_Boris_Krylov;Boris Krylov;G;3;3;2;3;2;KEM_Boris_Krylov.jpg;Armor Officer|Panzer Leader
-KEM_Ivan_Yakovlev;Ivan Yakovlev;G;3;3;2;3;2;KEM_Ivan_Yakovlev.jpg;Bearer of Artillery|Winter Specialist|Hill Fighter|Adaptable
-KEM_Nikolay_Nikitin;Nikolay Nikitin;G;3;2;1;4;3;KEM_Nikolay_Nikitin.jpg;Reckless|Commando|Trickster|Winter Specialist|Improvisation Expert
-KEM_Yuriy_Krylov;Yuriy Krylov;G;3;3;2;2;3;KEM_Yuriy_Krylov.jpg;Politically Connected|Career Officer|Winter Specialist|Engineer
-KEM_Alexander_Kazartsev;Alexander Kazartsev;G;2;2;1;2;2;KEM_Alexander_Kazartsev.jpg;Old Guard|Cavalry Officer|Cavalry Leader
-KEM_Alexander_Shevtsov;Alexander Shevtsov;G;2;1;2;2;2;KEM_Alexander_Shevtsov.jpg;Old Guard|Cautious|Skilled Staffer
-KEM_Yakov_Bronin_Liechtenstein;Yakov Bronin-Liechtenstein;G;2;3;1;1;2;KEM_Yakov_Bronin_Liechtenstein.jpg;Harsh Leader|Infantry Officer|Organizer
+KEM_Ivan_the_Terrible;Ivan the Terrible;FM;4;3;4;4;2;KEM_Ivan_the_Terrible.jpg;War Hero|Brilliant Strategist|Charismatic|Trickster
+KEM_Sigurd;Sigurd;G;3;3;2;3;2;KEM_Sigurd.jpg;Armor Officer|Panzer Leader
+KEM_Brynhildr;Brynhildr;G;3;3;2;3;2;KEM_Brynhildr.jpg;Bearer of Artillery|Winter Specialist|Hill Fighter|Adaptable
+KEM_Beowulf;Beowulf;G;3;2;1;4;3;KEM_Beowulf.jpg;Reckless|Commando|Trickster|Winter Specialist|Improvisation Expert
+KEM_Kadoc_Zemlupus;Kadoc Zemlupus;G;3;3;2;2;3;KEM_Kadoc_Zemlupus.jpg;Politically Connected|Career Officer|Winter Specialist|Engineer
+KEM_Scathach_Skadi;Scathach-Skadi;G;2;2;1;2;2;KEM_Scathach_Skadi.jpg;Old Guard|Cavalry Officer|Cavalry Leader
+KEM_Ortlinde;Ortlinde;G;2;1;2;2;2;KEM_Ortlinde.jpg;Old Guard|Cautious|Skilled Staffer
+KEM_Eric_Bloodaxe;Eric Bloodaxe;G;2;3;1;1;2;KEM_Eric_Bloodaxe.jpg;Harsh Leader|Infantry Officer|Organizer

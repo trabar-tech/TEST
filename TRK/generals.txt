@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-TRK_Anna_Kareyev;Anna Kareyev;G;2;1;2;1;3;TRK_Anna_Kareyev.jpg;Politically Connected|Skilled Staffer
-TRK_Batyr_Kurbanovich_Sarjaev;Batyr Kurbanovich Sarjaev;G;2;1;2;1;3;TRK_Batyr_Kurbanovich_Sarjaev.jpg;Politically Connected|Skilled Staffer
-TRK_Kurban_Durdy;Kurban Durdy;G;2;1;2;1;3;TRK_Kurban_Durdy.jpg;Politically Connected|Skilled Staffer
-TRK_Sobir_Rakhimovo;Sobir Rakhimovo;G;2;1;2;1;3;TRK_Sobir_Rakhimovo.jpg;Politically Connected|Skilled Staffer
+TRK_Chapayev;Chapayev;G;2;1;2;1;3;TRK_Chapayev.jpg;Politically Connected|Skilled Staffer
+TRK_Tashkent;Tashkent;G;2;1;2;1;3;TRK_Tashkent.jpg;Politically Connected|Skilled Staffer
+TRK_Gangut;Gangut;G;2;1;2;1;3;TRK_Gangut.jpg;Politically Connected|Skilled Staffer
+TRK_Sovetskaya_Rossiya;Sovetskaya Rossiya;G;2;1;2;1;3;TRK_Sovetskaya_Rossiya.jpg;Politically Connected|Skilled Staffer

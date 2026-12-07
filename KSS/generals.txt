@@ -1,3 +1,3 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-HWL_Paul_Hausser;Paul Hausser;G;4;4;2;3;4;HWL_Paul_Hausser.jpg;War Hero|Aggressive Assaulter|Panzer Leader|Commando
-HWL_Sylvester_Stadler;Sylvester Stadler;G;3;4;2;1;3;HWL_Sylvester_Stadler.jpg;Infantry Leader|Ranger|Winter Specialist
+KSS_Wolfgang_Mittermeyer;Wolfgang Mittermeyer;G;4;4;2;3;4;KSS_Wolfgang_Mittermeyer.jpg;War Hero|Aggressive Assaulter|Panzer Leader|Commando
+KSS_August_Samuel_Wahlen;August Samuel Wahlen;G;3;4;2;1;3;KSS_August_Samuel_Wahlen.jpg;Infantry Leader|Ranger|Winter Specialist

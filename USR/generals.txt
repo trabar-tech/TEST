@@ -1,0 +1,5 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+USR_Yuliy_Jirov;Yuliy Jirov;FM;3;4;3;2;2;USR_Yuliy_Jirov.jpg;Winter Specialist|Commando|War Hero
+USR_Mikhail_Jirov;Mikhail Jirov;G;3;3;3;3;2;USR_Mikhail_Jirov.jpg;Winter Specialist|Camouflage Expert|Commando
+USR_Willard;Willard;G;3;2;3;4;3;USR_Willard.jpg;Brilliant Strategist|Organizer|Skilled Staffer
+USR_Fallon;Fallon;G;2;3;2;2;2;USR_Fallon.jpg;Ranger|Winter Specialist

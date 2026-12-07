@@ -1,0 +1,8 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SIA_Sagat;Sagat;FM;4;4;3;3;3;SIA_Sagat.jpg;War Hero|Infantry Leader|Charismatic|Aggressive Assaulter
+SIA_Apachai_Hopachai;Apachai Hopachai;FM;3;4;3;2;2;SIA_Apachai_Hopachai.jpg;Aggressive Assaulter|Infantry Expert|Charismatic
+SIA_Gaolang_Wongsawat;Gaolang Wongsawat;G;3;4;3;3;2;SIA_Gaolang_Wongsawat.jpg;Brilliant Strategist|Infantry Leader|Career Officer
+SIA_Rama_XIII;Rama XIII;G;3;2;3;4;3;SIA_Rama_XIII.jpg;Politically Connected|Brilliant Strategist|Charismatic
+SIA_Fahkumram;Fahkumram;G;3;4;3;1;2;SIA_Fahkumram.jpg;Unyielding Defender|Infantry Officer|War Hero
+SIA_Adon;Adon;G;2;3;2;2;1;SIA_Adon.jpg;Reckless|Aggressive Assaulter
+SIA_Agaard_Jum_Sai;Agaard Jum Sai;G;3;3;3;2;2;SIA_Agaard_Jum_Sai.jpg;Harsh Leader|Infantry Expert

@@ -1,11 +1,11 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-PER_Gholam_Alia_Oveissi;Gholam-Ali Oveissi;G;4;4;3;4;2;PER_Gholam_Alia_Oveissi.jpg;Brilliant Strategist|Infantry Leader
-PER_Abbas_Gharabaghi;Abbas Gharabaghi;G;3;3;2;3;2;PER_Abbas_Gharabaghi.jpg;Skilled Staffer|Infantry Leader
-PER_Bahram_Aryana;Bahram Aryana;G;3;3;3;2;2;PER_Bahram_Aryana.jpg;War Hero|Media Personality|Infantry Leader
-PER_Nematollah_Nassiri;Nematollah Nassiri;G;3;2;3;2;3;PER_Nematollah_Nassiri.jpg;Politically Connected|Trickster
-PER_Abdolali_Badrei;Abdolali Badrei;G;2;3;1;1;2;PER_Abdolali_Badrei.jpg;Commando|Cavalry Leader
-PER_Ali_Neshat;Ali Neshat;G;2;1;2;2;2;PER_Ali_Neshat.jpg;Inflexible Strategist|Trickster
-PER_Gholam_Reza_Azhari;Gholam-Reza Azhari;G;2;1;2;2;2;PER_Gholam_Reza_Azhari.jpg;Cautious
-PER_Hossein_Fardoust;Hossein Fardoust;G;2;2;1;2;2;PER_Hossein_Fardoust.jpg;Politically Connected|Urban Assault Specialist
-PER_Jafar_Shafaghat;Jafar Shafaghat;G;2;2;2;1;2;PER_Jafar_Shafaghat.jpg;Mountaineer
-PER_Farajollah_Rasaei;Farajollah Rasaei;G;1;1;1;1;1;PER_Farajollah_Rasaei.jpg;
+PER_Narsus;Narsus;G;4;4;3;4;2;PER_Narsus.jpg;Brilliant Strategist|Infantry Leader
+PER_Arslan;Arslan;G;3;3;2;3;2;PER_Arslan.jpg;Skilled Staffer|Infantry Leader
+PER_Daryun;Daryun;G;3;3;3;2;2;PER_Daryun.jpg;War Hero|Media Personality|Infantry Leader
+PER_Gieve;Gieve;G;3;2;3;2;3;PER_Gieve.jpg;Politically Connected|Trickster
+PER_Kishward;Kishward;G;2;3;1;1;2;PER_Kishward.jpg;Commando|Cavalry Leader
+PER_Hilmes;Hilmes;G;2;1;2;2;2;PER_Hilmes.jpg;Inflexible Strategist|Trickster
+PER_Jaswant;Jaswant;G;2;1;2;2;2;PER_Jaswant.jpg;Cautious
+PER_Elam;Elam;G;2;2;1;2;2;PER_Elam.jpg;Politically Connected|Urban Assault Specialist
+PER_Arash;Arash;G;2;2;2;1;2;PER_Arash.jpg;Mountaineer
+PER_Darius_III;Darius III;G;1;1;1;1;1;PER_Darius_III.jpg;

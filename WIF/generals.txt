@@ -1,0 +1,4 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+WIF_Dee_Jay;Dee Jay;FM;3;4;2;3;3;WIF_Dee_Jay.jpg;Charismatic|Media Personality|Amphibious|Aggressive Assaulter
+WIF_Edward_Teach;Edward Teach;G;3;4;2;2;3;WIF_Edward_Teach.jpg;Invader|Amphibious|Naval Liaison|Trickster
+WIF_Lisa_Hamilton;Lisa Hamilton;G;2;3;2;3;2;WIF_Lisa_Hamilton.jpg;Trickster|Improvisation Expert

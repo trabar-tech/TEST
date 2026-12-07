@@ -1,5 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
 AMR_Balalaika;Balalaika;FM;5;5;4;5;4;AMR_Balalaika.jpg;Head of Government|Harsh Leader|Politically Connected|Offensive Doctrine
+AMR_Tanya_von_Degurechaff;Tanya von Degurechaff;FM;5;5;3;4;4;AMR_Tanya_von_Degurechaff.jpg;Brilliant Strategist|Aggressive Assaulter|Reckless
 AMR_Viktoriya_Serebryakov;Viktoriya Serebryakov;G;4;4;3;3;4;AMR_Viktoriya_Serebryakov.jpg;Reckless|Trickster|Winter Specialist
 AMR_Aleksandra_Pokryshkin;Aleksandra Pokryshkin;G;4;5;4;3;3;AMR_Aleksandra_Pokryshkin.jpg;Harsh Leader|Infantry Leader
 AMR_Mio_Sakamoto;Mio Sakamoto;G;5;5;5;4;3;AMR_Mio_Sakamoto.jpg;Infantry Officer|Organizer

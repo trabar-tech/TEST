@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+VIN_Trung_Trac;Trung Trac;FM;4;4;3;3;3;VIN_Trung_Trac.jpg;War Hero|Charismatic|Jungle Rat|Infantry Leader
+VIN_Trung_Nhi;Trung Nhi;G;3;4;2;3;2;VIN_Trung_Nhi.jpg;Aggressive Assaulter|Jungle Rat|Combined Arms Expert
+VIN_Saya_Otonashi;Saya Otonashi;G;3;4;3;2;2;VIN_Saya_Otonashi.jpg;Jungle Rat|Commando|War Hero
+VIN_Haji;Haji;G;3;3;3;2;3;VIN_Haji.jpg;Unyielding Defender|Camouflage Expert|Jungle Rat
+VIN_David;David;G;3;2;3;3;3;VIN_David.jpg;Career Officer|Skilled Staffer|Organizer
+VIN_Solomon_Goldsmith;Solomon Goldsmith;G;2;2;2;3;3;VIN_Solomon_Goldsmith.jpg;Politically Connected|Thorough Planner

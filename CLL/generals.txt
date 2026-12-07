@@ -1,22 +1,22 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-CLL_Guadalupe_Salcedo;Guadalupe Salcedo Unda;FM;2;3;2;1;3;CLL_Guadalupe_Salcedo.jpg;War Hero
-CLL_Rafael_Navas_Pardo;Rafael Navas Pardo;G;3;3;2;3;2;CLL_Rafael_Navas_Pardo.jpg;War Hero|Infantry Leader
-CLL_Dumar_Aljure;Dumar Aljure "El Valiente";G;2;2;2;1;3;;Guerilla Fighter|War Hero
-CLL_Eduardo_Franco_Isaza;Eduardo Franco Isaza;G;2;1;2;1;2;;Guerilla Fighter
-CLL_Fabio_Vasquez_Castano;Fabio Vásquez Castaño;G;2;2;2;2;2;;Guerilla Fighter|War Hero|Infantry Officer|Politically Connected
-CLL_Isauro_Yosa;Isauro Yosa;G;2;1;2;1;2;CLL_Isauro_Yosa.jpg;
-CLL_Jose_William_Arangueren;José William Aranguren "Desquite";G;2;3;1;1;2;;Guerilla Fighter
-CLL_Juan_de_la_Cruz_Varela;Juan de la Cruz Varela;G;2;1;2;1;2;;War Hero|Guerilla Fighter
-CLL_Libardo_Mora_Toro;Libardo Mora Toro;G;2;1;2;2;2;;Guerilla Fighter|War Hero|Politically Connected
-CLL_Manuel_Vasquez_Castano;Manuel Vásquez Castaño;G;2;1;2;2;2;;Guerilla Fighter|War Hero|Infantry Officer|Politically Connected
-CLL_Pedro_Antonio_Marin;Pedro Antonio Marín "Tirofijo";G;2;2;2;3;2;;War Hero|Politically Connected|Infantry Officer|Guerilla Fighter
-CLL_Pedro_Leon_Arboleda;Pedro León Arboleda;G;2;1;2;2;2;;Politically Connected|Guerilla Fighter|War Hero
-CLL_Pedro_Vasquez_Rendon;Pedro Vásquez Rendón;G;2;1;1;2;2;;Politically Connected|Guerilla Fighter|War Hero
-CLL_Ricardo_Lara_Parada;Ricardo Lara Parada;G;2;1;2;2;2;;War Hero|Infantry Officer
-CLL_Saul_Fajardo;Saúl Fajardo;G;2;1;1;1;2;;Guerilla Fighter
-CLL_Ciro_Trujillo_Castano;Ciro Trujillo Castaño;G;1;1;1;2;2;;Guerilla Fighter|Infantry Officer
-CLL_Hernando_Gonzalez_Acosta;Hernando González Acosta;G;1;1;2;2;2;;Politically Connected|War Hero|Guerilla Fighter
-CLL_Jacinto_Cruz_Usma;Jacinto Cruz Usma;G;1;3;2;1;2;CLL_Jacinto_Cruz_Usma.jpg;
-CLL_Plinio_Murillo;Plinio Murillo "Capitán Veneno";G;1;2;2;1;2;;Trickster|War Hero|Guerilla Fighter
-CLL_Rafael_Rangel_Gomez;Rafael Rangel Gómez;G;1;1;2;1;2;;War Hero|Guerilla Fighter
-CLL_Teofilo_Rojas_Varon;Teófilo Rojas Varón;G;1;1;1;1;2;CLL_Teofilo_Rojas_Varon.jpg;
+CLL_Orga_Itsuka;Orga Itsuka;FM;2;3;2;1;3;CLL_Orga_Itsuka.jpg;War Hero
+CLL_Mikazuki_Augus;Mikazuki Augus;G;3;3;2;3;2;CLL_Mikazuki_Augus.jpg;War Hero|Infantry Leader
+CLL_Akihiro_Altland;Akihiro Altland;G;2;2;2;1;3;CLL_Akihiro_Altland.jpg;Guerilla Fighter|War Hero
+CLL_Norba_Shino;Norba Shino;G;2;1;2;1;2;CLL_Norba_Shino.jpg;Guerilla Fighter
+CLL_Eugene_Sevenstark;Eugene Sevenstark;G;2;2;2;2;2;CLL_Eugene_Sevenstark.jpg;Guerilla Fighter|War Hero|Infantry Officer|Politically Connected
+CLL_Biscuit_Griffon;Biscuit Griffon;G;2;1;2;1;2;CLL_Biscuit_Griffon.jpg;
+CLL_Nadi_Yukinojo_Kassapa;Nadi Yukinojo Kassapa;G;2;3;1;1;2;CLL_Nadi_Yukinojo_Kassapa.jpg;Guerilla Fighter
+CLL_Chad_Chadan;Chad Chadan;G;2;1;2;1;2;CLL_Chad_Chadan.jpg;War Hero|Guerilla Fighter
+CLL_Dante_Mogro;Dante Mogro;G;2;1;2;2;2;CLL_Dante_Mogro.jpg;Guerilla Fighter|War Hero|Politically Connected
+CLL_Takaki_Uno;Takaki Uno;G;2;1;2;2;2;CLL_Takaki_Uno.jpg;Guerilla Fighter|War Hero|Infantry Officer|Politically Connected
+CLL_McGillis_Fareed;McGillis Fareed;G;2;2;2;3;2;CLL_McGillis_Fareed.jpg;War Hero|Politically Connected|Infantry Officer|Guerilla Fighter
+CLL_Naze_Turbine;Naze Turbine;G;2;1;2;2;2;CLL_Naze_Turbine.jpg;Politically Connected|Guerilla Fighter|War Hero
+CLL_Amida_Arca;Amida Arca;G;2;1;1;2;2;CLL_Amida_Arca.jpg;Politically Connected|Guerilla Fighter|War Hero
+CLL_Lafter_Frankland;Lafter Frankland;G;2;1;2;2;2;CLL_Lafter_Frankland.jpg;War Hero|Infantry Officer
+CLL_Azee_Gurumin;Azee Gurumin;G;2;1;1;1;2;CLL_Azee_Gurumin.jpg;Guerilla Fighter
+CLL_Ride_Mass;Ride Mass;G;1;1;1;2;2;CLL_Ride_Mass.jpg;Guerilla Fighter|Infantry Officer
+CLL_Hush_Middy;Hush Middy;G;1;1;2;2;2;CLL_Hush_Middy.jpg;Politically Connected|War Hero|Guerilla Fighter
+CLL_Aston_Altland;Aston Altland;G;1;3;2;1;2;CLL_Aston_Altland.jpg;
+CLL_Zack_Lowe;Zack Lowe;G;1;2;2;1;2;CLL_Zack_Lowe.jpg;Trickster|War Hero|Guerilla Fighter
+CLL_Dane_Uhai;Dane Uhai;G;1;1;2;1;2;CLL_Dane_Uhai.jpg;War Hero|Guerilla Fighter
+CLL_Kudelia_Aina_Bernstein;Kudelia Aina Bernstein;G;1;1;1;1;2;CLL_Kudelia_Aina_Bernstein.jpg;

@@ -1,2 +1,2 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-KAL_Ivan_Nemkov;Ivan Nemkov;G;2;2;3;1;1;KAL_Ivan_Nemkov.jpg;Cautious|Infantry Leader
+KAL_Kafka_Hibino;Kafka Hibino;G;2;2;3;1;1;KAL_Kafka_Hibino.jpg;Cautious|Infantry Leader

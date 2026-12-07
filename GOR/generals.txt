@@ -1,10 +1,10 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-GOR_Ivan_Chernyakhovsky;Ivan Chernyakhovsky;FM;4;4;4;3;3;GOR_Ivan_Chernyakhovsky.jpg;Charismatic|Trickster|Armor Officer|Panzer Leader|Panzer Expert
-GOR_Mikhail_Efimovich_Katukov;Mikhail Katukov;G;3;3;2;2;3;GOR_Mikhail_Efimovich_Katukov.jpg;Panzer Leader|Armor Officer
-GOR_Nikolai_Averin;Nikolai Averin;G;3;3;3;2;2;GOR_Nikolai_Averin.jpg;Panzer Leader|Bearer of Artillery|Trickster
-GOR_Pyotr_Nikolaevich_Lashchenko;Pyotr Lashchenko;G;3;3;3;2;2;GOR_Pyotr_Nikolaevich_Lashchenko.jpg;Panzer Leader|Cautious|Armor Officer
-GOR_Semyon_Krivoshein;Semyon Krivoshein;G;3;2;2;3;3;GOR_Semyon_Krivoshein.jpg;Panzer Leader
-GOR_Boris_Mikhailovich_Golovchiner;Boris Golovchiner;G;2;1;2;1;3;GOR_Boris_Mikhailovich_Golovchiner.jpg;Engineer|Armor Officer
-GOR_Mikhail_Alekseevich_Shalin;Mikhail Shalin;G;2;2;2;1;1;GOR_Mikhail_Alekseevich_Shalin.jpg;Harsh Leader|Armor Officer
-GOR_Pyotr_Norytsyin;Pyotr Norytsyin;G;2;2;1;1;3;GOR_Pyotr_Norytsyin.jpg;Cautious|Harsh Leader
-GOR_Sergei_Bystrov;Sergey Bystrov;G;2;1;2;3;1;GOR_Sergei_Bystrov.jpg;Engineer
+GOR_Sousuke_Sagara;Sousuke Sagara;FM;4;4;4;3;3;GOR_Sousuke_Sagara.jpg;Charismatic|Trickster|Armor Officer|Panzer Leader|Panzer Expert
+GOR_Andrei_Kalinin;Andrei Kalinin;G;3;3;2;2;3;GOR_Andrei_Kalinin.jpg;Panzer Leader|Armor Officer
+GOR_Teletha_Testarossa;Teletha Testarossa;G;3;3;3;2;2;GOR_Teletha_Testarossa.jpg;Panzer Leader|Bearer of Artillery|Trickster
+GOR_Melissa_Mao;Melissa Mao;G;3;3;3;2;2;GOR_Melissa_Mao.jpg;Panzer Leader|Cautious|Armor Officer
+GOR_Kurz_Weber;Kurz Weber;G;3;2;2;3;3;GOR_Kurz_Weber.jpg;Panzer Leader
+GOR_Belfangan_Clouseau;Belfangan Clouseau;G;2;1;2;1;3;GOR_Belfangan_Clouseau.jpg;Engineer|Armor Officer
+GOR_Richard_Mardukas;Richard Mardukas;G;2;2;2;1;1;GOR_Richard_Mardukas.jpg;Harsh Leader|Armor Officer
+GOR_Leonard_Testarossa;Leonard Testarossa;G;2;2;1;1;3;GOR_Leonard_Testarossa.jpg;Cautious|Harsh Leader
+GOR_Kaname_Chidori;Kaname Chidori;G;2;1;2;3;1;GOR_Kaname_Chidori.jpg;Engineer

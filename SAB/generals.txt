@@ -1,0 +1,125 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+SAB_Il_Capitano;Il Capitano;FM;5;5;2;4;5;SAB_Il_Capitano.jpg;Offensive Doctrine|Armor Officer|Media Personality|War Hero
+SAB_Il_Dottore;Il Dottore;FM;5;5;3;4;4;SAB_Il_Dottore.jpg;Offensive Doctrine|Career Officer|Panzer Leader|Reckless|Aggressive Assaulter
+SAB_Pierro;Pierro;FM;4;3;3;4;3;SAB_Pierro.jpg;War Hero|Brilliant Strategist|Charismatic|Organizer
+SAB_Yang_Wen_li;Yang Wen-li;FM;4;4;3;3;3;SAB_Yang_Wen_li.jpg;War Hero|Brilliant Strategist|Organization First|Skilled Staffer
+SAB_Tartaglia;Tartaglia;FM;4;4;4;3;3;SAB_Tartaglia.jpg;Charismatic|Trickster|Armor Officer|Panzer Leader|Panzer Expert
+SAB_Arlecchino;Arlecchino;FM;4;4;3;2;5;SAB_Arlecchino.jpg;Security Minister|Brilliant Strategist|Aggressive Assaulter|Career Officer|Panzer Leader
+SAB_Misato_Katsuragi;Misato Katsuragi;FM;4;3;3;4;3;SAB_Misato_Katsuragi.jpg;Cautious|Armor Officer|Organizer|Brilliant Strategist|Charismatic
+SAB_Scaramouche;Scaramouche;FM;4;4;2;4;3;SAB_Scaramouche.jpg;Offensive Doctrine|Brilliant Strategist|Aggressive Assaulter
+SAB_Pulcinella;Pulcinella;FM;3;3;2;2;3;SAB_Pulcinella.jpg;Old Guard|Charismatic|Career Officer|Winter Specialist
+SAB_Sidney_Sithole;Sidney Sithole;FM;3;3;2;3;2;SAB_Sidney_Sithole.jpg;Offensive Doctrine|Inflexible Strategist|Politically Connected
+SAB_Columbina;Columbina;FM;3;3;2;3;2;SAB_Columbina.jpg;Career Officer|War Hero|Infantry Leader|Charismatic
+SAB_Kozo_Fuyutsuki;Kozo Fuyutsuki;FM;3;1;2;3;4;SAB_Kozo_Fuyutsuki.jpg;Inflexible Strategist|Defensive Doctrine|Infantry Officer
+SAB_Alexandre_Bewcock;Alexandre Bewcock;FM;3;1;4;3;2;SAB_Alexandre_Bewcock.jpg;War Hero|Inflexible Strategist|Armor Officer|Unyielding Defender|Panzer Leader
+SAB_Walter_von_Schenkopp;Walter von Schenkopp;FM;3;3;1;4;2;SAB_Walter_von_Schenkopp.jpg;Brilliant Strategist|Offensive Doctrine|Organizer
+SAB_La_Signora;La Signora;FM;3;3;2;2;3;SAB_La_Signora.jpg;Charismatic|Offensive Doctrine
+SAB_Pantalone;Pantalone;FM;2;1;1;2;3;SAB_Pantalone.jpg;Politically Connected|Media Personality|Organization First|Engineer
+SAB_Ritsuko_Akagi;Ritsuko Akagi;FM;2;2;1;3;1;SAB_Ritsuko_Akagi.jpg;Cautious|Infantry Leader|Winter Specialist
+SAB_Alex_Cazerne;Alex Cazerne;G;4;2;3;3;5;SAB_Alex_Cazerne.jpg;Inflexible Strategist|Career Officer|Winter Specialist
+SAB_Gendo_Ikari;Gendo Ikari;G;4;3;4;4;2;SAB_Gendo_Ikari.jpg;Politically Connected|Winter Specialist|Trickster
+SAB_Julian_Mintz;Julian Mintz;G;4;2;3;4;4;SAB_Julian_Mintz.jpg;War Hero|Mountaineer
+SAB_Dusty_Attemborough;Dusty Attemborough;G;4;3;4;3;2;SAB_Dusty_Attemborough.jpg;Infantry Officer|Cautious|Career Officer|Infantry Leader|Ambusher
+SAB_Ryoji_Kaji;Ryoji Kaji;G;3;1;2;4;3;SAB_Ryoji_Kaji.jpg;Cautious|Urban Assault Specialist
+SAB_Asuka_Langley_Soryu;Asuka Langley Soryu;G;3;2;1;4;3;SAB_Asuka_Langley_Soryu.jpg;Media Personality|Panzer Leader|Winter Specialist
+SAB_Olivier_Poplan;Olivier Poplan;G;3;3;3;2;2;SAB_Olivier_Poplan.jpg;Cavalry Officer|Cavalry Leader
+SAB_Edwin_Fischer;Edwin Fischer;G;3;3;1;2;4;SAB_Edwin_Fischer.jpg;Panzer Leader|Armor Officer|Inflexible Strategist
+SAB_Frederica_Greenhill;Frederica Greenhill;G;3;3;1;4;2;SAB_Frederica_Greenhill.jpg;Career Officer|Bearer of Artillery|Organizer
+SAB_Sandrone;Sandrone;G;3;1;3;4;2;SAB_Sandrone.jpg;Cautious|Engineer
+SAB_Murrue_Ramius;Murrue Ramius;G;3;2;3;2;3;SAB_Murrue_Ramius.jpg;Bearer of Artillery|Engineer|Cautious
+SAB_Fyodor_Patrichev;Fyodor Patrichev;G;3;3;2;2;3;SAB_Fyodor_Patrichev.jpg;Infantry Leader|Career Officer|Skilled Staffer|Mountaineer
+SAB_Athrun_Zala;Athrun Zala;G;3;3;2;3;2;SAB_Athrun_Zala.jpg;Armor Officer|Panzer Leader
+SAB_Rau_Le_Creuset;Rau Le Creuset;G;3;3;1;4;2;SAB_Rau_Le_Creuset.jpg;Career Officer|Urban Assault Specialist|Trickster
+SAB_Mu_La_Flaga;Mu La Flaga;G;3;4;1;2;3;SAB_Mu_La_Flaga.jpg;Brilliant Strategist|Commando
+SAB_Patrick_Zala;Patrick Zala;G;3;3;2;3;2;SAB_Patrick_Zala.jpg;Politically Connected|Harsh Leader
+SAB_Andrew_Waltfeld;Andrew Waltfeld;G;3;3;1;3;2;SAB_Andrew_Waltfeld.jpg;Brilliant Strategist|Cavalry Leader|Combined Arms Expert|Armor Officer
+SAB_Kira_Yamato;Kira Yamato;G;3;3;2;3;2;SAB_Kira_Yamato.jpg;War Hero|Career Officer|Skilled Staffer
+SAB_Yzak_Joule;Yzak Joule;G;3;4;1;3;2;SAB_Yzak_Joule.jpg;Reckless|Winter Specialist
+SAB_Shinji_Ikari;Shinji Ikari;G;3;4;2;2;2;SAB_Shinji_Ikari.jpg;Infantry Leader|Career Officer|War Hero|Urban Assault Specialist
+SAB_Mari_Makinami;Mari Makinami;G;3;3;3;2;2;SAB_Mari_Makinami.jpg;War Hero|Media Personality|Commando
+SAB_Dearka_Elsman;Dearka Elsman;G;3;3;2;3;2;SAB_Dearka_Elsman.jpg;Bearer of Artillery|Winter Specialist|Hill Fighter|Adaptable
+SAB_Rei_Ayanami;Rei Ayanami;G;3;3;3;2;2;SAB_Rei_Ayanami.jpg;War Hero|Panzer Leader|Career Officer|Panzer Expert|Armor Officer
+SAB_Natarle_Badgiruel;Natarle Badgiruel;G;3;3;3;2;2;SAB_Natarle_Badgiruel.jpg;Infantry Leader|Career Officer|Infantry Officer
+SAB_Kaworu_Nagisa;Kaworu Nagisa;G;3;3;3;2;2;SAB_Kaworu_Nagisa.jpg;Infantry Officer|Infantry Leader
+SAB_Takumi_Rindo;Takumi Rindo;G;3;3;2;3;2;SAB_Takumi_Rindo.jpg;Brilliant Strategist|Politically Connected|Trickster
+SAB_Souya_Kazama;Souya Kazama;G;3;2;2;3;3;SAB_Souya_Kazama.jpg;Career Officer|Infantry Leader|Ambusher
+SAB_Reiji_Kizaki;Reiji Kizaki;G;3;4;1;3;2;SAB_Reiji_Kizaki.jpg;Career Officer|Armor Officer|Engineer|Panzer Leader
+SAB_Yuichi_Jin;Yuichi Jin;G;3;2;2;3;3;SAB_Yuichi_Jin.jpg;Career Officer|Trickster|Ranger|Improvisation Expert
+SAB_Kei_Tachikawa;Kei Tachikawa;G;3;4;2;3;1;SAB_Kei_Tachikawa.jpg;War Hero|Infantry Leader|Infantry Expert
+SAB_Masataka_Ninomiya;Masataka Ninomiya;G;3;3;3;2;2;SAB_Masataka_Ninomiya.jpg;Panzer Leader|Bearer of Artillery|Trickster
+SAB_Kirie_Konami;Kirie Konami;G;3;3;2;2;3;SAB_Kirie_Konami.jpg;War Hero|Urban Assault Specialist|Winter Specialist
+SAB_Chika_Amatori;Chika Amatori;G;3;3;2;2;3;SAB_Chika_Amatori.jpg;Engineer|Fortress Buster|Trickster
+SAB_Shuji_Miwa;Shuji Miwa;G;3;2;1;4;3;SAB_Shuji_Miwa.jpg;Reckless|Commando|Trickster|Winter Specialist|Improvisation Expert
+SAB_Masamune_Kido;Masamune Kido;G;3;3;2;3;2;SAB_Masamune_Kido.jpg;Reckless|Harsh Leader|Brilliant Strategist
+SAB_Kyosuke_Karasuma;Kyosuke Karasuma;G;3;2;3;3;2;SAB_Kyosuke_Karasuma.jpg;Skilled Staffer|Urban Assault Specialist
+SAB_Edelgard_von_Hresvelg;Edelgard von Hresvelg;G;3;2;3;2;3;SAB_Edelgard_von_Hresvelg.jpg;Organizer|Armor Officer|Panzer Leader
+SAB_Haruaki_Azuma;Haruaki Azuma;G;3;2;4;2;2;SAB_Haruaki_Azuma.jpg;Cautious|Infantry Officer|Brilliant Strategist
+SAB_Kohei_Izumi;Kohei Izumi;G;3;2;2;4;2;SAB_Kohei_Izumi.jpg;Organizer|Bearer of Artillery
+SAB_Takuma_Yuba;Takuma Yuba;G;3;2;4;2;2;SAB_Takuma_Yuba.jpg;Career Officer|Infantry Officer|Infantry Leader
+SAB_Dimitri_Alexandre_Blaiddyd;Dimitri Alexandre Blaiddyd;G;3;3;3;2;2;SAB_Dimitri_Alexandre_Blaiddyd.jpg;Panzer Leader|Cautious|Armor Officer
+SAB_Jun_Arashiyama;Jun Arashiyama;G;3;2;3;2;3;SAB_Jun_Arashiyama.jpg;Media Personality|Infantry Leader|Career Officer
+SAB_Masafumi_Shinoda;Masafumi Shinoda;G;3;2;3;2;3;SAB_Masafumi_Shinoda.jpg;Panzer Leader|Career Officer|Brilliant Strategist|Trickster|Improvisation Expert|Ranger
+SAB_Tatsuhito_Ikoma;Tatsuhito Ikoma;G;3;3;2;2;3;SAB_Tatsuhito_Ikoma.jpg;Media Personality|Infantry Leader|Career Officer
+SAB_Catherine_Rubens;Catherine Rubens;G;3;1;4;2;3;SAB_Catherine_Rubens.jpg;War Hero|Engineer
+SAB_Osamu_Mikumo;Osamu Mikumo;G;3;2;2;3;3;SAB_Osamu_Mikumo.jpg;Infantry Leader|Cautious
+SAB_Byleth_Eisner;Byleth Eisner;G;3;2;3;2;3;SAB_Byleth_Eisner.jpg;Cautious|Infantry Officer|Inflexible Strategist
+SAB_Shamir_Nevrand;Shamir Nevrand;G;3;3;3;2;2;SAB_Shamir_Nevrand.jpg;Career Officer|Winter Specialist
+SAB_Hyuse;Hyuse;G;3;1;4;2;3;SAB_Hyuse.jpg;Inflexible Strategist|Commando|Organizer
+SAB_Hubert_von_Vestra;Hubert von Vestra;G;3;3;2;2;3;SAB_Hubert_von_Vestra.jpg;Politically Connected|Career Officer|Winter Specialist|Engineer
+SAB_Sylvain_Jose_Gautier;Sylvain Jose Gautier;G;2;2;1;2;2;SAB_Sylvain_Jose_Gautier.jpg;Old Guard|Cavalry Officer|Cavalry Leader
+SAB_Yuma_Kuga;Yuma Kuga;G;2;3;1;1;2;SAB_Yuma_Kuga.jpg;Infantry Officer|Trickster
+SAB_Masato_Kageura;Masato Kageura;G;2;2;2;1;2;SAB_Masato_Kageura.jpg;Politically Connected|Harsh Leader|Urban Assault Specialist
+SAB_Felix_Hugo_Fraldarius;Felix Hugo Fraldarius;G;2;1;3;2;1;SAB_Felix_Hugo_Fraldarius.jpg;War Hero|Infantry Leader
+SAB_Amami_Nodoka;Amami Nodoka;G;2;1;2;2;2;SAB_Amami_Nodoka.jpg;Trickster|Career Officer
+SAB_Sashiro_Tomoe;Sashiro Tomoe;G;2;1;2;2;2;SAB_Sashiro_Tomoe.jpg;Old Guard|Cautious|Skilled Staffer
+SAB_Ferdinand_von_Aegir;Ferdinand von Aegir;G;2;1;3;1;2;SAB_Ferdinand_von_Aegir.jpg;Armor Officer
+SAB_Himeki_Meru;Himeki Meru;G;2;3;1;2;1;SAB_Himeki_Meru.jpg;Armor Officer|Organizer
+SAB_Mayoi_Shigure;Mayoi Shigure;G;2;2;2;2;1;SAB_Mayoi_Shigure.jpg;Brilliant Strategist|Engineer
+SAB_Akiizumi_Momiji;Akiizumi Momiji;G;2;3;2;1;2;SAB_Akiizumi_Momiji.jpg;Infantry Leader|Urban Assault Specialist
+SAB_Ikekura_Marina;Ikekura Marina;G;2;1;3;1;2;SAB_Ikekura_Marina.jpg;Career Officer|Cautious|Winter Specialist
+SAB_Claude_von_Riegan;Claude von Riegan;G;2;3;1;2;1;SAB_Claude_von_Riegan.jpg;Inflexible Strategist|Reckless|Trickster
+SAB_Yasumori_Minori;Yasumori Minori;G;2;2;1;2;2;SAB_Yasumori_Minori.jpg;Politically Connected|Engineer|Scavenger
+SAB_Renkawa_Cherino;Renkawa Cherino;G;2;2;1;2;2;SAB_Renkawa_Cherino.jpg;Media Personality|Armor Officer
+SAB_Jeritza_von_Hrym;Jeritza von Hrym;G;2;3;2;1;1;SAB_Jeritza_von_Hrym.jpg;Reckless
+SAB_Seteth;Seteth;G;2;1;1;2;2;SAB_Seteth.jpg;Politically Connected|Skilled Staffer|Expert Delegator|Logistics Wizard|Organizer
+SAB_Shunsui_Kyoraku;Shunsui Kyoraku;G;2;1;3;1;2;SAB_Shunsui_Kyoraku.jpg;Reckless|Politically Connected|Organizer
+SAB_Mayuri_Kurotsuchi;Mayuri Kurotsuchi;G;2;1;3;2;1;SAB_Mayuri_Kurotsuchi.jpg;Politically Connected|Engineer|Fortress Buster
+SAB_Kenpachi_Zaraki;Kenpachi Zaraki;G;2;2;1;2;2;SAB_Kenpachi_Zaraki.jpg;Reckless|Infantry Leader
+SAB_Genryusai_Yamamoto;Genryusai Yamamoto;G;2;2;2;1;2;SAB_Genryusai_Yamamoto.jpg;Old Guard|Infantry Leader
+SAB_Toshiro_Hitsugaya;Toshiro Hitsugaya;G;2;2;1;1;3;SAB_Toshiro_Hitsugaya.jpg;Infantry Leader|Winter Specialist
+SAB_Giyu_Tomioka;Giyu Tomioka;G;2;1;3;2;1;SAB_Giyu_Tomioka.jpg;War Hero|Winter Specialist
+SAB_Tengen_Uzui;Tengen Uzui;G;2;3;1;2;1;SAB_Tengen_Uzui.jpg;Media Personality|Urban Assault Specialist
+SAB_Sanemi_Shinazugawa;Sanemi Shinazugawa;G;2;2;1;1;3;SAB_Sanemi_Shinazugawa.jpg;Harsh Leader|Hill Fighter
+SAB_Kyojuro_Rengoku;Kyojuro Rengoku;G;2;2;1;3;1;SAB_Kyojuro_Rengoku.jpg;War Hero|Infantry Leader
+SAB_Shinji_Hirako;Shinji Hirako;G;2;2;1;3;1;SAB_Shinji_Hirako.jpg;Reckless|Trickster
+SAB_Gyomei_Himejima;Gyomei Himejima;G;2;3;2;1;1;SAB_Gyomei_Himejima.jpg;Infantry Officer|Hill Fighter|Mountaineer|Adaptable
+SAB_Muichiro_Tokito;Muichiro Tokito;G;2;1;3;2;1;SAB_Muichiro_Tokito.jpg;Cautious|Infantry Officer|Winter Specialist
+SAB_Shinobu_Kocho;Shinobu Kocho;G;2;2;2;1;2;SAB_Shinobu_Kocho.jpg;Trickster|Improvisation Expert
+SAB_Obanai_Iguro;Obanai Iguro;G;2;2;1;2;2;SAB_Obanai_Iguro.jpg;Trickster|Guerrilla Fighter
+SAB_Outis;Outis;G;2;2;1;2;2;SAB_Outis.jpg;Career Officer|Commando
+SAB_Heathcliff;Heathcliff;G;2;3;2;1;1;SAB_Heathcliff.jpg;Reckless|Infantry Officer|Trickster
+SAB_Meursault;Meursault;G;2;1;3;2;1;SAB_Meursault.jpg;Cautious
+SAB_Byakuya_Kuchiki;Byakuya Kuchiki;G;2;1;1;2;3;SAB_Byakuya_Kuchiki.jpg;Politically Connected|Infantry Leader|Ambusher
+SAB_Ryoshu;Ryoshu;G;2;3;1;1;2;SAB_Ryoshu.jpg;Reckless|Trickster
+SAB_Vergilius;Vergilius;G;2;2;2;2;4;SAB_Vergilius.jpg;Infantry Leader|Career Officer|Skilled Staffer|Winter Specialist
+SAB_Sajin_Komamura;Sajin Komamura;G;2;2;1;1;3;SAB_Sajin_Komamura.jpg;Armor Officer|Panzer Leader
+SAB_Firefly;Firefly;G;2;2;1;3;1;SAB_Firefly.jpg;Armor Officer|Engineer|Fortress Buster
+SAB_Gregor;Gregor;G;2;1;3;1;2;SAB_Gregor.jpg;Cautious|Bearer of Artillery|Infantry Leader
+SAB_Yi_Sang;Yi Sang;G;2;1;3;1;2;SAB_Yi_Sang.jpg;Cautious|Organizer
+SAB_Boothill;Boothill;G;2;3;1;1;2;SAB_Boothill.jpg;War Hero|Engineer|Reckless
+SAB_Tanjiro_Kamado;Tanjiro Kamado;G;2;3;2;1;1;SAB_Tanjiro_Kamado.jpg;Cautious|Mountaineer|Hill Fighter|Adaptable
+SAB_Ishmael;Ishmael;G;2;1;3;1;2;SAB_Ishmael.jpg;Bearer of Artillery
+SAB_Acheron;Acheron;G;2;1;1;3;2;SAB_Acheron.jpg;War Hero|Trickster|Commando
+SAB_Kanao_Tsuyuri;Kanao Tsuyuri;G;2;2;2;1;2;SAB_Kanao_Tsuyuri.jpg;Career Officer|Winter Specialist
+SAB_Silver_Wolf;Silver Wolf;G;2;1;1;3;2;SAB_Silver_Wolf.jpg;War Hero|Trickster|Improvisation Expert
+SAB_Jushiro_Ukitake;Jushiro Ukitake;G;2;1;3;2;1;SAB_Jushiro_Ukitake.jpg;Engineer|Cautious
+SAB_Blade;Blade;G;2;3;1;1;2;SAB_Blade.jpg;Reckless|Invader
+SAB_Mitsuri_Kanroji;Mitsuri Kanroji;G;2;2;2;2;1;SAB_Mitsuri_Kanroji.jpg;Reckless|Media Personality|Winter Specialist|Hill Fighter|Adaptable
+SAB_Retsu_Unohana;Retsu Unohana;G;2;3;1;1;2;SAB_Retsu_Unohana.jpg;Harsh Leader|Infantry Officer|Organizer
+SAB_Kagaya_Ubuyashiki;Kagaya Ubuyashiki;G;1;1;1;1;1;SAB_Kagaya_Ubuyashiki.jpg;Politically Connected
+SAB_Aventurine;Aventurine;G;1;1;1;1;1;SAB_Aventurine.jpg;Politically Connected
+SAB_Topaz;Topaz;G;1;1;1;1;1;SAB_Topaz.jpg;Politically Connected
+SAB_Veritas_Ratio;Veritas Ratio;G;1;1;1;1;1;SAB_Veritas_Ratio.jpg;Politically Connected
+SAB_Welt_Yang;Welt Yang;G;1;1;1;1;1;SAB_Welt_Yang.jpg;Politically Connected|Winter Specialist
+SAB_Sunday;Sunday;G;1;1;1;1;1;SAB_Sunday.jpg;Politically Connected|Urban Assault Specialist
+SAB_Hong_Lu;Hong Lu;G;1;1;1;1;1;SAB_Hong_Lu.jpg;Politically Connected|Urban Assault Specialist

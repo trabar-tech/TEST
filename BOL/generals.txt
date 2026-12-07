@@ -1,0 +1,6 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BOL_Ling_Yao;Ling Yao;FM;5;5;4;5;4;BOL_Ling_Yao.jpg;Charismatic|Adaptable|Mountaineer
+BOL_Scar;Scar;G;5;6;5;3;3;BOL_Scar.jpg;Mountaineer|Guerrilla Veteran|Unyielding Defender
+BOL_Izumi_Curtis;Izumi Curtis;G;5;6;5;4;3;BOL_Izumi_Curtis.jpg;Mountaineer|Hill Fighter|Winter Specialist
+BOL_Lan_Fan;Lan Fan;G;4;5;4;3;3;BOL_Lan_Fan.jpg;Commando|Ambusher|Camouflage Expert
+BOL_Master_Fu;Master Fu;G;4;4;4;3;3;BOL_Master_Fu.jpg;Old Guard|Commando|Mountaineer

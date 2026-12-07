@@ -1,0 +1,7 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+PRU_Azucena_Ortiz;Azucena Ortiz;FM;4;4;3;3;3;PRU_Azucena_Ortiz.jpg;Mountaineer|War Hero|Charismatic|Aggressive Assaulter
+PRU_Rex_Goodwin;Rex Goodwin;G;4;3;3;4;3;PRU_Rex_Goodwin.jpg;Brilliant Strategist|Politically Connected|Mountaineer
+PRU_Roman_Goodwin;Roman Goodwin;G;3;3;3;4;2;PRU_Roman_Goodwin.jpg;Mountaineer|Thorough Planner|Old Guard
+PRU_Kalin_Kessler;Kalin Kessler;G;3;4;2;2;2;PRU_Kalin_Kessler.jpg;Aggressive Assaulter|Reckless|Hill Fighter
+PRU_Misty_Tredwell;Misty Tredwell;G;2;2;3;3;2;PRU_Misty_Tredwell.jpg;Media Personality|Trickster|Mountaineer
+PRU_Carly_Carmine;Carly Carmine;G;2;2;2;3;3;PRU_Carly_Carmine.jpg;Media Personality|Air Assault

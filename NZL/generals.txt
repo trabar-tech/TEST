@@ -1,9 +1,9 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-NZL_Keith_Lindsay_Stewart;Keith Lindsay Stewart;FM;4;4;3;3;3;NZL_Keith_Lindsay_Stewart.jpg;Thorough Planner|Armor Officer
-NZL_A_H_Andrews;A.H. Andrews;G;3;3;3;2;2;NZL_A_H_Andrews.jpg;Career Officer|War Hero
-NZL_Brian_Poananga;Brian Poananga;G;3;3;3;2;2;NZL_Brian_Poananga.jpg;Media Personality|Infantry Officer
-NZL_Richard_Bolt;Richard Bolt;G;3;4;2;2;2;NZL_Richard_Bolt.jpg;Career Officer|Armor Officer
-NZL_Richard_Webb;Richard Webb;G;3;2;2;4;2;NZL_Richard_Webb.jpg;Career Officer|Thorough Planner
-NZL_T_J_King;T.J. King;G;3;2;3;3;2;NZL_T_J_King.jpg;War Hero|Desert Fox
-NZL_Terry_Neil_Culley;Terry Neil Culley;G;3;3;1;2;4;NZL_Terry_Neil_Culley.jpg;Career Officer|Commando
-NZL_E_J_Torrence;E.J. Torrance;G;2;2;2;2;1;NZL_E_J_Torrence.jpg;Infantry Leader|Infantry Officer
+NZL_Bellona;Bellona;FM;4;4;3;3;3;NZL_Bellona.jpg;Thorough Planner|Armor Officer
+NZL_Leander;Leander;G;3;3;3;2;2;NZL_Leander.jpg;Career Officer|War Hero
+NZL_Black_Prince;Black Prince;G;3;3;3;2;2;NZL_Black_Prince.jpg;Media Personality|Infantry Officer
+NZL_Ray;Ray;G;3;4;2;2;2;NZL_Ray.jpg;Career Officer|Armor Officer
+NZL_Leonhardt;Leonhardt;G;3;2;2;4;2;NZL_Leonhardt.jpg;Career Officer|Thorough Planner
+NZL_Savage;Savage;G;3;2;3;3;2;NZL_Savage.jpg;War Hero|Desert Fox
+NZL_April;April;G;3;3;1;2;4;NZL_April.jpg;Career Officer|Commando
+NZL_Ayerscarpe;Ayerscarpe;G;2;2;2;2;1;NZL_Ayerscarpe.jpg;Infantry Leader|Infantry Officer

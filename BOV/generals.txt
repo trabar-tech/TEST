@@ -1,0 +1,14 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+BOV_Cornelia_li_Britannia;Cornelia li Britannia;FM;5;5;4;5;4;BOV_Cornelia_li_Britannia.jpg;Aggressive Assaulter|Panzer Leader|Charismatic
+BOV_Schneizel_el_Britannia;Schneizel el Britannia;FM;5;3;4;6;6;BOV_Schneizel_el_Britannia.jpg;Brilliant Strategist|Politically Connected|Thorough Planner
+BOV_Suzaku_Kururugi;Suzaku Kururugi;G;6;6;5;4;4;BOV_Suzaku_Kururugi.jpg;War Hero|Combined Arms Expert|Panzer Expert
+BOV_Li_Xingke;Li Xingke;G;6;6;5;6;4;BOV_Li_Xingke.jpg;Brilliant Strategist|War Hero|Offensive Doctrine
+BOV_Jeremiah_Gottwald;Jeremiah Gottwald;G;5;5;5;3;3;BOV_Jeremiah_Gottwald.jpg;Unyielding Defender|Aggressive Assaulter|Armor Officer
+BOV_Gilbert_Guilford;Gilbert Guilford;G;4;4;4;4;4;BOV_Gilbert_Guilford.jpg;Career Officer|Cavalry Leader|Armor Officer
+BOV_Gino_Weinberg;Gino Weinberg;G;5;5;4;3;3;BOV_Gino_Weinberg.jpg;Cavalry Leader|Air Assault|Reckless
+BOV_Anya_Alstreim;Anya Alstreim;G;5;5;5;3;3;BOV_Anya_Alstreim.jpg;Bearer of Artillery|Panzer Leader
+BOV_Nagisa_Chiba;Nagisa Chiba;G;4;4;4;4;3;BOV_Nagisa_Chiba.jpg;Partisan Commander|Infantry Leader|Career Officer
+BOV_Shogo_Asahina;Shogo Asahina;G;4;4;3;4;3;BOV_Shogo_Asahina.jpg;Partisan Commander|Skirmisher
+BOV_Villetta_Nu;Villetta Nu;G;4;4;3;4;4;BOV_Villetta_Nu.jpg;Security Minister|Career Officer|Trickster
+BOV_Diethard_Reid;Diethard Reid;G;3;1;2;4;4;BOV_Diethard_Reid.jpg;Media Personality|Skilled Staffer|Politically Connected
+BOV_Cecile_Croomy;Cecile Croomy;G;4;3;3;4;5;BOV_Cecile_Croomy.jpg;Engineer Officer|Logistics Wizard|Skilled Staffer

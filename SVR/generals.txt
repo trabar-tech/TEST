@@ -1,14 +1,14 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-SVR_Konstantin_Rokossovsky;Konstantin Rokossovsky;FM;4;3;3;4;3;SVR_Konstantin_Rokossovsky.jpg;Cautious|Armor Officer|Organizer|Brilliant Strategist|Charismatic
-SVR_Aleksey_Zhadov;Aleksey Zhadov;G;3;3;3;2;2;SVR_Aleksey_Zhadov.jpg;Cavalry Officer|Cavalry Leader
-SVR_Alexey_Proshlyakov;Alexey Proshlyakov;G;3;1;3;4;2;SVR_Alexey_Proshlyakov.jpg;Cautious|Engineer
-SVR_Hamazasp_Babadzhanian;Hamazasp Babadzhanian;G;3;4;1;3;2;SVR_Hamazasp_Babadzhanian.jpg;Armor Officer|Panzer Leader|Combined Arms Expert
-SVR_Ivan_Bagramyan;Ivan Bagramyan;G;3;3;2;3;2;SVR_Ivan_Bagramyan.jpg;War Hero|Career Officer|Skilled Staffer
-SVR_Kuzma_Galitsky;Kuzma Galitsky;G;3;3;3;2;2;SVR_Kuzma_Galitsky.jpg;Infantry Officer|Infantry Leader
-SVR_Pavel_Batov;Pavel Batov;G;3;2;4;2;2;SVR_Pavel_Batov.jpg;Cautious|Infantry Officer|Brilliant Strategist
-SVR_Yakov_Kreizer;Yakov Kreizer;G;3;2;3;2;3;SVR_Yakov_Kreizer.jpg;Cautious|Infantry Officer|Inflexible Strategist
-SVR_Alexander_Yegorovsky;Alexander Yegorovsky;G;2;1;3;1;2;SVR_Alexander_Yegorovsky.jpg;Armor Officer
-SVR_Alexei_Radzievsky;Alexei Radzievsky;G;2;3;1;2;1;SVR_Alexei_Radzievsky.jpg;Armor Officer|Organizer
-SVR_Dmitry_Lelyushenko;Dmitry Lelyushenko;G;2;2;1;2;2;SVR_Dmitry_Lelyushenko.jpg;Media Personality|Armor Officer
-SVR_Pavel_Rotmistrov;Pavel Rotmistrov;G;2;2;1;1;3;SVR_Pavel_Rotmistrov.jpg;Armor Officer|Panzer Leader
-SVR_Vasily_Kazakov;Vasily Kazakov;G;2;1;3;1;2;SVR_Vasily_Kazakov.jpg;Bearer of Artillery
+SVR_Guren_Ichinose;Guren Ichinose;FM;4;3;3;4;3;SVR_Guren_Ichinose.jpg;Cautious|Armor Officer|Organizer|Brilliant Strategist|Charismatic
+SVR_Shinya_Hiragi;Shinya Hiragi;G;3;3;3;2;2;SVR_Shinya_Hiragi.jpg;Cavalry Officer|Cavalry Leader
+SVR_Mito_Jujo;Mito Jujo;G;3;1;3;4;2;SVR_Mito_Jujo.jpg;Cautious|Engineer
+SVR_Norito_Goshi;Norito Goshi;G;3;4;1;3;2;SVR_Norito_Goshi.jpg;Armor Officer|Panzer Leader|Combined Arms Expert
+SVR_Sayuri_Hanayori;Sayuri Hanayori;G;3;3;2;3;2;SVR_Sayuri_Hanayori.jpg;War Hero|Career Officer|Skilled Staffer
+SVR_Shigure_Yukimi;Shigure Yukimi;G;3;3;3;2;2;SVR_Shigure_Yukimi.jpg;Infantry Officer|Infantry Leader
+SVR_Kureto_Hiragi;Kureto Hiragi;G;3;2;4;2;2;SVR_Kureto_Hiragi.jpg;Cautious|Infantry Officer|Brilliant Strategist
+SVR_Shinoa_Hiragi;Shinoa Hiragi;G;3;2;3;2;3;SVR_Shinoa_Hiragi.jpg;Cautious|Infantry Officer|Inflexible Strategist
+SVR_Yuichiro_Hyakuya;Yuichiro Hyakuya;G;2;1;3;1;2;SVR_Yuichiro_Hyakuya.jpg;Armor Officer
+SVR_Shiho_Kimizuki;Shiho Kimizuki;G;2;3;1;2;1;SVR_Shiho_Kimizuki.jpg;Armor Officer|Organizer
+SVR_Yoichi_Saotome;Yoichi Saotome;G;2;2;1;2;2;SVR_Yoichi_Saotome.jpg;Media Personality|Armor Officer
+SVR_Mitsuba_Sangu;Mitsuba Sangu;G;2;2;1;1;3;SVR_Mitsuba_Sangu.jpg;Armor Officer|Panzer Leader
+SVR_Makoto_Narumi;Makoto Narumi;G;2;1;3;1;2;SVR_Makoto_Narumi.jpg;Bearer of Artillery

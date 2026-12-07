@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-SLO_Ferdinand_Catlos;Ferdinand Čatloš;FM;1;1;1;1;1;SLO_Ferdinand_Catlos.jpg;Security Minister
-SLO_Jan_Golian;Ján Golian;G;1;1;1;1;1;SLO_Jan_Golian.jpg;
-SLO_Jan_Nalepka;Ján Nálepka;G;1;1;1;1;1;SLO_Jan_Nalepka.jpg;
-SLO_Martin_Dzur;Martin Dzúr;G;1;1;1;1;1;;
+SLO_Gretel_Jeckeln;Gretel Jeckeln;FM;1;1;1;1;1;SLO_Gretel_Jeckeln.jpg;Security Minister
+SLO_Irisdina_Bernhard;Irisdina Bernhard;G;1;1;1;1;1;SLO_Irisdina_Bernhard.jpg;
+SLO_Theodor_Eberbach;Theodor Eberbach;G;1;1;1;1;1;SLO_Theodor_Eberbach.jpg;
+SLO_Katia_Waldheim;Katia Waldheim;G;1;1;1;1;1;SLO_Katia_Waldheim.jpg;

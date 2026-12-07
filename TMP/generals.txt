@@ -1,3 +1,3 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-TMP_Safa_Gaziz;Safa Gaziz;FM;3;4;3;2;1;TMP_Safa_Gaziz.jpg;Harsh Leader|Politically Connected|Charismatic|Infantry Leader
-TMP_Viktor_Bulavsky;Viktor Bulavsky;G;2;3;2;1;1;TMP_Viktor_Bulavsky.jpg;Cavalry Officer
+TMP_Altera;Altera;FM;3;4;3;2;1;TMP_Altera.jpg;Harsh Leader|Politically Connected|Charismatic|Infantry Leader
+TMP_Mandricardo;Mandricardo;G;2;3;2;1;1;TMP_Mandricardo.jpg;Cavalry Officer

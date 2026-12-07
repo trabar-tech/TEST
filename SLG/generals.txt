@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-SLG_Federico_Gomez_Salazar;Federico Gómez de Salazar;FM;3;3;2;2;3;SLG_Federico_Gomez_Salazar.jpg;Organizer|Thorough Planner
-SLG_Jean_Souetre;Jean Souètre;G;4;3;2;3;4;SLG_Jean_Souetre.jpg;Mercenary|Desert Fox
-SLG_Kaulza_de_Arriaga;Kaúlza de Arriaga;G;3;3;2;3;3;SLG_Kaulza_de_Arriaga.jpg;Harsh Leader|Infantry Officer
+SLG_Szayelaporro_Grantz;Szayelaporro Grantz;FM;3;3;2;2;3;SLG_Szayelaporro_Grantz.jpg;Organizer|Thorough Planner
+SLG_Zommari_Rureaux;Zommari Rureaux;G;4;3;2;3;4;SLG_Zommari_Rureaux.jpg;Mercenary|Desert Fox
+SLG_Yammy_Llargo;Yammy Llargo;G;3;3;2;3;3;SLG_Yammy_Llargo.jpg;Harsh Leader|Infantry Officer

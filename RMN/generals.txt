@@ -1,7 +1,7 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-RMN_Adeodatus_Iovita_Manlius;Legatus Adeodatus Iovita Manlius;FM;9;9;9;9;9;RMN_Adeodatus_Iovita_Manlius.jpg;War Hero|Offensive Doctrine|Panzer Leader|Combined Arms Expert
-RMN_Numerius_Trebellius_Voteporix;Numerius Trebellius Voteporix;G;8;9;6;8;9;RMN_Numerius_Trebellius_Voteporix.jpg;Politically Connected|Commando|Camouflage Expert
-RMN_Paullus_Pupius_Tuticanus;Paullus Pupius Tuticanus;G;8;8;6;7;7;RMN_Paullus_Pupius_Tuticanus.jpg;Commando|Desert Fox
-RMN_Quintus_Nigilius_Buccio;Quintus Nigilius Buccio;G;8;9;7;8;8;RMN_Quintus_Nigilius_Buccio.jpg;Old Guard|Infantry Leader|Winter Specialist
-RMN_Agrippa_Plautius_Nigrinus;Agrippa Plautius Nigrinus;G;7;8;8;6;7;RMN_Agrippa_Plautius_Nigrinus.jpg;Reckless|Urban Assault Specialist
-RMN_Septimus_Trebatius_Laurentius;Septimus Trebatius Laurentius;G;7;6;8;7;6;RMN_Septimus_Trebatius_Laurentius.jpg;Politically Connected|Trickster
+RMN_Romulus_Quirinus;Romulus-Quirinus;FM;9;9;9;9;9;RMN_Romulus_Quirinus.jpg;War Hero|Offensive Doctrine|Panzer Leader|Combined Arms Expert
+RMN_Nero_Claudius;Nero Claudius;G;8;9;6;8;9;RMN_Nero_Claudius.jpg;Politically Connected|Commando|Camouflage Expert
+RMN_Gaius_Julius_Caesar;Gaius Julius Caesar;G;8;8;6;7;7;RMN_Gaius_Julius_Caesar.jpg;Commando|Desert Fox
+RMN_Constantine_XI;Constantine XI;G;8;9;7;8;8;RMN_Constantine_XI.jpg;Old Guard|Infantry Leader|Winter Specialist
+RMN_Caligula;Caligula;G;7;8;8;6;7;RMN_Caligula.jpg;Reckless|Urban Assault Specialist
+RMN_Lucius_Tiberius;Lucius Tiberius;G;7;6;8;7;6;RMN_Lucius_Tiberius.jpg;Politically Connected|Trickster

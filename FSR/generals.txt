@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-FSR_Jose_Pareja;José Arturo Márquez de Prado y Pareja;G;2;1;2;2;1;FSR_Jose_Pareja.jpg;
-FSR_Miguel_Urmeneta;Miguel Javier Urmeneta;G;2;1;1;1;1;FSR_Miguel_Urmeneta.jpg;
-FSR_Ricardo_Pardo;Ricardo Pardo Zancada;G;2;2;2;1;1;FSR_Ricardo_Pardo.jpg;
-FSR_Jose_Zamanillo;José Luis Zamanillo;G;1;1;1;1;1;FSR_Jose_Zamanillo.jpg;Politically Connected
+FSR_El;El;G;2;1;2;2;1;FSR_El.jpg;
+FSR_Viridiana;Viridiana;G;2;1;1;1;1;FSR_Viridiana.jpg;
+FSR_Indigo;Indigo;G;2;2;2;1;1;FSR_Indigo.jpg;
+FSR_Highmore;Highmore;G;1;1;1;1;1;FSR_Highmore.jpg;Politically Connected

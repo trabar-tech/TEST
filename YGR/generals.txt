@@ -1,4 +1,4 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-YGR_Jaba_Ioseliani;Jaba Ioseliani;FM;3;4;2;2;2;YGR_Jaba_Ioseliani.jpg;Reckless|Organizer|Fast Planner
-YGR_Anatoly_Cherkasov;Anatoly Cherkasov;G;3;2;2;3;3;YGR_Anatoly_Cherkasov.jpg;Inflexible Strategist|Engineer|Scavenger
-YGR_Vasily_Babushkin;Vasily Babushkin;G;2;2;1;2;2;YGR_Vasily_Babushkin.jpg;Harsh Leader|Reckless|Trickster
+YGR_Claire_Stanfield;Claire Stanfield;FM;3;4;2;2;2;YGR_Claire_Stanfield.jpg;Reckless|Organizer|Fast Planner
+YGR_Firo_Prochainezo;Firo Prochainezo;G;3;2;2;3;3;YGR_Firo_Prochainezo.jpg;Inflexible Strategist|Engineer|Scavenger
+YGR_Ladd_Russo;Ladd Russo;G;2;2;1;2;2;YGR_Ladd_Russo.jpg;Harsh Leader|Reckless|Trickster

@@ -1,5 +1,5 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-HAI_Franck_Lavaud;Franck Lavaud;FM;3;2;2;2;2;HAI_Franck_Lavaud.jpg;Old Guard|Anti-Communist
-HAI_Jacques_Stephen_Alexis;Jacques-Stephen Alexis;FM;2;2;3;2;2;HAI_Jacques_Stephen_Alexis.jpg;Organization First|Media Personality|Anti-Fascist
-HAI_Leon_Cantave;Léon Cantave;G;2;2;2;1;2;HAI_Leon_Cantave.jpg;Anti-Communist|Reckless
-HAI_Paul_Eugene_Magloire;Paul Eugène Magloire;G;2;2;1;1;2;HAI_Paul_Eugene_Magloire.jpg;
+HAI_Dracule_Mihawk;Dracule Mihawk;FM;3;2;2;2;2;HAI_Dracule_Mihawk.jpg;Old Guard|Anti-Communist
+HAI_Shanks;Shanks;FM;2;2;3;2;2;HAI_Shanks.jpg;Organization First|Media Personality|Anti-Fascist
+HAI_Eustass_Kid;Eustass Kid;G;2;2;2;1;2;HAI_Eustass_Kid.jpg;Anti-Communist|Reckless
+HAI_Kuzan;Kuzan;G;2;2;1;1;2;HAI_Kuzan.jpg;

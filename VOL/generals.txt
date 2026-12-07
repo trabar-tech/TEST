@@ -1,6 +1,6 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-VOL_Vasily_Ivanov;Vasily Ivanov;FM;3;1;3;3;3;VOL_Vasily_Ivanov.jpg;War Hero|Cautious|Defensive Doctrine
-VOL_Mikhail_Vlasov;Mikhail Vlasov;G;2;3;2;1;1;VOL_Mikhail_Vlasov.jpg;Bearer of Artillery|Panzer Leader|Winter Specialist
-VOL_Pavel_Belyayev;Pavel Belyayev;G;2;1;1;3;2;VOL_Pavel_Belyayev.jpg;Infantry Officer|Engineer
-VOL_Peter_Kapustin;Peter Kapustin;G;2;2;2;1;2;VOL_Peter_Kapustin.jpg;Old Guard|Trickster|Improvisation Expert
-VOL_Valentin_Bakhalov;Valentin Bakhlakov;G;2;1;2;2;2;VOL_Valentin_Bakhalov.jpg;Engineer|Winter Specialist
+VOL_Claude_Wallace;Claude Wallace;FM;3;1;3;3;3;VOL_Claude_Wallace.jpg;War Hero|Cautious|Defensive Doctrine
+VOL_Riley_Miller;Riley Miller;G;2;3;2;1;1;VOL_Riley_Miller.jpg;Bearer of Artillery|Panzer Leader|Winter Specialist
+VOL_Kai_Schulen;Kai Schulen;G;2;1;1;3;2;VOL_Kai_Schulen.jpg;Infantry Officer|Engineer
+VOL_Raz;Raz;G;2;2;2;1;2;VOL_Raz.jpg;Old Guard|Trickster|Improvisation Expert
+VOL_Minerva_Victor;Minerva Victor;G;2;1;2;2;2;VOL_Minerva_Victor.jpg;Engineer|Winter Specialist

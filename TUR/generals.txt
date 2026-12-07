@@ -1,8 +1,8 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-TUR_Cemal_Gursel;Cemal Gürsel;FM;4;2;3;3;2;TUR_Cemal_Gursel.jpg;Security Minister|Cautious|Organizer|Fast Planner
-TUR_Rustu_Erdelhun;Rüştü Erdelhun;FM;3;2;2;3;4;TUR_Rustu_Erdelhun.jpg;Organizer|Logistics Wizard|War Hero|Infantry Officer
-TUR_Cevdet_Sunay;Cevdet Sunay;G;5;3;3;4;4;TUR_Cevdet_Sunay.jpg;Old Guard|War Hero|Panzer Savant|Offensive Doctrine
-TUR_Cemal_Tural;Cemal Tural;G;2;2;2;2;1;TUR_Cemal_Tural.jpg;Infantry Expert
-TUR_Kenan_Evren;Kenan Evren;G;2;1;2;3;2;TUR_Kenan_Evren.jpg;Media Personality|Guerrilla Fighter
-TUR_Memduh_Tagmac;Memduh Tağmaç;G;1;3;1;2;2;TUR_Memduh_Tagmac.jpg;Panzer Leader
-TUR_Seyfi_Kurtbek;Seyfi Kurtbek;G;1;3;1;2;2;TUR_Seyfi_Kurtbek.jpg;
+TUR_Zaganos;Zağanos Pasha;FM;4;2;3;3;2;TUR_Zaganos.jpg;Security Minister|Cautious|Organizer|Fast Planner
+TUR_Mahmut;Tuğrul Mahmut;FM;3;2;2;3;4;TUR_Mahmut.jpg;Organizer|Logistics Wizard|War Hero|Infantry Officer
+TUR_Selimiye;Selimiye;G;5;3;3;4;4;TUR_Selimiye.jpg;Old Guard|War Hero|Panzer Savant|Offensive Doctrine
+TUR_Hektor;Hektor;G;2;2;2;2;1;TUR_Hektor.jpg;Infantry Expert
+TUR_Suleyman;Kara Kanat Süleyman;G;2;1;2;3;2;TUR_Suleyman.jpg;Media Personality|Guerrilla Fighter
+TUR_Abiriga;Abiriga;G;1;3;1;2;2;TUR_Abiriga.jpg;Panzer Leader
+TUR_Riyala_Bey;Riyala Bey;G;1;3;1;2;2;TUR_Riyala_Bey.jpg;

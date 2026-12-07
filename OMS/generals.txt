@@ -1,12 +1,12 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-OMS_Dmitry_Karbyshev;Dmitry Karbyshev;FM;3;3;2;2;3;OMS_Dmitry_Karbyshev.jpg;Organization First|War Hero|Engineer
-OMS_Dmitry_Yazov;Dmitry Yazov;G;4;3;4;4;2;OMS_Dmitry_Yazov.jpg;Politically Connected|Winter Specialist|Trickster
-OMS_Aleksandr_Sakharovsky;Aleksandr Sakharovsky;G;3;1;2;4;3;OMS_Aleksandr_Sakharovsky.jpg;Cautious|Urban Assault Specialist
-OMS_Boris_Steklyar;Boris Steklyar;G;3;3;1;4;2;OMS_Boris_Steklyar.jpg;Career Officer|Urban Assault Specialist|Trickster
-OMS_Evgeny_Savintsev;Evgeny Savintsev;G;3;4;1;2;3;OMS_Evgeny_Savintsev.jpg;Brilliant Strategist|Commando
-OMS_Yuriy_Drozdov;Yuriy Drozdov;G;3;1;4;2;3;OMS_Yuriy_Drozdov.jpg;Inflexible Strategist|Commando|Organizer
-OMS_Alexander_Lazarenko;Alexander Lazarenko;G;2;3;1;1;2;OMS_Alexander_Lazarenko.jpg;Infantry Officer|Trickster
-OMS_Dmitry_Tokarev;Dmitry Tokarev;G;2;3;2;1;1;OMS_Dmitry_Tokarev.jpg;Reckless
-OMS_Grigory_Boyarinov;Grigory Boyarinov;G;2;2;1;2;2;OMS_Grigory_Boyarinov.jpg;Reckless|Infantry Leader
-OMS_Konstantin_Pastanogov;Konstantin Pastanogov;G;2;2;1;1;3;OMS_Konstantin_Pastanogov.jpg;Harsh Leader|Hill Fighter
-OMS_Nikolay_Dushin;Nikolay Dushin;G;2;1;3;2;1;OMS_Nikolay_Dushin.jpg;Cautious
+OMS_Eren_Kruger;Eren Kruger;FM;3;3;2;2;3;OMS_Eren_Kruger.jpg;Organization First|War Hero|Engineer
+OMS_Eren_Yeager;Eren Yeager;G;4;3;4;4;2;OMS_Eren_Yeager.jpg;Politically Connected|Winter Specialist|Trickster
+OMS_Zeke_Yeager;Zeke Yeager;G;3;1;2;4;3;OMS_Zeke_Yeager.jpg;Cautious|Urban Assault Specialist
+OMS_Kenny_Ackerman;Kenny Ackerman;G;3;3;1;4;2;OMS_Kenny_Ackerman.jpg;Career Officer|Urban Assault Specialist|Trickster
+OMS_Reiner_Braun;Reiner Braun;G;3;4;1;2;3;OMS_Reiner_Braun.jpg;Brilliant Strategist|Commando
+OMS_Annie_Leonhart;Annie Leonhart;G;3;1;4;2;3;OMS_Annie_Leonhart.jpg;Inflexible Strategist|Commando|Organizer
+OMS_Floch_Forster;Floch Forster;G;2;3;1;1;2;OMS_Floch_Forster.jpg;Infantry Officer|Trickster
+OMS_Porco_Galliard;Porco Galliard;G;2;3;2;1;1;OMS_Porco_Galliard.jpg;Reckless
+OMS_Bertholdt_Hoover;Bertholdt Hoover;G;2;2;1;2;2;OMS_Bertholdt_Hoover.jpg;Reckless|Infantry Leader
+OMS_Pieck_Finger;Pieck Finger;G;2;2;1;1;3;OMS_Pieck_Finger.jpg;Harsh Leader|Hill Fighter
+OMS_Sasha_Blouse;Sasha Blouse;G;2;1;3;2;1;OMS_Sasha_Blouse.jpg;Cautious

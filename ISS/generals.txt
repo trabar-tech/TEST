@@ -1,0 +1,2 @@
+# id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
+ISS_Karl_Robert_Steinmetz;Karl Robert Steinmetz;FM;5;4;5;5;5;ISS_Karl_Robert_Steinmetz.jpg;Organizer|Logistics Wizard|Career Officer

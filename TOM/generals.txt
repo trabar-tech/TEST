@@ -1,10 +1,10 @@
 # id;name;type (G = general, FM = field marshal);skill;attack;defense;planning;logistics;portrait;traits (|)
-TOM_Matvey_Shaposhnikov;Matvey Shaposhnikov;FM;3;1;4;3;2;TOM_Matvey_Shaposhnikov.jpg;War Hero|Inflexible Strategist|Armor Officer|Unyielding Defender|Panzer Leader
-TOM_Alexey_Nestrenko;Alexey Nestrenko;G;3;3;1;4;2;TOM_Alexey_Nestrenko.jpg;Career Officer|Bearer of Artillery|Organizer
-TOM_Mikhail_Prudnikov;Mikhail Prudnikov;G;3;2;2;3;3;TOM_Mikhail_Prudnikov.jpg;Career Officer|Trickster|Ranger|Improvisation Expert
-TOM_Nikolai_Batyuk;Nikolai Batyuk;G;3;3;2;2;3;TOM_Nikolai_Batyuk.jpg;War Hero|Urban Assault Specialist|Winter Specialist
-TOM_Pavel_Kuleshov;Pavel Kuleshov;G;3;2;2;4;2;TOM_Pavel_Kuleshov.jpg;Organizer|Bearer of Artillery
-TOM_Viktor_Kharchenko;Viktor Kharchenko;G;3;1;4;2;3;TOM_Viktor_Kharchenko.jpg;War Hero|Engineer
-TOM_Nikolai_Masalov;Nikolai Masalov;G;2;3;2;1;1;TOM_Nikolai_Masalov.jpg;Reckless|Infantry Officer|Trickster
-TOM_Pyotr_Gavrilov;Pyotr Gavrilov;G;2;2;1;3;1;TOM_Pyotr_Gavrilov.jpg;Armor Officer|Engineer|Fortress Buster
-TOM_Pyotr_Kruglov;Pyotr Kruglov;G;2;1;3;1;2;TOM_Pyotr_Kruglov.jpg;Cautious|Bearer of Artillery|Infantry Leader
+TOM_Tsukasa_Shishio;Tsukasa Shishio;FM;3;1;4;3;2;TOM_Tsukasa_Shishio.jpg;War Hero|Inflexible Strategist|Armor Officer|Unyielding Defender|Panzer Leader
+TOM_Senku_Ishigami;Senku Ishigami;G;3;3;1;4;2;TOM_Senku_Ishigami.jpg;Career Officer|Bearer of Artillery|Organizer
+TOM_Gen_Asagiri;Gen Asagiri;G;3;2;2;3;3;TOM_Gen_Asagiri.jpg;Career Officer|Trickster|Ranger|Improvisation Expert
+TOM_Ryusui_Nanami;Ryusui Nanami;G;3;3;2;2;3;TOM_Ryusui_Nanami.jpg;War Hero|Urban Assault Specialist|Winter Specialist
+TOM_Xeno_Houston_Wingfield;Xeno Houston Wingfield;G;3;2;2;4;2;TOM_Xeno_Houston_Wingfield.jpg;Organizer|Bearer of Artillery
+TOM_Chrome;Chrome;G;3;1;4;2;3;TOM_Chrome.jpg;War Hero|Engineer
+TOM_Kohaku;Kohaku;G;2;3;2;1;1;TOM_Kohaku.jpg;Reckless|Infantry Officer|Trickster
+TOM_Stanley_Snyder;Stanley Snyder;G;2;2;1;3;1;TOM_Stanley_Snyder.jpg;Armor Officer|Engineer|Fortress Buster
+TOM_Ukyo_Saionji;Ukyo Saionji;G;2;1;3;1;2;TOM_Ukyo_Saionji.jpg;Cautious|Bearer of Artillery|Infantry Leader
