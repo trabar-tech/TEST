@@ -1,0 +1,8182 @@
+{
+  "a willis robertson": {
+    "name": "Silence",
+    "img": "AK:char_108_silent.png",
+    "source": "AK"
+  },
+  "aarne saarinen": {
+    "name": "Gitano",
+    "img": "AK:char_109_fmout.png",
+    "source": "AK"
+  },
+  "abbas aram": {
+    "name": "Bubble",
+    "img": "AK:char_381_bubble.png",
+    "source": "AK"
+  },
+  "abbas jumagulov": {
+    "name": "Montpelier",
+    "img": "AL:MontpelierShipyardIcon.png",
+    "source": "AL"
+  },
+  "abdou diouf": {
+    "name": "Shimiko Endou",
+    "img": "BA:26004.webp",
+    "source": "BA"
+  },
+  "abdukadyr urazbekov": {
+    "name": "Ekaterina",
+    "img": "KYR/KYR_Ekaterina.jpg",
+    "source": "REPO_GEN"
+  },
+  "abdul haris nasution": {
+    "name": "Schwarz",
+    "img": "INS/INS_Schwarz.jpg",
+    "source": "REPO_GEN"
+  },
+  "abdulkerim osmanoglu": {
+    "name": "Kisaragi",
+    "img": "AL:KisaragiShipyardIcon.png",
+    "source": "AL"
+  },
+  "abdurrakhman absalyamov": {
+    "name": "Kumano",
+    "img": "AL:KumanoShipyardIcon.png",
+    "source": "AL"
+  },
+  "abid sadykov": {
+    "name": "Ushio",
+    "img": "KC:16.png",
+    "source": "KC"
+  },
+  "abolhassan banisadr": {
+    "name": "Helm",
+    "img": "NIKKE:c352.jpg",
+    "source": "NIKKE"
+  },
+  "aboubacar sangoule lamizana": {
+    "name": "Kiichi Hōgen",
+    "img": "FGO:servant304_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "abraham stevenson": {
+    "name": "M1895",
+    "img": "GFL:gfl_5.jpg",
+    "source": "GFL"
+  },
+  "achar sok": {
+    "name": "Hai Yung",
+    "img": "AL:Hai_YungShipyardIcon.png",
+    "source": "AL"
+  },
+  "adalbert krieger vasena": {
+    "name": "Mesmer Jr.",
+    "img": "R1999:10052.webp",
+    "source": "R1999"
+  },
+  "adamantios androutsopoulos": {
+    "name": "Yan",
+    "img": "NIKKE:c201.jpg",
+    "source": "NIKKE"
+  },
+  "adamou mayaki": {
+    "name": "Rosanna",
+    "img": "NIKKE:c280.jpg",
+    "source": "NIKKE"
+  },
+  "adib boroumand": {
+    "name": "Mast",
+    "img": "NIKKE:c350.jpg",
+    "source": "NIKKE"
+  },
+  "adolf eichmann": {
+    "name": "PM5",
+    "img": "GFL:gfl_325.jpg",
+    "source": "GFL"
+  },
+  "adolf held jr": {
+    "name": "Anaxa",
+    "img": "HSR:1405.png",
+    "source": "HSR"
+  },
+  "adolfo philippeaux": {
+    "name": "Oda Nobukatsu",
+    "img": "FGO:servant294_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "adolfo vicchi": {
+    "name": "Ms. Moissan",
+    "img": "R1999:10039.webp",
+    "source": "R1999"
+  },
+  "adrian von renteln": {
+    "name": "Ako Amau",
+    "img": "BA:20008.webp",
+    "source": "BA"
+  },
+  "afonso arinos de melo franco": {
+    "name": "Greyy",
+    "img": "AK:char_253_greyy.png",
+    "source": "AK"
+  },
+  "agustin aznar": {
+    "name": "Nnoitra Gilga",
+    "img": "SPS/SPS_Nnoitra_Gilga.jpg",
+    "source": "REPO_GEN"
+  },
+  "agustin munoz grandes": {
+    "name": "Sosuke Aizen",
+    "img": "IBR/IBR_Sosuke_Aizen.jpg",
+    "source": "REPO_GEN"
+  },
+  "ahmed baba miske": {
+    "name": "Pittsburgh",
+    "img": "AL:PittsburghShipyardIcon.png",
+    "source": "AL"
+  },
+  "ahmed balafrej": {
+    "name": "Maki Konuri",
+    "img": "BA:10007.webp",
+    "source": "BA"
+  },
+  "ahmed ould mohamed saleh": {
+    "name": "Portland",
+    "img": "AL:PortlandShipyardIcon.png",
+    "source": "AL"
+  },
+  "ahmed reda guedira": {
+    "name": "Neru Mikamo",
+    "img": "BA:10008.webp",
+    "source": "BA"
+  },
+  "ahti karjalainen": {
+    "name": "Silver Ash",
+    "img": "AK:char_172_svrash.png",
+    "source": "AK"
+  },
+  "aime cesaire": {
+    "name": "Yoshimi Ibaragi",
+    "img": "BA:26005.webp",
+    "source": "BA"
+  },
+  "aisin gioro yuyan": {
+    "name": "Jieyun",
+    "img": "AK:char_4078_bdhkgt.png",
+    "source": "AK"
+  },
+  "akbar hashemi rafsanjani": {
+    "name": "Nero",
+    "img": "NIKKE:c380.jpg",
+    "source": "NIKKE"
+  },
+  "al gore sr": {
+    "name": "Ptilopsis",
+    "img": "AK:char_128_plosis.png",
+    "source": "AK"
+  },
+  "albert kalonji": {
+    "name": "Archer",
+    "img": "HSR:1015.png",
+    "source": "HSR"
+  },
+  "albert kennedy": {
+    "name": "Ryuuhou",
+    "img": "AL:RyuuhouShipyardIcon.png",
+    "source": "AL"
+  },
+  "albert luykx": {
+    "name": "Kanna Ogata",
+    "img": "BA:20023.webp",
+    "source": "BA"
+  },
+  "albert speer": {
+    "name": "Eyjafjalla",
+    "img": "AK:char_180_amgoat.png",
+    "source": "AK"
+  },
+  "albert wohlstetter": {
+    "name": "Ifrit",
+    "img": "AK:char_134_ifrit.png",
+    "source": "AK"
+  },
+  "alberto abdala": {
+    "name": "Shimanto",
+    "img": "AL:ShimantoShipyardIcon.png",
+    "source": "AL"
+  },
+  "alberto arocena": {
+    "name": "Shiranui",
+    "img": "AL:ShiranuiShipyardIcon.png",
+    "source": "AL"
+  },
+  "alberto demicheli": {
+    "name": "Shiratsuyu",
+    "img": "AL:ShiratsuyuShipyardIcon.png",
+    "source": "AL"
+  },
+  "alberto di jorio": {
+    "name": "Chen Gong",
+    "img": "FGO:servant258_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "alberto heber usher": {
+    "name": "Chise Waraku",
+    "img": "BA:13001.webp",
+    "source": "BA"
+  },
+  "alberto maria fonrouge": {
+    "name": "Bunny Bunny",
+    "img": "R1999:10011.webp",
+    "source": "R1999"
+  },
+  "alberto massavanhane": {
+    "name": "N102",
+    "img": "NIKKE:c120.jpg",
+    "source": "NIKKE"
+  },
+  "alberto vignes": {
+    "name": "Leilani",
+    "img": "R1999:10030.webp",
+    "source": "R1999"
+  },
+  "aldo ferrer": {
+    "name": "Mashu Kyrielight",
+    "img": "FGO:servant1_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "alejandro rodriguez de valcarcel": {
+    "name": "Ether",
+    "img": "NIKKE:c291.jpg",
+    "source": "NIKKE"
+  },
+  "alejandro rojas marcos": {
+    "name": "Demon King Nobunaga",
+    "img": "FGO:servant250_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "alejandro zorrilla de san martin": {
+    "name": "Shoukaku",
+    "img": "AL:ShoukakuShipyardIcon.png",
+    "source": "AL"
+  },
+  "aleke banda": {
+    "name": "Tooth Fairy",
+    "img": "R1999:10048.webp",
+    "source": "R1999"
+  },
+  "aleksandar rankovic": {
+    "name": "Azusa Shirasu",
+    "img": "BA:10019.webp",
+    "source": "BA"
+  },
+  "aleksandr bezumov": {
+    "name": "Yamagumo",
+    "img": "KC:414.png",
+    "source": "KC"
+  },
+  "aleksandr solzhenitsyn": {
+    "name": "Serdyukov",
+    "img": "GFL:gfl_113.jpg",
+    "source": "GFL"
+  },
+  "alexander albov": {
+    "name": "RO635",
+    "img": "GFL:gfl_143.jpg",
+    "source": "GFL"
+  },
+  "alexander baygushev": {
+    "name": "RPK-203",
+    "img": "GFL:gfl_339.jpg",
+    "source": "GFL"
+  },
+  "alexander bolotov": {
+    "name": "Zas M76",
+    "img": "GFL:gfl_284.jpg",
+    "source": "GFL"
+  },
+  "alexander boswell": {
+    "name": "Mordred",
+    "img": "SCO/SCO_Mordred.jpg",
+    "source": "REPO_GEN"
+  },
+  "alexander cairncross": {
+    "name": "Abercrombie",
+    "img": "AL:AbercrombieShipyardIcon.png",
+    "source": "AL"
+  },
+  "alexander georgiev": {
+    "name": "Beehunter",
+    "img": "AK:char_137_brownb.png",
+    "source": "AK"
+  },
+  "alexander gorkin": {
+    "name": "WKp",
+    "img": "GFL:gfl_309.jpg",
+    "source": "GFL"
+  },
+  "alexander grey zulu": {
+    "name": "Amagiri",
+    "img": "KC:479.png",
+    "source": "KC"
+  },
+  "alexander kazembek": {
+    "name": "Z-62",
+    "img": "GFL:gfl_116.jpg",
+    "source": "GFL"
+  },
+  "alexander kharkhardin": {
+    "name": "ADS",
+    "img": "GFL:gfl_214.jpg",
+    "source": "GFL"
+  },
+  "alexander khomentovsky": {
+    "name": "Rex Zero 1",
+    "img": "GFL:gfl_310.jpg",
+    "source": "GFL"
+  },
+  "alexander kovalenko": {
+    "name": "Lusa",
+    "img": "GFL:gfl_311.jpg",
+    "source": "GFL"
+  },
+  "alexander oparin": {
+    "name": "Defender",
+    "img": "GFL:gfl_302.jpg",
+    "source": "GFL"
+  },
+  "alexander panyushkin": {
+    "name": "Moldir",
+    "img": "R1999:10107.webp",
+    "source": "R1999"
+  },
+  "alexander pokryshkin": {
+    "name": "OBR",
+    "img": "GFL:gfl_230.jpg",
+    "source": "GFL"
+  },
+  "alexander sevriuk": {
+    "name": "Prinz Moritz",
+    "img": "AL:Prinz_MoritzShipyardIcon.png",
+    "source": "AL"
+  },
+  "alexander shelepin": {
+    "name": "Vila",
+    "img": "R1999:10074.webp",
+    "source": "R1999"
+  },
+  "alexander slepkov": {
+    "name": "Windsong",
+    "img": "R1999:10076.webp",
+    "source": "R1999"
+  },
+  "alexander tizyakov": {
+    "name": "Am RFB",
+    "img": "GFL:gfl_172.jpg",
+    "source": "GFL"
+  },
+  "alexander vlasov": {
+    "name": "Gr VP70",
+    "img": "GFL:gfl_277.jpg",
+    "source": "GFL"
+  },
+  "alexander voznesensky": {
+    "name": "SR-3MP",
+    "img": "GFL:gfl_135.jpg",
+    "source": "GFL"
+  },
+  "alexander yakovlev": {
+    "name": "Taigei Ryuho",
+    "img": "KC:184.png",
+    "source": "KC"
+  },
+  "alexander yerofeyev": {
+    "name": "Cherino Renkawa",
+    "img": "BA:10017.webp",
+    "source": "BA"
+  },
+  "alexander yesenin volpin": {
+    "name": "PP-19-01",
+    "img": "GFL:gfl_137.jpg",
+    "source": "GFL"
+  },
+  "alexandra achkasova": {
+    "name": "Six12",
+    "img": "GFL:gfl_278.jpg",
+    "source": "GFL"
+  },
+  "alexandra ovchinnikova": {
+    "name": "Hayashimo",
+    "img": "KC:409.png",
+    "source": "KC"
+  },
+  "alexei kosygin": {
+    "name": "EM-2",
+    "img": "GFL:gfl_262.jpg",
+    "source": "GFL"
+  },
+  "alexey abaza": {
+    "name": "CF-05",
+    "img": "GFL:gfl_295.jpg",
+    "source": "GFL"
+  },
+  "alexey eisner": {
+    "name": "PM-9",
+    "img": "GFL:gfl_259.jpg",
+    "source": "GFL"
+  },
+  "alexey kalinin": {
+    "name": "Akizuki",
+    "img": "KC:421.png",
+    "source": "KC"
+  },
+  "alexey rosovsky": {
+    "name": "SSG 69",
+    "img": "GFL:gfl_147.jpg",
+    "source": "GFL"
+  },
+  "alexey ruchkin": {
+    "name": "Gremyashchy",
+    "img": "MPR/MPR_Gremyashchy.jpg",
+    "source": "REPO_GEN"
+  },
+  "alexis nimubona": {
+    "name": "Jacques de Molay",
+    "img": "FGO:servant324_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "alfeu de alcantara monteiro": {
+    "name": "Lutonada",
+    "img": "AK:char_4130_luton.png",
+    "source": "AK"
+  },
+  "alfonso corona del rosal": {
+    "name": "San Diego",
+    "img": "AL:San_DiegoShipyardIcon.png",
+    "source": "AL"
+  },
+  "alfonso garcia robles": {
+    "name": "Reno",
+    "img": "AL:RenoShipyardIcon.png",
+    "source": "AL"
+  },
+  "alfonso lopez michelsen": {
+    "name": "Cipher",
+    "img": "HSR:1406.png",
+    "source": "HSR"
+  },
+  "alfred haighton": {
+    "name": "Noel",
+    "img": "GFL:gfl_1001.jpg",
+    "source": "GFL"
+  },
+  "alfred muller armack": {
+    "name": "Earthspirit",
+    "img": "AK:char_183_skgoat.png",
+    "source": "AK"
+  },
+  "alfred robens": {
+    "name": "May",
+    "img": "AK:char_133_mm.png",
+    "source": "AK"
+  },
+  "alfred rosenberg": {
+    "name": "Gr PSG-1",
+    "img": "GFL:gfl_117.jpg",
+    "source": "GFL"
+  },
+  "alfredo bravo": {
+    "name": "Siegfried",
+    "img": "FGO:servant6_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "alfredo gomez morales": {
+    "name": "EMIYA",
+    "img": "FGO:servant11_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "alfredo ovando candia": {
+    "name": "Habetrot",
+    "img": "FGO:servant315_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "alfredo roque vitolo": {
+    "name": "Robin Hood",
+    "img": "FGO:servant13_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "alger hiss": {
+    "name": "Astgenne",
+    "img": "AK:char_135_halo.png",
+    "source": "AK"
+  },
+  "ali muhsin al barwani": {
+    "name": "Etorofu",
+    "img": "KC:524.png",
+    "source": "KC"
+  },
+  "ali saibou": {
+    "name": "William Vangeance",
+    "img": "ZAR/ZAR_William_Vangeance.jpg",
+    "source": "REPO_GEN"
+  },
+  "alice cullen": {
+    "name": "Acasta",
+    "img": "AL:AcastaShipyardIcon.png",
+    "source": "AL"
+  },
+  "alvaro carlos alsogaray": {
+    "name": "Euryale",
+    "img": "FGO:servant15_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "alvaro cunhal": {
+    "name": "M99",
+    "img": "GFL:gfl_128.jpg",
+    "source": "GFL"
+  },
+  "amadou baba diarra": {
+    "name": "Muhammad Avdol",
+    "img": "MLI/MLI_Muhammad_Avdol.jpg",
+    "source": "REPO_GEN"
+  },
+  "amadou hampate ba": {
+    "name": "_Marian",
+    "img": "NIKKE:c013.jpg",
+    "source": "NIKKE"
+  },
+  "amaro del rosal": {
+    "name": "Matsukaze",
+    "img": "AL:MatsukazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "amaury kruel": {
+    "name": "MT-9",
+    "img": "GFL:gfl_144.jpg",
+    "source": "GFL"
+  },
+  "americo ghioldi": {
+    "name": "Musashibō Benkei",
+    "img": "FGO:servant19_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "amet khan sultan": {
+    "name": "SPR A3G",
+    "img": "GFL:gfl_235.jpg",
+    "source": "GFL"
+  },
+  "amilcar vasconcellos": {
+    "name": "Souryuu",
+    "img": "AL:SouryuuShipyardIcon.png",
+    "source": "AL"
+  },
+  "amin irmatovich niyazov": {
+    "name": "Ooi",
+    "img": "KC:24.png",
+    "source": "KC"
+  },
+  "amintore fanfani": {
+    "name": "Provence",
+    "img": "AK:char_145_prove.png",
+    "source": "AK"
+  },
+  "amir abbas hoveyda": {
+    "name": "Totter",
+    "img": "AK:char_4062_totter.png",
+    "source": "AK"
+  },
+  "amkha soukhavong": {
+    "name": "NZ75",
+    "img": "GFL:gfl_126.jpg",
+    "source": "GFL"
+  },
+  "amleto giovanni cicognani": {
+    "name": "Saitō Hajime",
+    "img": "FGO:servant293_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "anatoliy kabayda": {
+    "name": "Gr G11",
+    "img": "GFL:gfl_122.jpg",
+    "source": "GFL"
+  },
+  "anatoly burmistrov": {
+    "name": "Guillotine",
+    "img": "NIKKE:c180.jpg",
+    "source": "NIKKE"
+  },
+  "anatoly dobrynin": {
+    "name": "ART556",
+    "img": "GFL:gfl_175.jpg",
+    "source": "GFL"
+  },
+  "anatoly krasnov levitin": {
+    "name": "TMP",
+    "img": "GFL:gfl_176.jpg",
+    "source": "GFL"
+  },
+  "anatoly sobchak": {
+    "name": "R5",
+    "img": "GFL:gfl_289.jpg",
+    "source": "GFL"
+  },
+  "andimba toivo ya toivo": {
+    "name": "Utaha Shiraishi",
+    "img": "BA:23004.webp",
+    "source": "BA"
+  },
+  "andre de la franquerie": {
+    "name": "P90",
+    "img": "GFL:gfl_245.jpg",
+    "source": "GFL"
+  },
+  "andre goncalves pereira": {
+    "name": "Astra",
+    "img": "GFL:gfl_14.jpg",
+    "source": "GFL"
+  },
+  "andre kolingba": {
+    "name": "Sen no Rikyū",
+    "img": "FGO:servant362_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "andre saint mleux": {
+    "name": "Wichita",
+    "img": "AL:WichitaShipyardIcon.png",
+    "source": "AL"
+  },
+  "andreas meyer landrut": {
+    "name": "Gr G36",
+    "img": "GFL:gfl_64.jpg",
+    "source": "GFL"
+  },
+  "andrei gromyko": {
+    "name": "Honey Badger",
+    "img": "GFL:gfl_203.jpg",
+    "source": "GFL"
+  },
+  "andrew gilchrist": {
+    "name": "Amazon",
+    "img": "AL:AmazonShipyardIcon.png",
+    "source": "AL"
+  },
+  "andrew juxon smith": {
+    "name": "Morel Mackernasey",
+    "img": "SIE/SIE_Morel_Mackernasey.jpg",
+    "source": "REPO_GEN"
+  },
+  "andrew w cordier": {
+    "name": "The Dahlia",
+    "img": "HSR:1321.png",
+    "source": "HSR"
+  },
+  "andrey dikiy": {
+    "name": "Lilya",
+    "img": "R1999:10002.webp",
+    "source": "R1999"
+  },
+  "andrey matvienko": {
+    "name": "MDR",
+    "img": "GFL:gfl_215.jpg",
+    "source": "GFL"
+  },
+  "andrey sinyavsky": {
+    "name": "OTs-44",
+    "img": "GFL:gfl_145.jpg",
+    "source": "GFL"
+  },
+  "andrey starostin": {
+    "name": "Marina Ikekura",
+    "img": "BA:10037.webp",
+    "source": "BA"
+  },
+  "andrija andro loncaric": {
+    "name": "Hanako Urawa",
+    "img": "BA:23007.webp",
+    "source": "BA"
+  },
+  "andriy piasetsky": {
+    "name": "Fleuret",
+    "img": "AL:FleuretShipyardIcon.png",
+    "source": "AL"
+  },
+  "andriy richytskyi": {
+    "name": "Noshiro",
+    "img": "AL:NoshiroShipyardIcon.png",
+    "source": "AL"
+  },
+  "ange felix patasse": {
+    "name": "Yamanami Keisuke",
+    "img": "FGO:servant363_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "angel otaegui": {
+    "name": "Hephaestion",
+    "img": "FGO:servant335_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "angelo dell acqua": {
+    "name": "Salome",
+    "img": "FGO:servant260_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "annamukhamed klychev": {
+    "name": "Nachi",
+    "img": "AL:NachiShipyardIcon.png",
+    "source": "AL"
+  },
+  "anthony barber": {
+    "name": "Haze",
+    "img": "AK:char_141_nights.png",
+    "source": "AK"
+  },
+  "anthony kershaw": {
+    "name": "Nightmare",
+    "img": "AK:char_164_nightm.png",
+    "source": "AK"
+  },
+  "anthony royle": {
+    "name": "Arashio",
+    "img": "AL:ArashioShipyardIcon.png",
+    "source": "AL"
+  },
+  "anton grasser": {
+    "name": "Sakamoto Ryōma",
+    "img": "FGO:servant211_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "antonina osokina": {
+    "name": "VSK-94",
+    "img": "GFL:gfl_312.jpg",
+    "source": "GFL"
+  },
+  "antonina pirozhkova": {
+    "name": "AEK-999",
+    "img": "GFL:gfl_149.jpg",
+    "source": "GFL"
+  },
+  "antonio alonso rios": {
+    "name": "Emma",
+    "img": "NIKKE:c090.jpg",
+    "source": "NIKKE"
+  },
+  "antonio barroso y sanchez guerra": {
+    "name": "Kroos",
+    "img": "AK:char_124_kroos.png",
+    "source": "AK"
+  },
+  "antonio cafiero": {
+    "name": "Romulus",
+    "img": "FGO:servant22_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "antonio carillo flores": {
+    "name": "Richmond",
+    "img": "AL:RichmondShipyardIcon.png",
+    "source": "AL"
+  },
+  "antonio de oliveira salazar": {
+    "name": "Soldier EG",
+    "img": "NIKKE:c300.jpg",
+    "source": "NIKKE"
+  },
+  "antonio delfim netto": {
+    "name": "Enigma",
+    "img": "R1999:10125.webp",
+    "source": "R1999"
+  },
+  "antonio francese": {
+    "name": "Suruga",
+    "img": "AL:SurugaShipyardIcon.png",
+    "source": "AL"
+  },
+  "antonio goncalves rapazote": {
+    "name": "Admi",
+    "img": "NIKKE:c172.jpg",
+    "source": "NIKKE"
+  },
+  "antonio julio de castro fernandes": {
+    "name": "Ameli",
+    "img": "GFL:gfl_185.jpg",
+    "source": "GFL"
+  },
+  "antonio ortiz mena": {
+    "name": "Salt Lake City",
+    "img": "AL:Salt_Lake_CityShipyardIcon.png",
+    "source": "AL"
+  },
+  "anvar khamei": {
+    "name": "Guilty",
+    "img": "NIKKE:c400.jpg",
+    "source": "NIKKE"
+  },
+  "aoki kazuo": {
+    "name": "Matoimaru",
+    "img": "AK:char_289_gyuki.png",
+    "source": "AK"
+  },
+  "aparicio mendez": {
+    "name": "Suzunami",
+    "img": "AL:SuzunamiShipyardIcon.png",
+    "source": "AL"
+  },
+  "apollinaire bazinga": {
+    "name": "Soline",
+    "img": "NIKKE:c071.jpg",
+    "source": "NIKKE"
+  },
+  "apollon kuzmin": {
+    "name": "Yenisei",
+    "img": "R1999:10070.webp",
+    "source": "R1999"
+  },
+  "argemiro de assis brasil": {
+    "name": "FX-05",
+    "img": "GFL:gfl_330.jpg",
+    "source": "GFL"
+  },
+  "argwings kodhek": {
+    "name": "Pennsylvania",
+    "img": "AL:PennsylvaniaShipyardIcon.png",
+    "source": "AL"
+  },
+  "arkady krupnyakov": {
+    "name": "Akitsumaru",
+    "img": "KC:161.png",
+    "source": "KC"
+  },
+  "arkady stolypin": {
+    "name": "ARX-160",
+    "img": "GFL:gfl_120.jpg",
+    "source": "GFL"
+  },
+  "arkhip kmeta": {
+    "name": "Gr MG4",
+    "img": "GFL:gfl_125.jpg",
+    "source": "GFL"
+  },
+  "arleigh burke": {
+    "name": "Cuora",
+    "img": "AK:char_150_snakek.png",
+    "source": "AK"
+  },
+  "armando acosta y lara": {
+    "name": "Suzutsuki",
+    "img": "AL:SuzutsukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "armando p martineja": {
+    "name": "Boudica",
+    "img": "FGO:servant26_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "arnold clark": {
+    "name": "Ardent",
+    "img": "AL:ArdentShipyardIcon.png",
+    "source": "AL"
+  },
+  "arnvid vasbotten": {
+    "name": "Sei Asagiri",
+    "img": "GFL:gfl_1018.jpg",
+    "source": "GFL"
+  },
+  "arthur donaldson": {
+    "name": "Arethusa",
+    "img": "AL:ArethusaShipyardIcon.png",
+    "source": "AL"
+  },
+  "arthur harris": {
+    "name": "Skyfire",
+    "img": "AK:char_166_skfire.png",
+    "source": "AK"
+  },
+  "arthur lewis horner": {
+    "name": "Hardy",
+    "img": "AL:HardyShipyardIcon.png",
+    "source": "AL"
+  },
+  "artur axmann": {
+    "name": "Bassline",
+    "img": "AK:char_4109_baslin.png",
+    "source": "AK"
+  },
+  "artur da costa e silva": {
+    "name": "Everecho",
+    "img": "R1999:10130.webp",
+    "source": "R1999"
+  },
+  "artur da silva bernardes filho": {
+    "name": "Recoleta",
+    "img": "R1999:10099.webp",
+    "source": "R1999"
+  },
+  "arturo maschke tornero": {
+    "name": "Suzuka Gozen",
+    "img": "FGO:servant165_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "arturo mathov": {
+    "name": "Ushiwakamaru",
+    "img": "FGO:servant27_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "arturo michelini": {
+    "name": "Vermeil",
+    "img": "AK:char_190_clour.png",
+    "source": "AK"
+  },
+  "arturo mor roig": {
+    "name": "Alexander",
+    "img": "FGO:servant28_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "artyom sergeyev": {
+    "name": "Fyodor Patrichev",
+    "img": "SAB/SAB_Fyodor_Patrichev.jpg",
+    "source": "REPO_GEN"
+  },
+  "arvids pelshe": {
+    "name": "Avgust",
+    "img": "R1999:10075.webp",
+    "source": "R1999"
+  },
+  "arvo pentti": {
+    "name": "Cliffheart",
+    "img": "AK:char_173_slchan.png",
+    "source": "AK"
+  },
+  "asadollah alam": {
+    "name": "Hoshino Takanashi",
+    "img": "BA:10005.webp",
+    "source": "BA"
+  },
+  "asen kantardzhiev": {
+    "name": "Meteor",
+    "img": "AK:char_126_shotst.png",
+    "source": "AK"
+  },
+  "athie hamath": {
+    "name": "Rasa",
+    "img": "MAU/MAU_Rasa.jpg",
+    "source": "REPO_GEN"
+  },
+  "august frank": {
+    "name": "Diamante",
+    "img": "AK:char_499_kaitou.png",
+    "source": "AK"
+  },
+  "augustin malar": {
+    "name": "Hibiki",
+    "img": "AL:HibikiShipyardIcon.png",
+    "source": "AL"
+  },
+  "augusto de marsanich": {
+    "name": "Plume",
+    "img": "AK:char_192_falco.png",
+    "source": "AK"
+  },
+  "augusto legnani": {
+    "name": "Suzuya",
+    "img": "AL:SuzuyaShipyardIcon.png",
+    "source": "AL"
+  },
+  "augustus hawkins": {
+    "name": "Kafka",
+    "img": "AK:char_214_kafka.png",
+    "source": "AK"
+  },
+  "auro de moura andrade": {
+    "name": "Anjo Nala",
+    "img": "R1999:10087.webp",
+    "source": "R1999"
+  },
+  "austin currie": {
+    "name": "Ryuujou",
+    "img": "AL:RyuujouShipyardIcon.png",
+    "source": "AL"
+  },
+  "avraami zavenyagin": {
+    "name": "HP-35",
+    "img": "GFL:gfl_303.jpg",
+    "source": "GFL"
+  },
+  "avzalitdin isyangulov": {
+    "name": "F1",
+    "img": "GFL:gfl_178.jpg",
+    "source": "GFL"
+  },
+  "axel gunnar larsen": {
+    "name": "Hedone",
+    "img": "R1999:10134.webp",
+    "source": "R1999"
+  },
+  "axel heiber stang": {
+    "name": "Dorothy Haze",
+    "img": "GFL:gfl_1019.jpg",
+    "source": "GFL"
+  },
+  "azeredo da silveira": {
+    "name": "Centurion",
+    "img": "R1999:10027.webp",
+    "source": "R1999"
+  },
+  "azim rakhimov": {
+    "name": "Sovetskaya Belorussiya",
+    "img": "UZB/UZB_Sovetskaya_Belorussiya.jpg",
+    "source": "REPO_GEN"
+  },
+  "ba oumar": {
+    "name": "Diesel",
+    "img": "NIKKE:c072.jpg",
+    "source": "NIKKE"
+  },
+  "baldur von schirach": {
+    "name": "Admiral Zenker",
+    "img": "AL:Admiral_ZenkerShipyardIcon.png",
+    "source": "AL"
+  },
+  "baltazar rebelo de sousa": {
+    "name": "Druvis III",
+    "img": "R1999:10001.webp",
+    "source": "R1999"
+  },
+  "bambang supeno": {
+    "name": "Gavial",
+    "img": "INS/INS_Gavial.jpg",
+    "source": "REPO_GEN"
+  },
+  "bao dai": {
+    "name": "Samidare",
+    "img": "KC:46.png",
+    "source": "KC"
+  },
+  "barema bocoum": {
+    "name": "Delta",
+    "img": "NIKKE:c020.jpg",
+    "source": "NIKKE"
+  },
+  "barend du plessis": {
+    "name": "Ooshio",
+    "img": "AL:OoshioShipyardIcon.png",
+    "source": "AL"
+  },
+  "barthelemy boganda": {
+    "name": "Iyo",
+    "img": "FGO:servant364_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "batyrkair kaskabasov": {
+    "name": "Nagara",
+    "img": "AL:NagaraShipyardIcon.png",
+    "source": "AL"
+  },
+  "baymirza hayit": {
+    "name": "Shikinami",
+    "img": "KC:14.png",
+    "source": "KC"
+  },
+  "bayramov nurberdy": {
+    "name": "Naganami",
+    "img": "AL:NaganamiShipyardIcon.png",
+    "source": "AL"
+  },
+  "belisario betancur": {
+    "name": "Castorice",
+    "img": "HSR:1407.png",
+    "source": "HSR"
+  },
+  "benedito manhaes barreto": {
+    "name": "Ms. Stranger",
+    "img": "R1999:10129.webp",
+    "source": "R1999"
+  },
+  "benjamin rattenbach": {
+    "name": "Marie Antoinette",
+    "img": "FGO:servant29_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "benoit koffi sinzogan": {
+    "name": "Nangong Yu",
+    "img": "ZZZ:nangong-yu.webp",
+    "source": "ZZZ"
+  },
+  "bernard charles gordon lennox": {
+    "name": "Artoria Pendragon",
+    "img": "SCO/SCO_Artoria_Pendragon.jpg",
+    "source": "REPO_GEN"
+  },
+  "bernard fonlon": {
+    "name": "Fugue",
+    "img": "HSR:1225.png",
+    "source": "HSR"
+  },
+  "bernardino labayru": {
+    "name": "Medea",
+    "img": "FGO:servant31_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "bernardo de torres": {
+    "name": "Shigure Mayoi",
+    "img": "BA:10055.webp",
+    "source": "BA"
+  },
+  "bernhard plettner": {
+    "name": "Sena Himuro",
+    "img": "BA:20012.webp",
+    "source": "BA"
+  },
+  "bert ramelson": {
+    "name": "Mousse",
+    "img": "AK:char_185_frncat.png",
+    "source": "AK"
+  },
+  "bey ag akhamouk": {
+    "name": "Ashiya Dōman",
+    "img": "FGO:servant297_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "bill alexander": {
+    "name": "Prince of Wales",
+    "img": "FEN/FEN_Prince_of_Wales.jpg",
+    "source": "REPO_GEN"
+  },
+  "birch bayh": {
+    "name": "Vanilla",
+    "img": "AK:char_240_wyvern.png",
+    "source": "AK"
+  },
+  "birendra bir bikram shah": {
+    "name": "Midori Saiba",
+    "img": "BA:10016.webp",
+    "source": "BA"
+  },
+  "bo hmu aung": {
+    "name": "Fu Shun",
+    "img": "AL:Fu_ShunShipyardIcon.png",
+    "source": "AL"
+  },
+  "bob dole": {
+    "name": "Mayer",
+    "img": "AK:char_242_otter.png",
+    "source": "AK"
+  },
+  "bolivar paredes": {
+    "name": "Ingram",
+    "img": "GFL:gfl_18.jpg",
+    "source": "GFL"
+  },
+  "bong souvannavong": {
+    "name": "Type81R",
+    "img": "GFL:gfl_174.jpg",
+    "source": "GFL"
+  },
+  "boris giuliano": {
+    "name": "Product 23",
+    "img": "NIKKE:c307.jpg",
+    "source": "NIKKE"
+  },
+  "boris golovchiner": {
+    "name": "Belfangan Clouseau",
+    "img": "GOR/GOR_Belfangan_Clouseau.jpg",
+    "source": "REPO_GEN"
+  },
+  "boris izhboldin": {
+    "name": "P99",
+    "img": "GFL:gfl_123.jpg",
+    "source": "GFL"
+  },
+  "boris levytsky": {
+    "name": "Gr G28",
+    "img": "GFL:gfl_146.jpg",
+    "source": "GFL"
+  },
+  "boris martinez": {
+    "name": "Dobermann",
+    "img": "PAN/PAN_Dobermann.jpg",
+    "source": "REPO_GEN"
+  },
+  "boris novitsky": {
+    "name": "Noa Ushio",
+    "img": "BA:10052.webp",
+    "source": "BA"
+  },
+  "boris pash": {
+    "name": "Minori Yasumori",
+    "img": "BA:20026.webp",
+    "source": "BA"
+  },
+  "boris ponomaryov": {
+    "name": "Serval",
+    "img": "HSR:1103.png",
+    "source": "HSR"
+  },
+  "boris pryanishnikov": {
+    "name": "Type79",
+    "img": "GFL:gfl_127.jpg",
+    "source": "GFL"
+  },
+  "boris shepunov": {
+    "name": "Gr SL8",
+    "img": "GFL:gfl_296.jpg",
+    "source": "GFL"
+  },
+  "boris smyslovsky": {
+    "name": "Hellagur",
+    "img": "VYT/VYT_Hellagur.jpg",
+    "source": "REPO_GEN"
+  },
+  "boris steklyar": {
+    "name": "Kenny Ackerman",
+    "img": "OMS/OMS_Kenny_Ackerman.jpg",
+    "source": "REPO_GEN"
+  },
+  "boris zaitsev": {
+    "name": "Svirepy",
+    "img": "MPR/MPR_Svirepy.jpg",
+    "source": "REPO_GEN"
+  },
+  "borka vucic": {
+    "name": "Koharu Shimoe",
+    "img": "BA:10020.webp",
+    "source": "BA"
+  },
+  "boun oum na champassak": {
+    "name": "T91",
+    "img": "GFL:gfl_181.jpg",
+    "source": "GFL"
+  },
+  "bousabong souvannavong": {
+    "name": "NS2000",
+    "img": "GFL:gfl_190.jpg",
+    "source": "GFL"
+  },
+  "bra bilac pinto": {
+    "name": "Desert Flannel",
+    "img": "R1999:10068.webp",
+    "source": "R1999"
+  },
+  "bruno salmiala": {
+    "name": "Pramanix",
+    "img": "AK:char_174_slbell.png",
+    "source": "AK"
+  },
+  "burhanuddin harahap": {
+    "name": "Ning Hai",
+    "img": "AL:Ning_HaiShipyardIcon.png",
+    "source": "AL"
+  },
+  "camilo cienfuegos": {
+    "name": "Astra Yao",
+    "img": "ZZZ:astra-yao.webp",
+    "source": "ZZZ"
+  },
+  "camilo menendez tolosa": {
+    "name": "Deepcolor",
+    "img": "IBR/IBR_Deepcolor.jpg",
+    "source": "REPO_GEN"
+  },
+  "camilo torres restrepo": {
+    "name": "Phainon",
+    "img": "HSR:1408.png",
+    "source": "HSR"
+  },
+  "can donald fleming": {
+    "name": "Guam",
+    "img": "AL:GuamShipyardIcon.png",
+    "source": "AL"
+  },
+  "can gordon churchill": {
+    "name": "Halford",
+    "img": "AL:HalfordShipyardIcon.png",
+    "source": "AL"
+  },
+  "can howard charles green": {
+    "name": "Halsey Powell",
+    "img": "AL:Halsey_PowellShipyardIcon.png",
+    "source": "AL"
+  },
+  "can paul hellyer": {
+    "name": "Hammann II",
+    "img": "AL:Hammann_IIShipyardIcon.png",
+    "source": "AL"
+  },
+  "can paul martin sr": {
+    "name": "Hazelwood",
+    "img": "AL:HazelwoodShipyardIcon.png",
+    "source": "AL"
+  },
+  "carl curtis": {
+    "name": "Magallan",
+    "img": "AK:char_248_mgllan.png",
+    "source": "AK"
+  },
+  "carl friedrich von weizsacker": {
+    "name": "Valkyrie",
+    "img": "FGO:servant214_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "carl hayden": {
+    "name": "Muelsyse",
+    "img": "AK:char_249_mlyss.png",
+    "source": "AK"
+  },
+  "carlo scorza": {
+    "name": "Mostima",
+    "img": "AK:char_213_mostma.png",
+    "source": "AK"
+  },
+  "carlos alconada aramburu": {
+    "name": "Hans Christian Andersen",
+    "img": "FGO:servant33_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "carlos echeverri cortes": {
+    "name": "Hyacine",
+    "img": "HSR:1409.png",
+    "source": "HSR"
+  },
+  "carlos eugenio moori koenig": {
+    "name": "William Shakespeare",
+    "img": "FGO:servant34_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "carlos gonzalez jaksic": {
+    "name": "Osakabehime",
+    "img": "FGO:servant189_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "carlos hevia": {
+    "name": "Banyue",
+    "img": "ZZZ:banyue.webp",
+    "source": "ZZZ"
+  },
+  "carlos humberto perette": {
+    "name": "Mephistopheles",
+    "img": "FGO:servant35_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "carlos manini rios": {
+    "name": "Taekaze",
+    "img": "AL:TaekazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "carlos moreyra y paz soldan": {
+    "name": "M1895 CB",
+    "img": "GFL:gfl_275.jpg",
+    "source": "GFL"
+  },
+  "carlos navarrete merino": {
+    "name": "Mori Nagayoshi",
+    "img": "FGO:servant251_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "carlos valverde barbery": {
+    "name": "Kako",
+    "img": "AL:KakoShipyardIcon.png",
+    "source": "AL"
+  },
+  "carlos vial infante": {
+    "name": "BB",
+    "img": "FGO:servant166_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "casimir michael grigg": {
+    "name": "Indra",
+    "img": "ZAM/ZAM_Indra.jpg",
+    "source": "REPO_GEN"
+  },
+  "caspar weinberger": {
+    "name": "Astesia",
+    "img": "AK:char_274_astesi.png",
+    "source": "AK"
+  },
+  "castor jaramillo arrubla": {
+    "name": "Hysilens",
+    "img": "HSR:1410.png",
+    "source": "HSR"
+  },
+  "cayetano antonio licciardo": {
+    "name": "Wolfgang Amadeus Mozart",
+    "img": "FGO:servant36_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "celestino rodrigo": {
+    "name": "Zhuge Liang",
+    "img": "FGO:servant37_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "celia sanchez": {
+    "name": "Burnice",
+    "img": "ZZZ:burnice.webp",
+    "source": "ZZZ"
+  },
+  "celso furtado": {
+    "name": "Rhiannon",
+    "img": "R1999:10126.webp",
+    "source": "R1999"
+  },
+  "cesar charlone": {
+    "name": "Taihou",
+    "img": "AL:TaihouShipyardIcon.png",
+    "source": "AL"
+  },
+  "cesare bensi": {
+    "name": "Virtuosa",
+    "img": "AK:char_245_cello.png",
+    "source": "AK"
+  },
+  "charles haughey": {
+    "name": "Liverpool",
+    "img": "AL:LiverpoolShipyardIcon.png",
+    "source": "AL"
+  },
+  "charles hernu": {
+    "name": "Falcon",
+    "img": "GFL:gfl_256.jpg",
+    "source": "GFL"
+  },
+  "charles huntziger": {
+    "name": "Jeanne d'Arc",
+    "img": "FRS/FRS_Jeanne_dArc.jpg",
+    "source": "REPO_GEN"
+  },
+  "charles pasqua": {
+    "name": "PA-15",
+    "img": "GFL:gfl_260.jpg",
+    "source": "GFL"
+  },
+  "charles shaw": {
+    "name": "Argus",
+    "img": "AL:ArgusShipyardIcon.png",
+    "source": "AL"
+  },
+  "charzhou abdirov": {
+    "name": "Lexington II",
+    "img": "AL:Lexington_IIShipyardIcon.png",
+    "source": "AL"
+  },
+  "chep morrison": {
+    "name": "Vigna",
+    "img": "AK:char_290_vigna.png",
+    "source": "AK"
+  },
+  "christian fouchet": {
+    "name": "Chauchat",
+    "img": "GFL:gfl_264.jpg",
+    "source": "GFL"
+  },
+  "cirilo canovas garcia": {
+    "name": "Tennant",
+    "img": "R1999:10038.webp",
+    "source": "R1999"
+  },
+  "clark clifford": {
+    "name": "Cutter",
+    "img": "AK:char_301_cutter.png",
+    "source": "AK"
+  },
+  "claude pepper": {
+    "name": "Jackie",
+    "img": "AK:char_347_jaksel.png",
+    "source": "AK"
+  },
+  "cnt salvador casanova": {
+    "name": "Black Swan",
+    "img": "HSR:1307.png",
+    "source": "HSR"
+  },
+  "colin eglin": {
+    "name": "Revenge",
+    "img": "AL:RevengeShipyardIcon.png",
+    "source": "AL"
+  },
+  "colin jordan": {
+    "name": "Grani",
+    "img": "AK:char_220_grani.png",
+    "source": "AK"
+  },
+  "constantino teixeira": {
+    "name": "Milk",
+    "img": "NIKKE:c141.jpg",
+    "source": "NIKKE"
+  },
+  "corneliu coposu": {
+    "name": "CZ52",
+    "img": "GFL:gfl_210.jpg",
+    "source": "GFL"
+  },
+  "curt von gottberg": {
+    "name": "Iroha Natsume",
+    "img": "BA:20016.webp",
+    "source": "BA"
+  },
+  "curtis lemay": {
+    "name": "Aciddrop",
+    "img": "AK:char_366_acdrop.png",
+    "source": "AK"
+  },
+  "cyril pavlov": {
+    "name": "Anastasia",
+    "img": "GAY/GAY_Anastasia.jpg",
+    "source": "REPO_GEN"
+  },
+  "cyrille adoula": {
+    "name": "The Herta",
+    "img": "HSR:1401.png",
+    "source": "HSR"
+  },
+  "cyrus vance": {
+    "name": "Pudding",
+    "img": "AK:char_4004_pudd.png",
+    "source": "AK"
+  },
+  "dang viet chau": {
+    "name": "Kikuzuki",
+    "img": "KC:30.png",
+    "source": "KC"
+  },
+  "daniel armengol millat": {
+    "name": "Koyuki Kurosaki",
+    "img": "BA:10063.webp",
+    "source": "BA"
+  },
+  "daniel de blocq van scheltinga": {
+    "name": "Elphelt",
+    "img": "GFL:gfl_1002.jpg",
+    "source": "GFL"
+  },
+  "daniel fernandez crespo": {
+    "name": "Tanikaze",
+    "img": "AL:TanikazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "daniel moynihan": {
+    "name": "Melanite",
+    "img": "AK:char_4006_melnte.png",
+    "source": "AK"
+  },
+  "darcy riberio": {
+    "name": "Coppélia",
+    "img": "R1999:10127.webp",
+    "source": "R1999"
+  },
+  "dardo ortiz": {
+    "name": "Tosa",
+    "img": "AL:TosaShipyardIcon.png",
+    "source": "AL"
+  },
+  "david dacko": {
+    "name": "Nine-Tattoo Dragon Eliza",
+    "img": "FGO:servant367_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "david eccles": {
+    "name": "Phantom",
+    "img": "AK:char_250_phatom.png",
+    "source": "AK"
+  },
+  "david lansana": {
+    "name": "Isaac Netero",
+    "img": "SIE/SIE_Isaac_Netero.jpg",
+    "source": "REPO_GEN"
+  },
+  "david stirling": {
+    "name": "Integra Hellsing",
+    "img": "FEN/FEN_Integra_Hellsing.jpg",
+    "source": "REPO_GEN"
+  },
+  "dean rusk": {
+    "name": "Ho'olheyak",
+    "img": "AK:char_4027_heyak.png",
+    "source": "AK"
+  },
+  "degulai": {
+    "name": "Princeton",
+    "img": "AL:PrincetonShipyardIcon.png",
+    "source": "AL"
+  },
+  "demetrio bahas": {
+    "name": "Vector",
+    "img": "GFL:gfl_20.jpg",
+    "source": "GFL"
+  },
+  "demosthenes amos chilingutila": {
+    "name": "Okita J Sōji",
+    "img": "FGO:servant267_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "diego garces giraldo": {
+    "name": "Cerydra",
+    "img": "HSR:1412.png",
+    "source": "HSR"
+  },
+  "dimitrios ioannidis": {
+    "name": "Dolla",
+    "img": "NIKKE:c202.jpg",
+    "source": "NIKKE"
+  },
+  "dinmukhamed kunaev": {
+    "name": "Volume",
+    "img": "NIKKE:c431.jpg",
+    "source": "NIKKE"
+  },
+  "dino grandi": {
+    "name": "Arene",
+    "img": "AK:char_271_spikes.png",
+    "source": "AK"
+  },
+  "djuanda kartawidjaja": {
+    "name": "Ping Hai",
+    "img": "AL:Ping_HaiShipyardIcon.png",
+    "source": "AL"
+  },
+  "dmitry balashov": {
+    "name": "Gepard",
+    "img": "HSR:1104.png",
+    "source": "HSR"
+  },
+  "dmitry eremeev": {
+    "name": "XM8",
+    "img": "GFL:gfl_216.jpg",
+    "source": "GFL"
+  },
+  "dmitry likhachyov": {
+    "name": "KS-23",
+    "img": "GFL:gfl_158.jpg",
+    "source": "GFL"
+  },
+  "dmitry polyansky": {
+    "name": "Ballista",
+    "img": "GFL:gfl_204.jpg",
+    "source": "GFL"
+  },
+  "dmitry shepilov": {
+    "name": "Natasha",
+    "img": "HSR:1105.png",
+    "source": "HSR"
+  },
+  "dmitry tokarev": {
+    "name": "Porco Galliard",
+    "img": "OMS/OMS_Porco_Galliard.jpg",
+    "source": "REPO_GEN"
+  },
+  "dmitry volkogonov": {
+    "name": "FI M82",
+    "img": "GFL:gfl_297.jpg",
+    "source": "GFL"
+  },
+  "dmitry zakutnyy": {
+    "name": "IWS 2000",
+    "img": "GFL:gfl_148.jpg",
+    "source": "GFL"
+  },
+  "dmytro maivsky": {
+    "name": "Forbin",
+    "img": "AL:ForbinShipyardIcon.png",
+    "source": "AL"
+  },
+  "dmytro myron": {
+    "name": "L'Audacieux",
+    "img": "AL:L'AudacieuxShipyardIcon.png",
+    "source": "AL"
+  },
+  "do muoi": {
+    "name": "Mochizuki",
+    "img": "KC:31.png",
+    "source": "KC"
+  },
+  "dobrica cosic": {
+    "name": "Natsu Yutori",
+    "img": "BA:10029.webp",
+    "source": "BA"
+  },
+  "domingo iturbide": {
+    "name": "Manannán mac Lir",
+    "img": "FGO:servant336_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "dominique mbonyumutwa": {
+    "name": "Airi Kurimura",
+    "img": "BA:23000.webp",
+    "source": "BA"
+  },
+  "donald regan": {
+    "name": "Quartz",
+    "img": "AK:char_4063_quartz.png",
+    "source": "AK"
+  },
+  "donald rumsfeld": {
+    "name": "Coldshot",
+    "img": "AK:char_4104_coldst.png",
+    "source": "AK"
+  },
+  "donat dolgushin": {
+    "name": "SAF",
+    "img": "GFL:gfl_304.jpg",
+    "source": "GFL"
+  },
+  "donough brendan o malley": {
+    "name": "Manchester",
+    "img": "AL:ManchesterShipyardIcon.png",
+    "source": "AL"
+  },
+  "doug anthony": {
+    "name": "Hobby",
+    "img": "AL:HobbyShipyardIcon.png",
+    "source": "AL"
+  },
+  "douglas crawford": {
+    "name": "Ashigara",
+    "img": "AL:AshigaraShipyardIcon.png",
+    "source": "AL"
+  },
+  "douglas fraser": {
+    "name": "Almond",
+    "img": "AK:char_4105_almond.png",
+    "source": "AK"
+  },
+  "douglas henderson": {
+    "name": "Bailey",
+    "img": "AL:BaileyShipyardIcon.png",
+    "source": "AL"
+  },
+  "dragisa kasikovic": {
+    "name": "Mari Iochi",
+    "img": "BA:23008.webp",
+    "source": "BA"
+  },
+  "dragomir jovanovic": {
+    "name": "Ui Kozeki",
+    "img": "BA:10035.webp",
+    "source": "BA"
+  },
+  "dragutin keserovic": {
+    "name": "Hinata Wakaba",
+    "img": "BA:10036.webp",
+    "source": "BA"
+  },
+  "dragutin zelenovic": {
+    "name": "Kazusa Kyoyama",
+    "img": "BA:10049.webp",
+    "source": "BA"
+  },
+  "driss slaoui": {
+    "name": "Sumire Otohana",
+    "img": "BA:10012.webp",
+    "source": "BA"
+  },
+  "dusan ckrebic": {
+    "name": "Mine Aomori",
+    "img": "BA:10058.webp",
+    "source": "BA"
+  },
+  "dzhermen gvishiani": {
+    "name": "Pela",
+    "img": "HSR:1106.png",
+    "source": "HSR"
+  },
+  "ebenezer ako adjei": {
+    "name": "Shropshire",
+    "img": "AL:ShropshireShipyardIcon.png",
+    "source": "AL"
+  },
+  "eberhard kinzel": {
+    "name": "Cornelius Lutz",
+    "img": "CRN/CRN_Cornelius_Lutz.jpg",
+    "source": "REPO_GEN"
+  },
+  "eddie macateer": {
+    "name": "Sakawa",
+    "img": "AL:SakawaShipyardIcon.png",
+    "source": "AL"
+  },
+  "edgar tekere": {
+    "name": "Hamanami",
+    "img": "KC:484.png",
+    "source": "KC"
+  },
+  "edil sandoval moron": {
+    "name": "Kamikaze",
+    "img": "AL:KamikazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "edmond jouhaud": {
+    "name": "Sonetto",
+    "img": "R1999:10018.webp",
+    "source": "R1999"
+  },
+  "edmund muskie": {
+    "name": "Windflit",
+    "img": "AK:char_433_windft.png",
+    "source": "AK"
+  },
+  "edmund walter anstice": {
+    "name": "Bulldog",
+    "img": "AL:BulldogShipyardIcon.png",
+    "source": "AL"
+  },
+  "edna lott": {
+    "name": "Ramona",
+    "img": "R1999:10124.webp",
+    "source": "R1999"
+  },
+  "eduard wagner": {
+    "name": "Friedrich der Grosse",
+    "img": "GER/GER_Friedrich_der_Grosse.jpg",
+    "source": "REPO_GEN"
+  },
+  "eduardo acevedo alvarez": {
+    "name": "Tsubaki Kasuga",
+    "img": "BA:13009.webp",
+    "source": "BA"
+  },
+  "eduardo gamond": {
+    "name": "Sasaki Kojirō",
+    "img": "FGO:servant39_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "eduardo juan uriburu": {
+    "name": "Van Gogh",
+    "img": "FGO:servant295_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "eduardo r castro sanchez": {
+    "name": "Stheno",
+    "img": "FGO:servant41_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "eduardo rodriguez larreta": {
+    "name": "Umikaze",
+    "img": "AL:UmikazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "eduardo victor haedo": {
+    "name": "Kikyou Kiryuu",
+    "img": "BA:10083.webp",
+    "source": "BA"
+  },
+  "edward akufo addo": {
+    "name": "Sussex",
+    "img": "AL:SussexShipyardIcon.png",
+    "source": "AL"
+  },
+  "edward lansdale": {
+    "name": "Pinecone",
+    "img": "AK:char_440_pinecn.png",
+    "source": "AK"
+  },
+  "edward millward": {
+    "name": "Hermes",
+    "img": "AL:HermesShipyardIcon.png",
+    "source": "AL"
+  },
+  "edwin walker": {
+    "name": "Robin",
+    "img": "AK:char_451_robin.png",
+    "source": "AK"
+  },
+  "efrain gonzalez conzi": {
+    "name": "Unryuu",
+    "img": "AL:UnryuuShipyardIcon.png",
+    "source": "AL"
+  },
+  "egil aarvik": {
+    "name": "Stella Hoshii",
+    "img": "GFL:gfl_1020.jpg",
+    "source": "GFL"
+  },
+  "elijah masinde": {
+    "name": "Motoi",
+    "img": "LUO/LUO_Motoi.jpg",
+    "source": "REPO_GEN"
+  },
+  "elijah mudenda": {
+    "name": "Sagiri",
+    "img": "KC:480.png",
+    "source": "KC"
+  },
+  "elliot richardson": {
+    "name": "Beanstalk",
+    "img": "AK:char_452_bstalk.png",
+    "source": "AK"
+  },
+  "eloy gutierrez menoyo": {
+    "name": "Cissia",
+    "img": "ZZZ:cissia.webp",
+    "source": "ZZZ"
+  },
+  "emil meynen": {
+    "name": "Purifier",
+    "img": "AL:PurifierShipyardIcon.png",
+    "source": "AL"
+  },
+  "emil spiridonov": {
+    "name": "Langley II",
+    "img": "AL:Langley_IIShipyardIcon.png",
+    "source": "AL"
+  },
+  "emilio colombo": {
+    "name": "Executor",
+    "img": "AK:char_279_excu.png",
+    "source": "AK"
+  },
+  "emilio garrastazu medici": {
+    "name": "Paper Heron",
+    "img": "R1999:10119.webp",
+    "source": "R1999"
+  },
+  "emilio lussu": {
+    "name": "Angelina",
+    "img": "AK:char_291_aglina.png",
+    "source": "AK"
+  },
+  "emmanuel obetsebi lamptey": {
+    "name": "Terror",
+    "img": "AL:TerrorShipyardIcon.png",
+    "source": "AL"
+  },
+  "emrys roberts": {
+    "name": "Hero",
+    "img": "AL:HeroShipyardIcon.png",
+    "source": "AL"
+  },
+  "emrys thomas": {
+    "name": "Icarus",
+    "img": "AL:IcarusShipyardIcon.png",
+    "source": "AL"
+  },
+  "enrico berlinguer": {
+    "name": "Fiammetta",
+    "img": "AK:char_300_phenxi.png",
+    "source": "AK"
+  },
+  "enrique fuentes quintana": {
+    "name": "Blaze",
+    "img": "AK:char_017_huang.png",
+    "source": "AK"
+  },
+  "enrique gajardo villarroel": {
+    "name": "Mecha Eli-chan",
+    "img": "FGO:servant190_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "epifanio mendez fleitas": {
+    "name": "M1919A4",
+    "img": "GFL:gfl_80.jpg",
+    "source": "GFL"
+  },
+  "eric brown": {
+    "name": "Comet",
+    "img": "AL:CometShipyardIcon.png",
+    "source": "AL"
+  },
+  "eric devalle": {
+    "name": "m45",
+    "img": "GFL:gfl_33.jpg",
+    "source": "GFL"
+  },
+  "erich bauer": {
+    "name": "Promeia",
+    "img": "ZZZ:promeia.webp",
+    "source": "ZZZ"
+  },
+  "erich ehrlinger": {
+    "name": "Scáthach-Skaði",
+    "img": "FGO:servant215_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "erich schumann": {
+    "name": "Mysterious Heroine XX",
+    "img": "FGO:servant222_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "erkemen palkin": {
+    "name": "Bogatyr",
+    "img": "AL:BogatyrShipyardIcon.png",
+    "source": "AL"
+  },
+  "erkki salomaa": {
+    "name": "Lopera",
+    "img": "R1999:10090.webp",
+    "source": "R1999"
+  },
+  "erling lorentzen": {
+    "name": "Alma Armas",
+    "img": "GFL:gfl_1021.jpg",
+    "source": "GFL"
+  },
+  "ernest voznesensky": {
+    "name": "Fedorov Avtomat",
+    "img": "GFL:gfl_335.jpg",
+    "source": "GFL"
+  },
+  "ernesto geisel": {
+    "name": "Cornerstone",
+    "img": "R1999:10131.webp",
+    "source": "R1999"
+  },
+  "ernesto massi": {
+    "name": "Ambriel",
+    "img": "AK:char_302_glaze.png",
+    "source": "AK"
+  },
+  "ernesto sanmartino": {
+    "name": "Jing Ke",
+    "img": "FGO:servant42_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "ernst durrfeld": {
+    "name": "Épée",
+    "img": "AL:ÉpéeShipyardIcon.png",
+    "source": "AL"
+  },
+  "ernst herman van rappard": {
+    "name": "Kiana",
+    "img": "GFL:gfl_1003.jpg",
+    "source": "GFL"
+  },
+  "ernst herrmann": {
+    "name": "Sitonai",
+    "img": "FGO:servant224_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "ernst klasing": {
+    "name": "Shi Huang Di",
+    "img": "FGO:servant229_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "ernst ludwig leyser": {
+    "name": "Gd DSR-50",
+    "img": "GFL:gfl_179.jpg",
+    "source": "GFL"
+  },
+  "ernst von bonninghausen": {
+    "name": "Bronya",
+    "img": "GFL:gfl_1005.jpg",
+    "source": "GFL"
+  },
+  "erwin rommel": {
+    "name": "Hiei",
+    "img": "AL:HieiShipyardIcon.png",
+    "source": "AL"
+  },
+  "erwin weinmann": {
+    "name": "Gr MG23",
+    "img": "GFL:gfl_195.jpg",
+    "source": "GFL"
+  },
+  "eugen ott": {
+    "name": "Welt",
+    "img": "HSR:1004.png",
+    "source": "HSR"
+  },
+  "eugenio ales perez": {
+    "name": "Nagao Kagetora",
+    "img": "FGO:servant252_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "euler bentes monteiro": {
+    "name": "Lorentz Butterfly",
+    "img": "R1999:10122.webp",
+    "source": "R1999"
+  },
+  "eustace george willis": {
+    "name": "Crescent",
+    "img": "AL:CrescentShipyardIcon.png",
+    "source": "AL"
+  },
+  "evandro lins e silva": {
+    "name": "Cheng Heguang",
+    "img": "R1999:10121.webp",
+    "source": "R1999"
+  },
+  "evgeny messner": {
+    "name": "Type95",
+    "img": "GFL:gfl_129.jpg",
+    "source": "GFL"
+  },
+  "evgeny pitovranov": {
+    "name": "SM-1",
+    "img": "GFL:gfl_217.jpg",
+    "source": "GFL"
+  },
+  "evgeny sadovsky": {
+    "name": "Shipka",
+    "img": "GFL:gfl_150.jpg",
+    "source": "GFL"
+  },
+  "evsei agron": {
+    "name": "Teruzuki",
+    "img": "KC:422.png",
+    "source": "KC"
+  },
+  "ezaki masumi": {
+    "name": "Tsukinogi",
+    "img": "AK:char_343_tknogi.png",
+    "source": "AK"
+  },
+  "ezequiel alfredo martinez": {
+    "name": "Phantom of the Opera",
+    "img": "FGO:servant44_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "fahri koruturk": {
+    "name": "Ayane Okusora",
+    "img": "BA:23005.webp",
+    "source": "BA"
+  },
+  "farman salmanov": {
+    "name": "P226",
+    "img": "GFL:gfl_186.jpg",
+    "source": "GFL"
+  },
+  "faure chomon mediavilla": {
+    "name": "Claret",
+    "img": "ZZZ:claret.webp",
+    "source": "ZZZ"
+  },
+  "faustino harrison": {
+    "name": "Unzen",
+    "img": "AL:UnzenShipyardIcon.png",
+    "source": "AL"
+  },
+  "faydang lobliayao": {
+    "name": "JS05",
+    "img": "GFL:gfl_192.jpg",
+    "source": "GFL"
+  },
+  "federico bigi": {
+    "name": "I-19",
+    "img": "AL:I-19ShipyardIcon.png",
+    "source": "AL"
+  },
+  "federico gomez de salazar": {
+    "name": "Szayelaporro Grantz",
+    "img": "SLG/SLG_Szayelaporro_Grantz.jpg",
+    "source": "REPO_GEN"
+  },
+  "federico pinedo": {
+    "name": "Mata Hari",
+    "img": "FGO:servant45_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "fedor von bock": {
+    "name": "Kirishima",
+    "img": "AL:KirishimaShipyardIcon.png",
+    "source": "AL"
+  },
+  "felipe matarranz gonzalez": {
+    "name": "Sabo",
+    "img": "TBA/TBA_Sabo.jpg",
+    "source": "REPO_GEN"
+  },
+  "felipe pazos roque": {
+    "name": "Corin",
+    "img": "ZZZ:corin.webp",
+    "source": "ZZZ"
+  },
+  "felipe ximenez de sandoval": {
+    "name": "Belorta",
+    "img": "NIKKE:c060.jpg",
+    "source": "NIKKE"
+  },
+  "felix roland moumie": {
+    "name": "Britomart",
+    "img": "FGO:servant368_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "ferdinand catlos": {
+    "name": "Gretel Jeckeln",
+    "img": "SLO/SLO_Gretel_Jeckeln.jpg",
+    "source": "REPO_GEN"
+  },
+  "ferdinand schorner": {
+    "name": "Erika Itsumi",
+    "img": "GER/GER_Erika_Itsumi.jpg",
+    "source": "REPO_GEN"
+  },
+  "feridun cemal erkin": {
+    "name": "Shiroko Terror Sunaookami",
+    "img": "BA:10100.webp",
+    "source": "BA"
+  },
+  "ferit melen": {
+    "name": "Magal",
+    "img": "GFL:gfl_258.jpg",
+    "source": "GFL"
+  },
+  "fernand rouleau": {
+    "name": "Bois Belleau",
+    "img": "AL:Bois_BelleauShipyardIcon.png",
+    "source": "AL"
+  },
+  "fernando amadeo baldrich": {
+    "name": "Heracles",
+    "img": "FGO:servant47_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "fernando belfort bethlem": {
+    "name": "Satoshi Batista",
+    "img": "GUC/GUC_Satoshi_Batista.jpg",
+    "source": "REPO_GEN"
+  },
+  "fernando de santiago y diaz de mendivil": {
+    "name": "Myrrh",
+    "img": "AK:char_117_myrrh.png",
+    "source": "AK"
+  },
+  "fernando dos santos costa": {
+    "name": "Soldier FA",
+    "img": "NIKKE:c301.jpg",
+    "source": "NIKKE"
+  },
+  "fernando gutierrez barrios": {
+    "name": "San Francisco",
+    "img": "AL:San_FranciscoShipyardIcon.png",
+    "source": "AL"
+  },
+  "fernando herrero tejedor": {
+    "name": "Hibiscus",
+    "img": "AK:char_120_hibisc.png",
+    "source": "AK"
+  },
+  "fernando maria castiella": {
+    "name": "Lava",
+    "img": "AK:char_121_lava.png",
+    "source": "AK"
+  },
+  "fernando queiroga": {
+    "name": "Soldier OW",
+    "img": "NIKKE:c306.jpg",
+    "source": "NIKKE"
+  },
+  "fidel carazo hernandez": {
+    "name": "Zhu Yuan",
+    "img": "ZZZ:zhu-yuan.webp",
+    "source": "ZZZ"
+  },
+  "filinto muller": {
+    "name": "Brume",
+    "img": "R1999:10116.webp",
+    "source": "R1999"
+  },
+  "finn thrana": {
+    "name": "Dana Zane",
+    "img": "GFL:gfl_1022.jpg",
+    "source": "GFL"
+  },
+  "flax katoba musopole": {
+    "name": "Ethan",
+    "img": "RMB/RMB_Ethan.jpg",
+    "source": "REPO_GEN"
+  },
+  "flor vasilyev": {
+    "name": "Laplace",
+    "img": "NIKKE:c100.jpg",
+    "source": "NIKKE"
+  },
+  "forbes burnham": {
+    "name": "Jenkins",
+    "img": "AL:JenkinsShipyardIcon.png",
+    "source": "AL"
+  },
+  "francesc cairat i freixes": {
+    "name": "SAA",
+    "img": "GFL:gfl_1.jpg",
+    "source": "GFL"
+  },
+  "francesco balsimelli": {
+    "name": "I-25",
+    "img": "AL:I-25ShipyardIcon.png",
+    "source": "AL"
+  },
+  "francis bout de l an": {
+    "name": "MAT-49",
+    "img": "GFL:gfl_280.jpg",
+    "source": "GFL"
+  },
+  "francis mcfadzean": {
+    "name": "Cygnet",
+    "img": "AL:CygnetShipyardIcon.png",
+    "source": "AL"
+  },
+  "francis pym": {
+    "name": "Reed",
+    "img": "AK:char_261_sddrag.png",
+    "source": "AK"
+  },
+  "francisco franco": {
+    "name": "Product 08",
+    "img": "NIKKE:c302.jpg",
+    "source": "NIKKE"
+  },
+  "francisco gilmet": {
+    "name": "Pina Asahina",
+    "img": "BA:16004.webp",
+    "source": "BA"
+  },
+  "francisco javier alvajar": {
+    "name": "Vesti",
+    "img": "NIKKE:c091.jpg",
+    "source": "NIKKE"
+  },
+  "francisco manrique": {
+    "name": "Lu Bu Fengxian",
+    "img": "FGO:servant49_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "francisco mendes": {
+    "name": "Frima",
+    "img": "NIKKE:c142.jpg",
+    "source": "NIKKE"
+  },
+  "francisco negrao de lima": {
+    "name": "Beryl",
+    "img": "R1999:10115.webp",
+    "source": "R1999"
+  },
+  "francisco sousa tavares": {
+    "name": "LWMMG",
+    "img": "GFL:gfl_81.jpg",
+    "source": "GFL"
+  },
+  "francois brigneau": {
+    "name": "MAS-38",
+    "img": "GFL:gfl_301.jpg",
+    "source": "GFL"
+  },
+  "francois didier gregh": {
+    "name": "William D. Porter",
+    "img": "AL:William_D._PorterShipyardIcon.png",
+    "source": "AL"
+  },
+  "francois lehideux": {
+    "name": "Matilda",
+    "img": "R1999:10036.webp",
+    "source": "R1999"
+  },
+  "frank aiken": {
+    "name": "Matchless",
+    "img": "AL:MatchlessShipyardIcon.png",
+    "source": "AL"
+  },
+  "frans seda": {
+    "name": "Tai Yuan",
+    "img": "AL:Tai_YuanShipyardIcon.png",
+    "source": "AL"
+  },
+  "franz halder": {
+    "name": "Willibald Joachim von Merkatz",
+    "img": "CRN/CRN_Willibald_Joachim_von_Merkatz.jpg",
+    "source": "REPO_GEN"
+  },
+  "franz novak": {
+    "name": "512",
+    "img": "GFL:gfl_326.jpg",
+    "source": "GFL"
+  },
+  "franz six": {
+    "name": "Aeon ★ Aha",
+    "img": "HSR:1511.png",
+    "source": "HSR"
+  },
+  "franz walter stahlecker": {
+    "name": "Megu Shimokura",
+    "img": "BA:10060.webp",
+    "source": "BA"
+  },
+  "frederic rambonnet": {
+    "name": "XM3",
+    "img": "GFL:gfl_200.jpg",
+    "source": "GFL"
+  },
+  "friedrich christiansen": {
+    "name": "Model 99",
+    "img": "GFL:gfl_334.jpg",
+    "source": "GFL"
+  },
+  "friedrich freiherr von broich": {
+    "name": "Misha",
+    "img": "HSR:1312.png",
+    "source": "HSR"
+  },
+  "friedrich jeckeln": {
+    "name": "Weser",
+    "img": "OST/OST_Weser.jpg",
+    "source": "REPO_GEN"
+  },
+  "friedrich karl vialon": {
+    "name": "Kasumi Kinugawa",
+    "img": "BA:10078.webp",
+    "source": "BA"
+  },
+  "friedrich thielen": {
+    "name": "Gepard M1",
+    "img": "GFL:gfl_201.jpg",
+    "source": "GFL"
+  },
+  "friedrich wilhelm muller": {
+    "name": "Ibuki Tanga",
+    "img": "BA:16014.webp",
+    "source": "BA"
+  },
+  "friedrich wimmer": {
+    "name": "De Lisle",
+    "img": "GFL:gfl_337.jpg",
+    "source": "GFL"
+  },
+  "fritz bayerlein": {
+    "name": "Scharnhorst",
+    "img": "GER/GER_Scharnhorst.jpg",
+    "source": "REPO_GEN"
+  },
+  "fritz freitag": {
+    "name": "MP-443",
+    "img": "GFL:gfl_220.jpg",
+    "source": "GFL"
+  },
+  "fritz grutter": {
+    "name": "Kazagumo",
+    "img": "AL:KazagumoShipyardIcon.png",
+    "source": "AL"
+  },
+  "fritz kolbe": {
+    "name": "MP-448",
+    "img": "GFL:gfl_232.jpg",
+    "source": "GFL"
+  },
+  "fritz sauckel": {
+    "name": "Gr MG36",
+    "img": "GFL:gfl_263.jpg",
+    "source": "GFL"
+  },
+  "fritz schmidt": {
+    "name": "TKB-408",
+    "img": "GFL:gfl_340.jpg",
+    "source": "GFL"
+  },
+  "fujita iwao": {
+    "name": "Hamakaze",
+    "img": "AL:HamakazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "fujiyama aiichiro": {
+    "name": "Saga",
+    "img": "AK:char_362_saga.png",
+    "source": "AK"
+  },
+  "fukuda takeo": {
+    "name": "Kazemaru",
+    "img": "AK:char_4016_kazema.png",
+    "source": "AK"
+  },
+  "funada naka": {
+    "name": "Akafuyu",
+    "img": "AK:char_475_akafyu.png",
+    "source": "AK"
+  },
+  "fyodor bogatyrchuk": {
+    "name": "M500",
+    "img": "GFL:gfl_154.jpg",
+    "source": "GFL"
+  },
+  "fyodor kulakov": {
+    "name": "HMG21",
+    "img": "GFL:gfl_208.jpg",
+    "source": "GFL"
+  },
+  "fyodor okhlopov": {
+    "name": "Gepard Landau",
+    "img": "YAK/YAK_Gepard_Landau.jpg",
+    "source": "REPO_GEN"
+  },
+  "gabbas gimatdinov": {
+    "name": "Kuroshio",
+    "img": "AL:KuroshioShipyardIcon.png",
+    "source": "AL"
+  },
+  "gabdelbary isaev": {
+    "name": "Baobhan Sith",
+    "img": "FGO:servant311_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "gabriel terra ilarraz": {
+    "name": "Uranami",
+    "img": "AL:UranamiShipyardIcon.png",
+    "source": "AL"
+  },
+  "gaetano rasi": {
+    "name": "Archetto",
+    "img": "AK:char_332_archet.png",
+    "source": "AK"
+  },
+  "gaositwe k t chiepe": {
+    "name": "Xu Fu",
+    "img": "FGO:servant352_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "gennady voronov": {
+    "name": "Clara",
+    "img": "HSR:1107.png",
+    "source": "HSR"
+  },
+  "gennady yanayev": {
+    "name": "Maiden",
+    "img": "NIKKE:c181.jpg",
+    "source": "NIKKE"
+  },
+  "georg ferdinand duckwitz": {
+    "name": "Huntsworn Lilya",
+    "img": "R1999:10136.webp",
+    "source": "R1999"
+  },
+  "georg leibbrandt": {
+    "name": "Gr HK33",
+    "img": "GFL:gfl_265.jpg",
+    "source": "GFL"
+  },
+  "george dayan": {
+    "name": "Sweetheart",
+    "img": "R1999:10008.webp",
+    "source": "R1999"
+  },
+  "george kettmann": {
+    "name": "Theresa",
+    "img": "GFL:gfl_1006.jpg",
+    "source": "GFL"
+  },
+  "george leslie": {
+    "name": "Devonshire",
+    "img": "AL:DevonshireShipyardIcon.png",
+    "source": "AL"
+  },
+  "george schultz": {
+    "name": "Roberta",
+    "img": "AK:char_484_robrta.png",
+    "source": "AK"
+  },
+  "georges paul wagner": {
+    "name": "Frostleaf",
+    "img": "AK:char_193_frostl.png",
+    "source": "AK"
+  },
+  "georges pompidou": {
+    "name": "Soldier 0 Anby",
+    "img": "ZZZ:soldier-0-anby.webp",
+    "source": "ZZZ"
+  },
+  "georgiy zagaynov": {
+    "name": "Type97",
+    "img": "GFL:gfl_130.jpg",
+    "source": "GFL"
+  },
+  "georgy boltayev": {
+    "name": "P22",
+    "img": "GFL:gfl_242.jpg",
+    "source": "GFL"
+  },
+  "georgy dzhakelli": {
+    "name": "Meru Himeki",
+    "img": "BA:10075.webp",
+    "source": "BA"
+  },
+  "georgy shakhnazarov": {
+    "name": "Hook",
+    "img": "HSR:1109.png",
+    "source": "HSR"
+  },
+  "georgy sviridov": {
+    "name": "RMB-93",
+    "img": "GFL:gfl_159.jpg",
+    "source": "GFL"
+  },
+  "gerald ford": {
+    "name": "Corroserum",
+    "img": "AK:char_489_serum.png",
+    "source": "AK"
+  },
+  "gerard elie lescot": {
+    "name": "Nihilister",
+    "img": "NIKKE:c261.jpg",
+    "source": "NIKKE"
+  },
+  "gerard kango ouedraogo": {
+    "name": "Amor",
+    "img": "FGO:servant305_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "gerhard homuth": {
+    "name": "Space Ishtar",
+    "img": "FGO:servant268_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "gerhard klopfer": {
+    "name": "Kongou",
+    "img": "AL:KongouShipyardIcon.png",
+    "source": "AL"
+  },
+  "gerhard schroder": {
+    "name": "MP41",
+    "img": "GFL:gfl_267.jpg",
+    "source": "GFL"
+  },
+  "germinal esgleas": {
+    "name": "Argenti",
+    "img": "HSR:1302.png",
+    "source": "HSR"
+  },
+  "gerry fitt": {
+    "name": "Sendai",
+    "img": "AL:SendaiShipyardIcon.png",
+    "source": "AL"
+  },
+  "gheorghe zane": {
+    "name": "UKM-2000",
+    "img": "GFL:gfl_254.jpg",
+    "source": "GFL"
+  },
+  "giacomo acerbo": {
+    "name": "Suzuran",
+    "img": "AK:char_358_lisa.png",
+    "source": "AK"
+  },
+  "gilberto guardia": {
+    "name": "M1 Garand",
+    "img": "GFL:gfl_34.jpg",
+    "source": "GFL"
+  },
+  "giorgio amendola": {
+    "name": "Spuria",
+    "img": "AK:char_4015_spuria.png",
+    "source": "AK"
+  },
+  "giorgio liuzzi": {
+    "name": "iDoll Sun",
+    "img": "NIKKE:c308.jpg",
+    "source": "NIKKE"
+  },
+  "giovanni roberti": {
+    "name": "Enforcer",
+    "img": "AK:char_4036_forcer.png",
+    "source": "AK"
+  },
+  "giulio andreotti": {
+    "name": "Alberto di Giussano",
+    "img": "AL:Alberto_di_GiussanoShipyardIcon.png",
+    "source": "AL"
+  },
+  "giuseppe pella": {
+    "name": "Aroma",
+    "img": "AK:char_446_aroma.png",
+    "source": "AK"
+  },
+  "giuseppe saragat": {
+    "name": "Insider",
+    "img": "AK:char_498_inside.png",
+    "source": "AK"
+  },
+  "gleb rahr": {
+    "name": "EVO 3",
+    "img": "GFL:gfl_131.jpg",
+    "source": "GFL"
+  },
+  "gleb vanak": {
+    "name": "Maryland",
+    "img": "AL:MarylandShipyardIcon.png",
+    "source": "AL"
+  },
+  "glen h taylor": {
+    "name": "Alabama",
+    "img": "AL:AlabamaShipyardIcon.png",
+    "source": "AL"
+  },
+  "gobulo runqi": {
+    "name": "Qiubai",
+    "img": "AK:char_4082_qiubai.png",
+    "source": "AK"
+  },
+  "godefroid munongo": {
+    "name": "Topaz & Numby",
+    "img": "HSR:1112.png",
+    "source": "HSR"
+  },
+  "golbery do couto e silva": {
+    "name": "Corvus",
+    "img": "R1999:10114.webp",
+    "source": "R1999"
+  },
+  "gordon ingram": {
+    "name": "Momiji Akiizumi",
+    "img": "BA:13013.webp",
+    "source": "BA"
+  },
+  "gottlob berger": {
+    "name": "SUB-2000",
+    "img": "GFL:gfl_327.jpg",
+    "source": "GFL"
+  },
+  "gregoire kayibanda": {
+    "name": "Hanae Asagao",
+    "img": "BA:23002.webp",
+    "source": "BA"
+  },
+  "gregorio lopez raimundo": {
+    "name": "Dr. Ratio",
+    "img": "HSR:1305.png",
+    "source": "HSR"
+  },
+  "grigory boyarinov": {
+    "name": "Bertholdt Hoover",
+    "img": "OMS/OMS_Bertholdt_Hoover.jpg",
+    "source": "REPO_GEN"
+  },
+  "grigory grinko": {
+    "name": "R93",
+    "img": "GFL:gfl_266.jpg",
+    "source": "GFL"
+  },
+  "grigory shambarov": {
+    "name": "M590",
+    "img": "GFL:gfl_155.jpg",
+    "source": "GFL"
+  },
+  "grigory sivkov": {
+    "name": "SPAS-12",
+    "img": "GFL:gfl_162.jpg",
+    "source": "GFL"
+  },
+  "gu ciheng": {
+    "name": "Wind Chimes",
+    "img": "AK:char_4083_chimes.png",
+    "source": "AK"
+  },
+  "guadalupe salcedo unda": {
+    "name": "Orga Itsuka",
+    "img": "CLL/CLL_Orga_Itsuka.jpg",
+    "source": "REPO_GEN"
+  },
+  "guilherme almor de alpoim calvao": {
+    "name": "Amity",
+    "img": "GNS/GNS_Amity.jpg",
+    "source": "REPO_GEN"
+  },
+  "guillermo borda": {
+    "name": "Sakata Kintoki",
+    "img": "FGO:servant51_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "guillermo estevez boero": {
+    "name": "Kiyohime",
+    "img": "FGO:servant56_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "guillermo leon valencia munoz": {
+    "name": "Silver Wolf LV.999",
+    "img": "HSR:1506.png",
+    "source": "HSR"
+  },
+  "gulbrand lunde": {
+    "name": "Rico",
+    "img": "GFL:gfl_1024.jpg",
+    "source": "GFL"
+  },
+  "gulyam aliev": {
+    "name": "Kitakaze",
+    "img": "AL:KitakazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "gunter d alquen": {
+    "name": "Mecklenburg",
+    "img": "AL:MecklenburgShipyardIcon.png",
+    "source": "AL"
+  },
+  "gunther altenburg": {
+    "name": "Mika Misono",
+    "img": "BA:10059.webp",
+    "source": "BA"
+  },
+  "gunther prohl": {
+    "name": "Makoto Hanuma",
+    "img": "BA:20033.webp",
+    "source": "BA"
+  },
+  "gustav heinemann": {
+    "name": "Mogami",
+    "img": "AL:MogamiShipyardIcon.png",
+    "source": "AL"
+  },
+  "gustav schlotterer": {
+    "name": "TB",
+    "img": "AL:TBShipyardIcon.png",
+    "source": "AL"
+  },
+  "gustavo adolfo giro": {
+    "name": "Sherlock Holmes",
+    "img": "FGO:servant173_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "gustavo diaz ordaz": {
+    "name": "Seattle",
+    "img": "AL:SeattleShipyardIcon.png",
+    "source": "AL"
+  },
+  "gwilym lloyd george": {
+    "name": "Isokaze",
+    "img": "AL:IsokazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "gwynfor evans": {
+    "name": "Isuzu",
+    "img": "AL:IsuzuShipyardIcon.png",
+    "source": "AL"
+  },
+  "hamengkubuwono ix": {
+    "name": "Ting An",
+    "img": "AL:Ting_AnShipyardIcon.png",
+    "source": "AL"
+  },
+  "han yunjie": {
+    "name": "Wanqing",
+    "img": "AK:char_4119_wanqin.png",
+    "source": "AK"
+  },
+  "hanns albin rauter": {
+    "name": "Himeko",
+    "img": "GFL:gfl_1007.jpg",
+    "source": "GFL"
+  },
+  "hans adolf prutzmann": {
+    "name": "Gr P30",
+    "img": "GFL:gfl_269.jpg",
+    "source": "GFL"
+  },
+  "hans cramer": {
+    "name": "Kirara Yozakura",
+    "img": "BA:10093.webp",
+    "source": "BA"
+  },
+  "hans fischbock": {
+    "name": "FO-12",
+    "img": "GFL:gfl_350.jpg",
+    "source": "GFL"
+  },
+  "hans gewecke": {
+    "name": "C96",
+    "img": "GFL:gfl_12.jpg",
+    "source": "GFL"
+  },
+  "hans globke": {
+    "name": "U-1206",
+    "img": "AL:U-1206ShipyardIcon.png",
+    "source": "AL"
+  },
+  "hans heinrich herwarth von bittenfield": {
+    "name": "StG-940",
+    "img": "GFL:gfl_314.jpg",
+    "source": "GFL"
+  },
+  "hans kehrl": {
+    "name": "Fubuki",
+    "img": "AL:FubukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "hans linthorst homan": {
+    "name": "Nova",
+    "img": "GFL:gfl_352.jpg",
+    "source": "GFL"
+  },
+  "hans otto brautigam": {
+    "name": "Semmelweis",
+    "img": "R1999:10077.webp",
+    "source": "R1999"
+  },
+  "hans skarphagen": {
+    "name": "Claes",
+    "img": "GFL:gfl_1026.jpg",
+    "source": "GFL"
+  },
+  "hans von herwath": {
+    "name": "Gr MP5",
+    "img": "GFL:gfl_26.jpg",
+    "source": "GFL"
+  },
+  "harold keith thompson": {
+    "name": "Albacore",
+    "img": "AL:AlbacoreShipyardIcon.png",
+    "source": "AL"
+  },
+  "harry truman": {
+    "name": "Anchorage",
+    "img": "AL:AnchorageShipyardIcon.png",
+    "source": "AL"
+  },
+  "hassan pakravan": {
+    "name": "Sin",
+    "img": "NIKKE:c401.jpg",
+    "source": "NIKKE"
+  },
+  "hasso von manteuffel": {
+    "name": "Consort Yu",
+    "img": "FGO:servant230_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "hastings kamuzu banda": {
+    "name": "Vendela",
+    "img": "RMB/RMB_Vendela.jpg",
+    "source": "REPO_GEN"
+  },
+  "hatoyama ichiro": {
+    "name": "Kirara",
+    "img": "AK:char_478_kirara.png",
+    "source": "AK"
+  },
+  "hattori takushiro": {
+    "name": "Abukuma",
+    "img": "AL:AbukumaShipyardIcon.png",
+    "source": "AL"
+  },
+  "hector grauert": {
+    "name": "Kaede Isami",
+    "img": "BA:20015.webp",
+    "source": "BA"
+  },
+  "hector hidalgo sola": {
+    "name": "Tamamo Cat",
+    "img": "FGO:servant58_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "hector luisi": {
+    "name": "Izuna Kuda",
+    "img": "BA:10014.webp",
+    "source": "BA"
+  },
+  "hector sandler": {
+    "name": "Orion",
+    "img": "FGO:servant60_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "heinrich muller": {
+    "name": "U-31",
+    "img": "AL:U-31ShipyardIcon.png",
+    "source": "AL"
+  },
+  "heinrich trettner": {
+    "name": "Z52",
+    "img": "GER/GER_Z52.jpg",
+    "source": "REPO_GEN"
+  },
+  "heinz brucher": {
+    "name": "Hōzōin Inshun",
+    "img": "FGO:servant186_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "helio beltrao": {
+    "name": "Marsha",
+    "img": "R1999:10117.webp",
+    "source": "R1999"
+  },
+  "helio pennafort": {
+    "name": "Noah",
+    "img": "NIKKE:c232.jpg",
+    "source": "NIKKE"
+  },
+  "helmut schmidt": {
+    "name": "U-552",
+    "img": "AL:U-552ShipyardIcon.png",
+    "source": "AL"
+  },
+  "hendrik cornelis": {
+    "name": "Snow White",
+    "img": "NIKKE:c220.jpg",
+    "source": "NIKKE"
+  },
+  "hendrik koot": {
+    "name": "Seele",
+    "img": "GFL:gfl_1008.jpg",
+    "source": "GFL"
+  },
+  "henning albert boilesen": {
+    "name": "Sentinel",
+    "img": "R1999:10108.webp",
+    "source": "R1999"
+  },
+  "henning von tresckow": {
+    "name": "Gneisenau",
+    "img": "GER/GER_Gneisenau.jpg",
+    "source": "REPO_GEN"
+  },
+  "henrik rogstad": {
+    "name": "Angelica",
+    "img": "GFL:gfl_1027.jpg",
+    "source": "GFL"
+  },
+  "henry cabot lodge jr": {
+    "name": "Archerfish",
+    "img": "AL:ArcherfishShipyardIcon.png",
+    "source": "AL"
+  },
+  "henry coston": {
+    "name": "Ceobe",
+    "img": "AK:char_2013_cerber.png",
+    "source": "AK"
+  },
+  "henry fajemirokun": {
+    "name": "Mizuho",
+    "img": "KC:451.png",
+    "source": "KC"
+  },
+  "henry fowler": {
+    "name": "Arizona",
+    "img": "AL:ArizonaShipyardIcon.png",
+    "source": "AL"
+  },
+  "henry kissinger": {
+    "name": "Astoria",
+    "img": "AL:AstoriaShipyardIcon.png",
+    "source": "AL"
+  },
+  "henry mucci": {
+    "name": "Atlanta",
+    "img": "AL:AtlantaShipyardIcon.png",
+    "source": "AL"
+  },
+  "henry schmitt": {
+    "name": "Kii",
+    "img": "AL:KiiShipyardIcon.png",
+    "source": "AL"
+  },
+  "herbert jankuhn": {
+    "name": "Yagyū Munenori",
+    "img": "FGO:servant187_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "herbert otto gille": {
+    "name": "Tirpitz",
+    "img": "GER/GER_Tirpitz.jpg",
+    "source": "REPO_GEN"
+  },
+  "heriberto schwartau eskildsen": {
+    "name": "Evernight",
+    "img": "HSR:1413.png",
+    "source": "HSR"
+  },
+  "herman phleger": {
+    "name": "Independence",
+    "img": "AL:IndependenceShipyardIcon.png",
+    "source": "AL"
+  },
+  "hermann goring": {
+    "name": "U-557",
+    "img": "AL:U-557ShipyardIcon.png",
+    "source": "AL"
+  },
+  "hermann hocherl": {
+    "name": "Isolde",
+    "img": "R1999:10072.webp",
+    "source": "R1999"
+  },
+  "hermann josef abs": {
+    "name": "Z13",
+    "img": "AL:Z13ShipyardIcon.png",
+    "source": "AL"
+  },
+  "hermes lima": {
+    "name": "Rubuska",
+    "img": "R1999:10113.webp",
+    "source": "R1999"
+  },
+  "herminio da palma inacio": {
+    "name": "Hifumi Ajitani",
+    "img": "BA:10003.webp",
+    "source": "BA"
+  },
+  "hernan jaramillo ocampo": {
+    "name": "Cyrene",
+    "img": "HSR:1415.png",
+    "source": "HSR"
+  },
+  "hernan pujato": {
+    "name": "Paul Bunyan",
+    "img": "FGO:servant174_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "hezekiah ochuka": {
+    "name": "Atsui",
+    "img": "LUO/LUO_Atsui.jpg",
+    "source": "REPO_GEN"
+  },
+  "hinrich lohse": {
+    "name": "Gr MP7",
+    "img": "GFL:gfl_28.jpg",
+    "source": "GFL"
+  },
+  "hissene habre": {
+    "name": "Gallagher",
+    "img": "HSR:1301.png",
+    "source": "HSR"
+  },
+  "homero martinez montero": {
+    "name": "Uzuki",
+    "img": "AL:UzukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "horikiri zenjiro": {
+    "name": "Agano",
+    "img": "AL:AganoShipyardIcon.png",
+    "source": "AL"
+  },
+  "horst bohme": {
+    "name": "Ju Fufu",
+    "img": "ZZZ:ju-fufu.webp",
+    "source": "ZZZ"
+  },
+  "hossein fardoust": {
+    "name": "Elam",
+    "img": "PER/PER_Elam.jpg",
+    "source": "REPO_GEN"
+  },
+  "howard beale": {
+    "name": "Indiana",
+    "img": "AL:IndianaShipyardIcon.png",
+    "source": "AL"
+  },
+  "hubert lambert": {
+    "name": "Melantha",
+    "img": "AK:char_208_melan.png",
+    "source": "AK"
+  },
+  "hugh jenkins": {
+    "name": "Izumo",
+    "img": "AL:IzumoShipyardIcon.png",
+    "source": "AL"
+  },
+  "hugo b margain": {
+    "name": "San Jacinto",
+    "img": "AL:San_JacintoShipyardIcon.png",
+    "source": "AL"
+  },
+  "humberto gonzalez narvaez": {
+    "name": "Sparxie",
+    "img": "HSR:1501.png",
+    "source": "HSR"
+  },
+  "iain maccormick": {
+    "name": "Drake",
+    "img": "AL:DrakeShipyardIcon.png",
+    "source": "AL"
+  },
+  "iain maxwell stewart": {
+    "name": "Eagle",
+    "img": "AL:EagleShipyardIcon.png",
+    "source": "AL"
+  },
+  "iain sproat": {
+    "name": "Echo",
+    "img": "AL:EchoShipyardIcon.png",
+    "source": "AL"
+  },
+  "ian cardozo": {
+    "name": "Senji Muramasa",
+    "img": "FGO:servant302_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "ian oliver": {
+    "name": "Eldridge",
+    "img": "AL:EldridgeShipyardIcon.png",
+    "source": "AL"
+  },
+  "ian paisley": {
+    "name": "Shigure",
+    "img": "AL:ShigureShipyardIcon.png",
+    "source": "AL"
+  },
+  "ibrahim ibn umaru": {
+    "name": "Nemo",
+    "img": "FGO:servant296_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "ibrahima sarr": {
+    "name": "Mashiro Shizuyama",
+    "img": "BA:20003.webp",
+    "source": "BA"
+  },
+  "ibuka masaru": {
+    "name": "Sora",
+    "img": "AK:char_101_sora.png",
+    "source": "AK"
+  },
+  "ichimada hisado": {
+    "name": "Akashi",
+    "img": "AL:AkashiShipyardIcon.png",
+    "source": "AL"
+  },
+  "ieu koeus": {
+    "name": "Harbin",
+    "img": "AL:HarbinShipyardIcon.png",
+    "source": "AL"
+  },
+  "ignacio avalos": {
+    "name": "Tamamo no Mae",
+    "img": "FGO:servant62_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "ignatius kutu acheampong": {
+    "name": "Onyankopon",
+    "img": "GHA/GHA_Onyankopon.jpg",
+    "source": "REPO_GEN"
+  },
+  "igor birman": {
+    "name": "Type59",
+    "img": "GFL:gfl_132.jpg",
+    "source": "GFL"
+  },
+  "igor kovalchuk koval": {
+    "name": "Tokarev",
+    "img": "GFL:gfl_6.jpg",
+    "source": "GFL"
+  },
+  "igor kurchatov": {
+    "name": "Lynx",
+    "img": "HSR:1110.png",
+    "source": "HSR"
+  },
+  "igor shafarevich": {
+    "name": "Luka",
+    "img": "HSR:1111.png",
+    "source": "HSR"
+  },
+  "ikeda hayato": {
+    "name": "Akatsuki",
+    "img": "AL:AkatsukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "ikeda masanosuke": {
+    "name": "Atago",
+    "img": "AL:AtagoShipyardIcon.png",
+    "source": "AL"
+  },
+  "ilya limonov": {
+    "name": "Amakusa Shirou",
+    "img": "GAY/GAY_Amakusa_Shirou.jpg",
+    "source": "REPO_GEN"
+  },
+  "imredy bela": {
+    "name": "Atsuko Hakari",
+    "img": "BA:10042.webp",
+    "source": "BA"
+  },
+  "imrich karvas": {
+    "name": "Hiryuu",
+    "img": "AL:HiryuuShipyardIcon.png",
+    "source": "AL"
+  },
+  "inomata jinya": {
+    "name": "Kurena Kukumila",
+    "img": "MAN/MAN_Kurena_Kukumila.jpg",
+    "source": "REPO_GEN"
+  },
+  "inpeng sourignatay": {
+    "name": "T65",
+    "img": "GFL:gfl_193.jpg",
+    "source": "GFL"
+  },
+  "intalla ag attaher": {
+    "name": "Watanabe no Tsuna",
+    "img": "FGO:servant298_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "ion ratiu": {
+    "name": "ZB-26",
+    "img": "GFL:gfl_307.jpg",
+    "source": "GFL"
+  },
+  "irina rakobolskaya": {
+    "name": "Seed",
+    "img": "ZZZ:seed.webp",
+    "source": "ZZZ"
+  },
+  "iropa maurice kouandete": {
+    "name": "Brennus",
+    "img": "DAH/DAH_Brennus.jpg",
+    "source": "REPO_GEN"
+  },
+  "irving howe": {
+    "name": "Aulick",
+    "img": "AL:AulickShipyardIcon.png",
+    "source": "AL"
+  },
+  "isaac maliyamungu": {
+    "name": "Killer B",
+    "img": "UGD/UGD_Killer_B.jpg",
+    "source": "REPO_GEN"
+  },
+  "isaac rojas": {
+    "name": "Hector",
+    "img": "FGO:servant64_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "isaak prezent": {
+    "name": "Tabuk",
+    "img": "GFL:gfl_305.jpg",
+    "source": "GFL"
+  },
+  "ismael toure": {
+    "name": "Folkwang",
+    "img": "NIKKE:c242.jpg",
+    "source": "NIKKE"
+  },
+  "ismail abdul rahman": {
+    "name": "Regulus",
+    "img": "R1999:10020.webp",
+    "source": "R1999"
+  },
+  "ismail yusupov": {
+    "name": "Kearsarge",
+    "img": "AL:KearsargeShipyardIcon.png",
+    "source": "AL"
+  },
+  "ithel davies": {
+    "name": "Jamaica",
+    "img": "AL:JamaicaShipyardIcon.png",
+    "source": "AL"
+  },
+  "ivan dziuba": {
+    "name": "Signal",
+    "img": "NIKKE:c022.jpg",
+    "source": "NIKKE"
+  },
+  "ivan fedyuninsky": {
+    "name": "Shinji Ikari",
+    "img": "SAB/SAB_Shinji_Ikari.jpg",
+    "source": "REPO_GEN"
+  },
+  "ivan ivanov": {
+    "name": "OTs-12",
+    "img": "GFL:gfl_105.jpg",
+    "source": "GFL"
+  },
+  "ivan kiselyov": {
+    "name": "Neve",
+    "img": "NIKKE:c193.jpg",
+    "source": "NIKKE"
+  },
+  "ivan kudryavtsev": {
+    "name": "Himari Akeboshi",
+    "img": "BA:20020.webp",
+    "source": "BA"
+  },
+  "ivan maistrenko": {
+    "name": "Niizuki",
+    "img": "AL:NiizukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "ivan mikhailov": {
+    "name": "Vepr",
+    "img": "GFL:gfl_298.jpg",
+    "source": "GFL"
+  },
+  "ivan morozov": {
+    "name": "Z14",
+    "img": "AL:Z14ShipyardIcon.png",
+    "source": "AL"
+  },
+  "ivan shevtsov": {
+    "name": "Z15",
+    "img": "AL:Z15ShipyardIcon.png",
+    "source": "AL"
+  },
+  "ivan silayev": {
+    "name": "USAS-12",
+    "img": "GFL:gfl_189.jpg",
+    "source": "GFL"
+  },
+  "ivan snychev": {
+    "name": "Maxwell",
+    "img": "NIKKE:c102.jpg",
+    "source": "NIKKE"
+  },
+  "ivan teslya": {
+    "name": "Kakania",
+    "img": "R1999:10080.webp",
+    "source": "R1999"
+  },
+  "ivan vyucheisky": {
+    "name": "Takanami",
+    "img": "KC:424.png",
+    "source": "KC"
+  },
+  "ivan yumashev": {
+    "name": "Lena",
+    "img": "AL:LenaShipyardIcon.png",
+    "source": "AL"
+  },
+  "ivan zaitsev": {
+    "name": "Gromky",
+    "img": "MPR/MPR_Gromky.jpg",
+    "source": "REPO_GEN"
+  },
+  "iwakuro hideo": {
+    "name": "Amagi",
+    "img": "AL:AmagiShipyardIcon.png",
+    "source": "AL"
+  },
+  "j william fulbright": {
+    "name": "Aylwin",
+    "img": "AL:AylwinShipyardIcon.png",
+    "source": "AL"
+  },
+  "jabbor rasulov": {
+    "name": "Kiyonami",
+    "img": "AL:KiyonamiShipyardIcon.png",
+    "source": "AL"
+  },
+  "jack lynch": {
+    "name": "Musketeer",
+    "img": "AL:MusketeerShipyardIcon.png",
+    "source": "AL"
+  },
+  "jacob javits": {
+    "name": "Bataan",
+    "img": "AL:BataanShipyardIcon.png",
+    "source": "AL"
+  },
+  "jacques benoist mechin": {
+    "name": "Cardigan",
+    "img": "AK:char_209_ardign.png",
+    "source": "AK"
+  },
+  "jacques chaban delmas": {
+    "name": "Soldier 11",
+    "img": "ZZZ:soldier-11.webp",
+    "source": "ZZZ"
+  },
+  "jacques chirac": {
+    "name": "Steward",
+    "img": "AK:char_210_stward.png",
+    "source": "AK"
+  },
+  "jacques correze": {
+    "name": "Morridow",
+    "img": "BRG/BRG_Morridow.jpg",
+    "source": "REPO_GEN"
+  },
+  "jacques dequecker": {
+    "name": "Antonio Salieri",
+    "img": "FGO:servant204_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jacques le roy laduri": {
+    "name": "Adnachiel",
+    "img": "AK:char_211_adnach.png",
+    "source": "AK"
+  },
+  "jacques opangault": {
+    "name": "Centi",
+    "img": "NIKKE:c080.jpg",
+    "source": "NIKKE"
+  },
+  "jacques ploncard d assac": {
+    "name": "Ansel",
+    "img": "AK:char_212_ansel.png",
+    "source": "AK"
+  },
+  "jacques rueff": {
+    "name": "Meteorite",
+    "img": "AK:char_219_meteo.png",
+    "source": "AK"
+  },
+  "jacques tine": {
+    "name": "Podenco",
+    "img": "AK:char_258_podego.png",
+    "source": "AK"
+  },
+  "jacques yves cousteau": {
+    "name": "Asagami Fujino",
+    "img": "FGO:servant200_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jahangir amuzegar": {
+    "name": "Shiroko Sunaookami",
+    "img": "BA:10010.webp",
+    "source": "BA"
+  },
+  "jaime dos santos serra": {
+    "name": "M1887",
+    "img": "GFL:gfl_151.jpg",
+    "source": "GFL"
+  },
+  "jaime neves": {
+    "name": "Royal James",
+    "img": "GNS/GNS_Royal_James.jpg",
+    "source": "REPO_GEN"
+  },
+  "jakov ljotic": {
+    "name": "Sakurako Utazumi",
+    "img": "BA:10061.webp",
+    "source": "BA"
+  },
+  "jambyn batmonkh": {
+    "name": "9A-91",
+    "img": "GFL:gfl_118.jpg",
+    "source": "GFL"
+  },
+  "james a a pierre": {
+    "name": "Oklahoma",
+    "img": "AL:OklahomaShipyardIcon.png",
+    "source": "AL"
+  },
+  "james l buckley": {
+    "name": "Bell",
+    "img": "AL:BellShipyardIcon.png",
+    "source": "AL"
+  },
+  "james r reedy": {
+    "name": "Indianapolis",
+    "img": "AL:IndianapolisShipyardIcon.png",
+    "source": "AL"
+  },
+  "james stuart": {
+    "name": "Erebus",
+    "img": "AL:ErebusShipyardIcon.png",
+    "source": "AL"
+  },
+  "jamshid amouzegar": {
+    "name": "Nonomi Izayoi",
+    "img": "BA:13004.webp",
+    "source": "BA"
+  },
+  "jan de quay": {
+    "name": "ZiP .22",
+    "img": "GFL:gfl_354.jpg",
+    "source": "GFL"
+  },
+  "jan hendrik hofmeyr": {
+    "name": "Royal Oak",
+    "img": "AL:Royal_OakShipyardIcon.png",
+    "source": "AL"
+  },
+  "jan magnus jansson": {
+    "name": "Courier",
+    "img": "AK:char_198_blackd.png",
+    "source": "AK"
+  },
+  "jane jacobs": {
+    "name": "Benson",
+    "img": "AL:BensonShipyardIcon.png",
+    "source": "AL"
+  },
+  "janio quadros": {
+    "name": "Nautika",
+    "img": "R1999:10104.webp",
+    "source": "R1999"
+  },
+  "janka filistovic": {
+    "name": "wz.29",
+    "img": "GFL:gfl_182.jpg",
+    "source": "GFL"
+  },
+  "jaross andor": {
+    "name": "Hiyori Tsuchinaga",
+    "img": "BA:20017.webp",
+    "source": "BA"
+  },
+  "jarvis tyner": {
+    "name": "Biloxi",
+    "img": "AL:BiloxiShipyardIcon.png",
+    "source": "AL"
+  },
+  "javier barros sierra": {
+    "name": "San Juan",
+    "img": "AL:San_JuanShipyardIcon.png",
+    "source": "AL"
+  },
+  "jazep sazyc": {
+    "name": "CZ2000",
+    "img": "GFL:gfl_207.jpg",
+    "source": "GFL"
+  },
+  "jean alfred diallo": {
+    "name": "Guichen",
+    "img": "SEN/SEN_Guichen.jpg",
+    "source": "REPO_GEN"
+  },
+  "jean baptiste bagaza": {
+    "name": "Izumo no Okuni",
+    "img": "FGO:servant327_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jean baptiste hacheme": {
+    "name": "Nekomata",
+    "img": "ZZZ:nekomata.webp",
+    "source": "ZZZ"
+  },
+  "jean bassompierre": {
+    "name": "Gager",
+    "img": "BRG/BRG_Gager.jpg",
+    "source": "REPO_GEN"
+  },
+  "jean bichelonne": {
+    "name": "Dur-nar",
+    "img": "AK:char_260_durnar.png",
+    "source": "AK"
+  },
+  "jean claude perez": {
+    "name": "Oliver Fog",
+    "img": "R1999:10015.webp",
+    "source": "R1999"
+  },
+  "jean d ormesson": {
+    "name": "Orchid",
+    "img": "AK:char_278_orchid.png",
+    "source": "AK"
+  },
+  "jean fochive": {
+    "name": "Grigori Rasputin",
+    "img": "FGO:servant369_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jean francois thiriart": {
+    "name": "Béarn",
+    "img": "AL:BéarnShipyardIcon.png",
+    "source": "AL"
+  },
+  "jean jacques susini": {
+    "name": "Popukar",
+    "img": "AK:char_281_popka.png",
+    "source": "AK"
+  },
+  "jean marie le pen": {
+    "name": "Catapult",
+    "img": "AK:char_282_catap.png",
+    "source": "AK"
+  },
+  "jean pierre fourcade": {
+    "name": "Midnight",
+    "img": "AK:char_283_midn.png",
+    "source": "AK"
+  },
+  "jean raspail": {
+    "name": "Sussurro",
+    "img": "AK:char_298_susuro.png",
+    "source": "AK"
+  },
+  "jean sapin jaloustre": {
+    "name": "Sieg",
+    "img": "FGO:servant208_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jean sauvagnargues": {
+    "name": "Click",
+    "img": "AK:char_328_cammou.png",
+    "source": "AK"
+  },
+  "jean vermeire": {
+    "name": "Duguay-Trouin",
+    "img": "AL:Duguay-TrouinShipyardIcon.png",
+    "source": "AL"
+  },
+  "jef francois": {
+    "name": "AAT-52",
+    "img": "GFL:gfl_111.jpg",
+    "source": "GFL"
+  },
+  "jelle zijlstra": {
+    "name": "Vigneron M2",
+    "img": "GFL:gfl_355.jpg",
+    "source": "GFL"
+  },
+  "jengjuurjab": {
+    "name": "Shinei Nouzen",
+    "img": "MAN/MAN_Shinei_Nouzen.jpg",
+    "source": "REPO_GEN"
+  },
+  "jens christian hauge": {
+    "name": "Agent Vector",
+    "img": "GFL:gfl_1028.jpg",
+    "source": "GFL"
+  },
+  "jeremias chitunda": {
+    "name": "Calamity Jane",
+    "img": "FGO:servant269_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jerome carcopino": {
+    "name": "Folinic",
+    "img": "AK:char_345_folnic.png",
+    "source": "AK"
+  },
+  "jerry fallwell": {
+    "name": "Birmingham",
+    "img": "AL:BirminghamShipyardIcon.png",
+    "source": "AL"
+  },
+  "jesus maria de leizaola": {
+    "name": "Trung Sisters",
+    "img": "FGO:servant337_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jiang jingguo": {
+    "name": "Hagikaze",
+    "img": "KC:455.png",
+    "source": "KC"
+  },
+  "jimmy halliday": {
+    "name": "Eskimo",
+    "img": "AL:EskimoShipyardIcon.png",
+    "source": "AL"
+  },
+  "joachim von ribbentrop": {
+    "name": "Kolibri",
+    "img": "GFL:gfl_331.jpg",
+    "source": "GFL"
+  },
+  "joan cornudella i barbera": {
+    "name": "Alice",
+    "img": "ZZZ:alice.webp",
+    "source": "ZZZ"
+  },
+  "joan roca i caball": {
+    "name": "Anby",
+    "img": "ZZZ:anby.webp",
+    "source": "ZZZ"
+  },
+  "joao de freitas cruz": {
+    "name": "Beagle",
+    "img": "AK:char_122_beagle.png",
+    "source": "AK"
+  },
+  "joao goulart": {
+    "name": "Kiperina",
+    "img": "R1999:10103.webp",
+    "source": "R1999"
+  },
+  "joao mota pereira de campos": {
+    "name": "Fang",
+    "img": "AK:char_123_fang.png",
+    "source": "AK"
+  },
+  "joao pinto da costa leite": {
+    "name": "Grizzly",
+    "img": "GFL:gfl_96.jpg",
+    "source": "GFL"
+  },
+  "joao varela gomes": {
+    "name": "Adventure Galley",
+    "img": "RPP/RPP_Adventure_Galley.jpg",
+    "source": "REPO_GEN"
+  },
+  "joaquim chissano": {
+    "name": "Mary",
+    "img": "NIKKE:c130.jpg",
+    "source": "NIKKE"
+  },
+  "joaquim gomes dos santos": {
+    "name": "M1897",
+    "img": "GFL:gfl_152.jpg",
+    "source": "GFL"
+  },
+  "joaquin balaguer": {
+    "name": "Norma",
+    "img": "ZZZ:norma.webp",
+    "source": "ZZZ"
+  },
+  "johan shvartz": {
+    "name": "M1014",
+    "img": "GFL:gfl_165.jpg",
+    "source": "GFL"
+  },
+  "johannes leimena": {
+    "name": "Ying Swei",
+    "img": "AL:Ying_SweiShipyardIcon.png",
+    "source": "AL"
+  },
+  "johannes virolainen": {
+    "name": "Matterhorn",
+    "img": "AK:char_199_yak.png",
+    "source": "AK"
+  },
+  "john b anderson": {
+    "name": "Bluegill",
+    "img": "AL:BluegillShipyardIcon.png",
+    "source": "AL"
+  },
+  "john barnard jenkins": {
+    "name": "Jersey",
+    "img": "AL:JerseyShipyardIcon.png",
+    "source": "AL"
+  },
+  "john biffen": {
+    "name": "Breeze",
+    "img": "AK:char_275_breeze.png",
+    "source": "AK"
+  },
+  "john carter": {
+    "name": "Juneau",
+    "img": "AL:JuneauShipyardIcon.png",
+    "source": "AL"
+  },
+  "john f kennedy": {
+    "name": "Bristol",
+    "img": "AL:BristolShipyardIcon.png",
+    "source": "AL"
+  },
+  "john g crommelin": {
+    "name": "Bogue",
+    "img": "AL:BogueShipyardIcon.png",
+    "source": "AL"
+  },
+  "john gilmour": {
+    "name": "Fortune",
+    "img": "AL:FortuneShipyardIcon.png",
+    "source": "AL"
+  },
+  "john malecela": {
+    "name": "Miyuki",
+    "img": "AL:MiyukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "john mccain jr": {
+    "name": "Bush",
+    "img": "AL:BushShipyardIcon.png",
+    "source": "AL"
+  },
+  "john mccormack": {
+    "name": "California",
+    "img": "AL:CaliforniaShipyardIcon.png",
+    "source": "AL"
+  },
+  "john mcewen": {
+    "name": "Hornet II",
+    "img": "AL:Hornet_IIShipyardIcon.png",
+    "source": "AL"
+  },
+  "john slim": {
+    "name": "Foxhound",
+    "img": "AL:FoxhoundShipyardIcon.png",
+    "source": "AL"
+  },
+  "john stennis": {
+    "name": "Casablanca",
+    "img": "AL:CasablancaShipyardIcon.png",
+    "source": "AL"
+  },
+  "john woodhouse": {
+    "name": "Harmonie",
+    "img": "AK:char_297_hamoni.png",
+    "source": "AK"
+  },
+  "jonas lie": {
+    "name": "Agent 416",
+    "img": "GFL:gfl_1029.jpg",
+    "source": "GFL"
+  },
+  "jorge antonio": {
+    "name": "Anne Bonny & Mary Read",
+    "img": "FGO:servant66_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jorge candido de sena": {
+    "name": "Tsurugi Kenzaki",
+    "img": "BA:10013.webp",
+    "source": "BA"
+  },
+  "jorge pereira jardim": {
+    "name": "Hatakaze",
+    "img": "AL:HatakazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "jorge rafael videla": {
+    "name": "Okita Sōji",
+    "img": "FGO:servant68_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jorge sangumba": {
+    "name": "Europa",
+    "img": "FGO:servant274_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jose acquistapace": {
+    "name": "Wakaba",
+    "img": "AL:WakabaShipyardIcon.png",
+    "source": "AL"
+  },
+  "jose agustin olachea aviles": {
+    "name": "Quetzalcoatl",
+    "img": "MEX/MEX_Quetzalcoatl.jpg",
+    "source": "REPO_GEN"
+  },
+  "jose angel perez nievas": {
+    "name": "Rapi",
+    "img": "NIKKE:c010.jpg",
+    "source": "NIKKE"
+  },
+  "jose angel zubiaur": {
+    "name": "Neon",
+    "img": "NIKKE:c011.jpg",
+    "source": "NIKKE"
+  },
+  "jose antonio giron de velasco": {
+    "name": "Mica",
+    "img": "NIKKE:c061.jpg",
+    "source": "NIKKE"
+  },
+  "jose bazan": {
+    "name": "M1A1",
+    "img": "GFL:gfl_35.jpg",
+    "source": "GFL"
+  },
+  "jose camacho carreno": {
+    "name": "Yao Guang",
+    "img": "HSR:1502.png",
+    "source": "HSR"
+  },
+  "jose de magalhaes pinto": {
+    "name": "Aleph",
+    "img": "R1999:10100.webp",
+    "source": "R1999"
+  },
+  "jose eduardo dos santos": {
+    "name": "Yang Guifei",
+    "img": "FGO:servant275_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jose fabrega": {
+    "name": "M21",
+    "img": "GFL:gfl_38.jpg",
+    "source": "GFL"
+  },
+  "jose federico intriago arrata": {
+    "name": "Qingyi",
+    "img": "ZZZ:qingyi.webp",
+    "source": "ZZZ"
+  },
+  "jose ferreira dias": {
+    "name": "Flamebringer",
+    "img": "AK:char_131_flameb.png",
+    "source": "AK"
+  },
+  "jose frederico ulrich": {
+    "name": "M950A",
+    "img": "GFL:gfl_97.jpg",
+    "source": "GFL"
+  },
+  "jose goncalo correia de oliveira": {
+    "name": "Projekt Red",
+    "img": "AK:char_144_red.png",
+    "source": "AK"
+  },
+  "jose guilherme merquior": {
+    "name": "Hissabeth",
+    "img": "R1999:10101.webp",
+    "source": "R1999"
+  },
+  "jose honorio rodrigues": {
+    "name": "Mercuria",
+    "img": "R1999:10083.webp",
+    "source": "R1999"
+  },
+  "jose luis alvarez txillardegi": {
+    "name": "Taisui Xingjun",
+    "img": "FGO:servant338_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jose luis fernandez valoni": {
+    "name": "Nursery Rhyme",
+    "img": "FGO:servant74_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jose maldonado gonzalez": {
+    "name": "I-56",
+    "img": "AL:I-56ShipyardIcon.png",
+    "source": "AL"
+  },
+  "jose manuel bettencourt rodrigues": {
+    "name": "Pearl",
+    "img": "GNS/GNS_Pearl.jpg",
+    "source": "REPO_GEN"
+  },
+  "jose maria codon": {
+    "name": "Ise",
+    "img": "AL:IseShipyardIcon.png",
+    "source": "AL"
+  },
+  "jose maria de areilza": {
+    "name": "Shining",
+    "img": "AK:char_147_shining.png",
+    "source": "AK"
+  },
+  "jose maria eskubi": {
+    "name": "Super Bunyan",
+    "img": "FGO:servant339_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jose maria guido": {
+    "name": "Jack the Ripper",
+    "img": "FGO:servant75_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jose miguel benaran": {
+    "name": "Daikokuten",
+    "img": "FGO:servant340_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jose miguel vega rodriguez": {
+    "name": "Irene",
+    "img": "SPR/SPR_Irene.jpg",
+    "source": "REPO_GEN"
+  },
+  "jose miro cardona": {
+    "name": "Dialyn",
+    "img": "ZZZ:dialyn.webp",
+    "source": "ZZZ"
+  },
+  "jose mora otero": {
+    "name": "Shizuko Kawawa",
+    "img": "BA:23006.webp",
+    "source": "BA"
+  },
+  "jose rafael caceres monie": {
+    "name": "Henry Jekyll & Hyde",
+    "img": "FGO:servant81_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "jose richa": {
+    "name": "Noire",
+    "img": "R1999:10098.webp",
+    "source": "R1999"
+  },
+  "jose toribio merino": {
+    "name": "Mecha Eli-chan Mk.II",
+    "img": "FGO:servant191_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "josef buhler": {
+    "name": "Yuni",
+    "img": "NIKKE:c160.jpg",
+    "source": "NIKKE"
+  },
+  "josef mengele": {
+    "name": "Rapunzel",
+    "img": "NIKKE:c221.jpg",
+    "source": "NIKKE"
+  },
+  "josep asens giol": {
+    "name": "Sparkle",
+    "img": "HSR:1306.png",
+    "source": "HSR"
+  },
+  "josep carnera i ribalta": {
+    "name": "Anton",
+    "img": "ZZZ:anton.webp",
+    "source": "ZZZ"
+  },
+  "josep pintat solans": {
+    "name": "M1911",
+    "img": "GFL:gfl_2.jpg",
+    "source": "GFL"
+  },
+  "joseph harmatz": {
+    "name": "Jericho",
+    "img": "UPO/UPO_Jericho.jpg",
+    "source": "REPO_GEN"
+  },
+  "joseph kasa vubu": {
+    "name": "Aglaea",
+    "img": "HSR:1402.png",
+    "source": "HSR"
+  },
+  "joseph okito": {
+    "name": "Qingque",
+    "img": "HSR:1201.png",
+    "source": "HSR"
+  },
+  "joseph ortiz": {
+    "name": "Surtr",
+    "img": "AK:char_350_surtr.png",
+    "source": "AK"
+  },
+  "joseph rudolph grimes": {
+    "name": "Omaha",
+    "img": "AL:OmahaShipyardIcon.png",
+    "source": "AL"
+  },
+  "joseph saidu momoh": {
+    "name": "Knov",
+    "img": "SIE/SIE_Knov.jpg",
+    "source": "REPO_GEN"
+  },
+  "joseph tchundjang pouemi": {
+    "name": "Popess Johanna",
+    "img": "FGO:servant374_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juan c rosas": {
+    "name": "Oda Nobunaga",
+    "img": "FGO:servant69_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juan carlos beltramino": {
+    "name": "Tomoe Gozen",
+    "img": "FGO:servant184_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juan carlos blanco": {
+    "name": "Wakatsuki",
+    "img": "AL:WakatsukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "juan carlos pugliese": {
+    "name": "Frankenstein",
+    "img": "FGO:servant82_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juan carlos puig": {
+    "name": "Mysterious Heroine X",
+    "img": "FGO:servant86_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juan carlos quagliotti": {
+    "name": "Watarase",
+    "img": "AL:WataraseShipyardIcon.png",
+    "source": "AL"
+  },
+  "juan castanon de mena": {
+    "name": "Rose Salt",
+    "img": "IBR/IBR_Rose_Salt.jpg",
+    "source": "REPO_GEN"
+  },
+  "juan de ajuriagerra": {
+    "name": "Mary Anning",
+    "img": "FGO:servant341_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juan e guglialmelli": {
+    "name": "Fionn mac Cumhaill",
+    "img": "FGO:servant87_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juan eduardo azzini": {
+    "name": "Yamakaze",
+    "img": "AL:YamakazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "juan felipe yriart": {
+    "name": "Hatsune Miku Hatsune",
+    "img": "BA:20007.webp",
+    "source": "BA"
+  },
+  "juan jose etxabe": {
+    "name": "Kyokutei Bakin",
+    "img": "FGO:servant349_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juan jose gari": {
+    "name": "Yamashiro",
+    "img": "AL:YamashiroShipyardIcon.png",
+    "source": "AL"
+  },
+  "juan palmero": {
+    "name": "Ryōgi Shiki",
+    "img": "FGO:servant91_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juan pedro ribas": {
+    "name": "Yoizuki",
+    "img": "AL:YoizukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "juan ramon aguirre lanari": {
+    "name": "Kid Gil",
+    "img": "FGO:servant95_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "julio calvo cronenbold": {
+    "name": "Kashino",
+    "img": "AL:KashinoShipyardIcon.png",
+    "source": "AL"
+  },
+  "julio cesar ribas": {
+    "name": "Yukikaze",
+    "img": "AL:YukikazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "julio philippi izquierdo": {
+    "name": "Sesshōin Kiara",
+    "img": "FGO:servant167_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "juracy magalhaes": {
+    "name": "Igor",
+    "img": "R1999:10118.webp",
+    "source": "R1999"
+  },
+  "jurandyr de bizarria mamede": {
+    "name": "Ezra Theodore",
+    "img": "R1999:10067.webp",
+    "source": "R1999"
+  },
+  "justin ahomadegbe tometin": {
+    "name": "Nicole",
+    "img": "ZZZ:nicole.webp",
+    "source": "ZZZ"
+  },
+  "jusuf wibisono": {
+    "name": "Yat Sen",
+    "img": "AL:Yat_SenShipyardIcon.png",
+    "source": "AL"
+  },
+  "juvenal habyarimana": {
+    "name": "Yugito Nii",
+    "img": "RWA/RWA_Yugito_Nii.jpg",
+    "source": "REPO_GEN"
+  },
+  "kaarlo leinonen": {
+    "name": "Gnosis",
+    "img": "AK:char_206_gnosis.png",
+    "source": "AK"
+  },
+  "kadari bamba": {
+    "name": "Stephen Potter",
+    "img": "AL:Stephen_PotterShipyardIcon.png",
+    "source": "AL"
+  },
+  "kai uwe von hassel": {
+    "name": "Scarlet",
+    "img": "NIKKE:c222.jpg",
+    "source": "NIKKE"
+  },
+  "kaiser shumsher jang bahadur rana": {
+    "name": "Momoi Saiba",
+    "img": "BA:13011.webp",
+    "source": "BA"
+  },
+  "kalima amankulova": {
+    "name": "Morrison",
+    "img": "AL:MorrisonShipyardIcon.png",
+    "source": "AL"
+  },
+  "kaliynur usenbekov": {
+    "name": "Natalia",
+    "img": "KYR/KYR_Natalia.jpg",
+    "source": "REPO_GEN"
+  },
+  "kamata senichi": {
+    "name": "Adelheid von Schugel",
+    "img": "MAN/MAN_Adelheid_von_Schugel.jpg",
+    "source": "REPO_GEN"
+  },
+  "kanali ali mahfoudh": {
+    "name": "Matsuwa",
+    "img": "KC:525.png",
+    "source": "KC"
+  },
+  "kanemaru shin": {
+    "name": "Aoba",
+    "img": "AL:AobaShipyardIcon.png",
+    "source": "AL"
+  },
+  "karl blessing": {
+    "name": "Arlan",
+    "img": "HSR:1008.png",
+    "source": "HSR"
+  },
+  "karl friedrich hocker": {
+    "name": "Harran",
+    "img": "NIKKE:c230.jpg",
+    "source": "NIKKE"
+  },
+  "karl heinz burger": {
+    "name": "Asta",
+    "img": "HSR:1009.png",
+    "source": "HSR"
+  },
+  "karl hermann frank": {
+    "name": "Koleda",
+    "img": "ZZZ:koleda.webp",
+    "source": "ZZZ"
+  },
+  "karl maria hettlage": {
+    "name": "Beni-Enma",
+    "img": "FGO:servant234_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "karl marthinsen": {
+    "name": "Jashin-chan",
+    "img": "GFL:gfl_1030.jpg",
+    "source": "GFL"
+  },
+  "karl plagge": {
+    "name": "Jade",
+    "img": "OST/OST_Jade.jpg",
+    "source": "REPO_GEN"
+  },
+  "karl siegmund litzmann": {
+    "name": "Gr G41",
+    "img": "GFL:gfl_62.jpg",
+    "source": "GFL"
+  },
+  "karl weiken": {
+    "name": "Miyu Edelfelt",
+    "img": "FGO:servant236_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "karol sidor": {
+    "name": "Hiyou",
+    "img": "AL:HiyouShipyardIcon.png",
+    "source": "AL"
+  },
+  "katakura tadashi": {
+    "name": "Grain Buds",
+    "img": "AK:char_4122_grabds.png",
+    "source": "AK"
+  },
+  "katay don sasorith": {
+    "name": "T77",
+    "img": "GFL:gfl_218.jpg",
+    "source": "GFL"
+  },
+  "kate losinska": {
+    "name": "Galatea",
+    "img": "AL:GalateaShipyardIcon.png",
+    "source": "AL"
+  },
+  "kawashima shojiro": {
+    "name": "Ariake",
+    "img": "AL:AriakeShipyardIcon.png",
+    "source": "AL"
+  },
+  "kaysone phomvihane": {
+    "name": "JS 9",
+    "img": "GFL:gfl_234.jpg",
+    "source": "GFL"
+  },
+  "keith joseph": {
+    "name": "Iris",
+    "img": "AK:char_338_iris.png",
+    "source": "AK"
+  },
+  "kenneth rush": {
+    "name": "Kotori Toyomi",
+    "img": "BA:16002.webp",
+    "source": "BA"
+  },
+  "khamkhing souvalasy": {
+    "name": "QJY-88",
+    "img": "GFL:gfl_238.jpg",
+    "source": "GFL"
+  },
+  "khampan panya": {
+    "name": "QBU-88",
+    "img": "GFL:gfl_261.jpg",
+    "source": "GFL"
+  },
+  "khamsy sananikone": {
+    "name": "Liang Yue",
+    "img": "R1999:10096.webp",
+    "source": "R1999"
+  },
+  "khamtai siphandon": {
+    "name": "Getian",
+    "img": "R1999:10071.webp",
+    "source": "R1999"
+  },
+  "khir johari": {
+    "name": "Spathodea",
+    "img": "R1999:10065.webp",
+    "source": "R1999"
+  },
+  "kido koichi": {
+    "name": "Asanagi",
+    "img": "AL:AsanagiShipyardIcon.png",
+    "source": "AL"
+  },
+  "kighoma malima": {
+    "name": "Kishinami",
+    "img": "KC:527.png",
+    "source": "KC"
+  },
+  "kim philby": {
+    "name": "Toddifons",
+    "img": "AK:char_363_toddi.png",
+    "source": "AK"
+  },
+  "kimon georgiev": {
+    "name": "Platinum",
+    "img": "AK:char_204_platnm.png",
+    "source": "AK"
+  },
+  "kiro gligorov": {
+    "name": "CZ-805",
+    "img": "GFL:gfl_108.jpg",
+    "source": "GFL"
+  },
+  "kishi nobusuke": {
+    "name": "Asama",
+    "img": "AL:AsamaShipyardIcon.png",
+    "source": "AL"
+  },
+  "kissima doukara": {
+    "name": "Noise",
+    "img": "NIKKE:c430.jpg",
+    "source": "NIKKE"
+  },
+  "klaas carel faber": {
+    "name": "El Clear",
+    "img": "GFL:gfl_1009.jpg",
+    "source": "GFL"
+  },
+  "klaus barbie": {
+    "name": "Paul von Oberstein",
+    "img": "KLB/KLB_Paul_von_Oberstein.jpg",
+    "source": "REPO_GEN"
+  },
+  "klaus dierks": {
+    "name": "Dioscuri",
+    "img": "FGO:servant278_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "klaus wilhelm lehder": {
+    "name": "Ashveil",
+    "img": "HSR:1504.png",
+    "source": "HSR"
+  },
+  "kofo abayomi": {
+    "name": "Okinami",
+    "img": "KC:452.png",
+    "source": "KC"
+  },
+  "komai kenichiro": {
+    "name": "Exusiai",
+    "img": "AK:char_103_angel.png",
+    "source": "AK"
+  },
+  "kong le": {
+    "name": "Jiu Niangzi",
+    "img": "R1999:10069.webp",
+    "source": "R1999"
+  },
+  "konstantin chernenko": {
+    "name": "T-CMS",
+    "img": "GFL:gfl_268.jpg",
+    "source": "GFL"
+  },
+  "konstantin musicki": {
+    "name": "Nagisa Kirifuji",
+    "img": "BA:20024.webp",
+    "source": "BA"
+  },
+  "konstantin partov": {
+    "name": "Gravel",
+    "img": "AK:char_237_gravel.png",
+    "source": "AK"
+  },
+  "konstantin paustovsky": {
+    "name": "ASh-12.7",
+    "img": "GFL:gfl_170.jpg",
+    "source": "GFL"
+  },
+  "konstantin rudnev": {
+    "name": "Taiyo",
+    "img": "KC:521.png",
+    "source": "KC"
+  },
+  "konstantin steklov": {
+    "name": "Moskva",
+    "img": "AL:MoskvaShipyardIcon.png",
+    "source": "AL"
+  },
+  "konstantin stoyanov": {
+    "name": "Whislash",
+    "img": "AK:char_265_sophia.png",
+    "source": "AK"
+  },
+  "konstantin valukhin": {
+    "name": "GSh-18",
+    "img": "GFL:gfl_221.jpg",
+    "source": "GFL"
+  },
+  "konstantinos kollias": {
+    "name": "Exia",
+    "img": "NIKKE:c210.jpg",
+    "source": "NIKKE"
+  },
+  "kou souvannamethi": {
+    "name": "An-an Lee",
+    "img": "R1999:10034.webp",
+    "source": "R1999"
+  },
+  "kou voravong": {
+    "name": "Satsuki",
+    "img": "R1999:10033.webp",
+    "source": "R1999"
+  },
+  "kouda chikugen": {
+    "name": "Mr. Nothing",
+    "img": "AK:char_455_nothin.png",
+    "source": "AK"
+  },
+  "kouprasith abhay": {
+    "name": "Dan Heng",
+    "img": "HSR:1002.png",
+    "source": "HSR"
+  },
+  "kullervo rainio": {
+    "name": "Bibeak",
+    "img": "AK:char_252_bibeak.png",
+    "source": "AK"
+  },
+  "kuranari tadashi": {
+    "name": "Asashio",
+    "img": "AL:AsashioShipyardIcon.png",
+    "source": "AL"
+  },
+  "kurt daluege": {
+    "name": "Lighter",
+    "img": "ZZZ:lighter.webp",
+    "source": "ZZZ"
+  },
+  "kurt diebner": {
+    "name": "Murasaki Shikibu",
+    "img": "FGO:servant237_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "kurt georg kiesinger": {
+    "name": "Z36",
+    "img": "AL:Z36ShipyardIcon.png",
+    "source": "AL"
+  },
+  "kurt hinze": {
+    "name": "Kirino Nakatsukasa",
+    "img": "BA:13012.webp",
+    "source": "BA"
+  },
+  "kurt lange": {
+    "name": "Zeppy",
+    "img": "AL:ZeppyShipyardIcon.png",
+    "source": "AL"
+  },
+  "kurt schmucker": {
+    "name": "Aru Rikuhachima",
+    "img": "BA:10000.webp",
+    "source": "BA"
+  },
+  "l mendel rivers": {
+    "name": "Clevelad",
+    "img": "AL:CleveladShipyardIcon.png",
+    "source": "AL"
+  },
+  "lam quang thi": {
+    "name": "Suzukaze",
+    "img": "KC:47.png",
+    "source": "KC"
+  },
+  "larry itliong": {
+    "name": "Cassin",
+    "img": "AL:CassinShipyardIcon.png",
+    "source": "AL"
+  },
+  "laudo natel": {
+    "name": "Ms. NewBabel",
+    "img": "R1999:10047.webp",
+    "source": "R1999"
+  },
+  "laura d oriano": {
+    "name": "Cocoa",
+    "img": "NIKKE:c311.jpg",
+    "source": "NIKKE"
+  },
+  "laureano lopez rodo": {
+    "name": "Nearl",
+    "img": "AK:char_148_nearl.png",
+    "source": "AK"
+  },
+  "lazar kokyshev": {
+    "name": "Dmitri Donskoi",
+    "img": "AL:Dmitri_DonskoiShipyardIcon.png",
+    "source": "AL"
+  },
+  "lazaro cardenas del rio": {
+    "name": "Sims",
+    "img": "AL:SimsShipyardIcon.png",
+    "source": "AL"
+  },
+  "leon gingembre": {
+    "name": "Grey Throat",
+    "img": "AK:char_367_swllow.png",
+    "source": "AK"
+  },
+  "leon maria lozano": {
+    "name": "Evanescia",
+    "img": "HSR:1505.png",
+    "source": "HSR"
+  },
+  "leon petillon": {
+    "name": "Isabel",
+    "img": "NIKKE:c231.jpg",
+    "source": "NIKKE"
+  },
+  "leonard mulamba": {
+    "name": "Tribbie",
+    "img": "HSR:1403.png",
+    "source": "HSR"
+  },
+  "leonard woodcock": {
+    "name": "Cavalla",
+    "img": "AL:CavallaShipyardIcon.png",
+    "source": "AL"
+  },
+  "leonid chernykh": {
+    "name": "Ozornoy",
+    "img": "AL:OzornoyShipyardIcon.png",
+    "source": "AL"
+  },
+  "leonid gorshkov": {
+    "name": "Maury",
+    "img": "AL:MauryShipyardIcon.png",
+    "source": "AL"
+  },
+  "leonid kantorovich": {
+    "name": "Python",
+    "img": "GFL:gfl_4.jpg",
+    "source": "GFL"
+  },
+  "leonid makerov": {
+    "name": "Type63",
+    "img": "GFL:gfl_133.jpg",
+    "source": "GFL"
+  },
+  "leonid samutin": {
+    "name": "Super-Shorty",
+    "img": "GFL:gfl_156.jpg",
+    "source": "GFL"
+  },
+  "leonid shevchuk": {
+    "name": "Model L",
+    "img": "GFL:gfl_223.jpg",
+    "source": "GFL"
+  },
+  "leonid yefremov": {
+    "name": "Am KSG",
+    "img": "GFL:gfl_157.jpg",
+    "source": "GFL"
+  },
+  "leopold takawira": {
+    "name": "Shimushu",
+    "img": "KC:517.png",
+    "source": "KC"
+  },
+  "leopoldo portnoy": {
+    "name": "Queen Medb",
+    "img": "FGO:servant99_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "les bury": {
+    "name": "Houston",
+    "img": "AL:HoustonShipyardIcon.png",
+    "source": "AL"
+  },
+  "lester b pearson": {
+    "name": "Hammann",
+    "img": "AL:HammannShipyardIcon.png",
+    "source": "AL"
+  },
+  "leuam insixiengmay": {
+    "name": "Tingyun",
+    "img": "HSR:1202.png",
+    "source": "HSR"
+  },
+  "leuam rajasombath": {
+    "name": "Luocha",
+    "img": "HSR:1203.png",
+    "source": "HSR"
+  },
+  "lev a shestakov": {
+    "name": "Stremitelny",
+    "img": "MPR/MPR_Stremitelny.jpg",
+    "source": "REPO_GEN"
+  },
+  "lev netto": {
+    "name": "Makarov",
+    "img": "GFL:gfl_8.jpg",
+    "source": "GFL"
+  },
+  "lev rebet": {
+    "name": "Le Hardi",
+    "img": "AL:Le_HardiShipyardIcon.png",
+    "source": "AL"
+  },
+  "lev soldatov": {
+    "name": "Kiyoshimo",
+    "img": "KC:410.png",
+    "source": "KC"
+  },
+  "lev voznesensky": {
+    "name": "Laffey",
+    "img": "AL:LaffeyShipyardIcon.png",
+    "source": "AL"
+  },
+  "li ka shing": {
+    "name": "Nian",
+    "img": "AK:char_2014_nian.png",
+    "source": "AK"
+  },
+  "li mi": {
+    "name": "Shou Hei Kun",
+    "img": "YUN/YUN_Shou_Hei_Kun.jpg",
+    "source": "REPO_GEN"
+  },
+  "li shouxin": {
+    "name": "Quincy",
+    "img": "AL:QuincyShipyardIcon.png",
+    "source": "AL"
+  },
+  "lionel luckhoo": {
+    "name": "Kalk",
+    "img": "AL:KalkShipyardIcon.png",
+    "source": "AL"
+  },
+  "lon nol": {
+    "name": "Hu Pen",
+    "img": "AL:Hu_PenShipyardIcon.png",
+    "source": "AL"
+  },
+  "long yun": {
+    "name": "Hayasui",
+    "img": "KC:460.png",
+    "source": "KC"
+  },
+  "long zehui": {
+    "name": "Kashima",
+    "img": "KC:465.png",
+    "source": "KC"
+  },
+  "lorenz hackenholt": {
+    "name": "Pyrois",
+    "img": "ZZZ:pyrois.webp",
+    "source": "ZZZ"
+  },
+  "lorgio vaca marchetti": {
+    "name": "Katsuragi",
+    "img": "AL:KatsuragiShipyardIcon.png",
+    "source": "AL"
+  },
+  "louis darquier de pellepoix": {
+    "name": "Rosmontis",
+    "img": "AK:char_391_rosmon.png",
+    "source": "AK"
+  },
+  "louis dejoie": {
+    "name": "Noir",
+    "img": "NIKKE:c271.jpg",
+    "source": "NIKKE"
+  },
+  "louis einthoven": {
+    "name": "A-545",
+    "img": "GFL:gfl_356.jpg",
+    "source": "GFL"
+  },
+  "louis lansana beavogui": {
+    "name": "Mass Produced Purple",
+    "img": "NIKKE:c254.jpg",
+    "source": "NIKKE"
+  },
+  "louis price mars": {
+    "name": "Blanc",
+    "img": "NIKKE:c270.jpg",
+    "source": "NIKKE"
+  },
+  "louis t byers": {
+    "name": "Charles Ausburne",
+    "img": "AL:Charles_AusburneShipyardIcon.png",
+    "source": "AL"
+  },
+  "lucien lippert": {
+    "name": "Duquesne",
+    "img": "AL:DuquesneShipyardIcon.png",
+    "source": "AL"
+  },
+  "ludwig erhard": {
+    "name": "Haruna Kurodate",
+    "img": "BA:10002.webp",
+    "source": "BA"
+  },
+  "ludwig von moos": {
+    "name": "Kinu",
+    "img": "AL:KinuShipyardIcon.png",
+    "source": "AL"
+  },
+  "luis alberto brause": {
+    "name": "Yura",
+    "img": "AL:YuraShipyardIcon.png",
+    "source": "AL"
+  },
+  "luis alvarado garrido": {
+    "name": "M200",
+    "img": "GFL:gfl_257.jpg",
+    "source": "GFL"
+  },
+  "luis batlle berres": {
+    "name": "Yuubari",
+    "img": "AL:YuubariShipyardIcon.png",
+    "source": "AL"
+  },
+  "luis carrero blanco": {
+    "name": "Scavenger",
+    "img": "AK:char_149_scave.png",
+    "source": "AK"
+  },
+  "luis danus covian": {
+    "name": "Circe",
+    "img": "FGO:servant192_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "luis echeverria": {
+    "name": "Santa Fe",
+    "img": "AL:Santa_FeShipyardIcon.png",
+    "source": "AL"
+  },
+  "luis gallo porras": {
+    "name": "AR-57",
+    "img": "GFL:gfl_328.jpg",
+    "source": "GFL"
+  },
+  "luis gonzaga novelli junior": {
+    "name": "Eternity",
+    "img": "R1999:10046.webp",
+    "source": "R1999"
+  },
+  "luis lopez de mesa gomez": {
+    "name": "Mortenax Blade",
+    "img": "HSR:1507.png",
+    "source": "HSR"
+  },
+  "luis maria de pablo pardo": {
+    "name": "Helena Blavatsky",
+    "img": "FGO:servant100_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "luis maria teixeira pinto": {
+    "name": "Myrtle",
+    "img": "AK:char_151_myrtle.png",
+    "source": "AK"
+  },
+  "luis mendes da silva": {
+    "name": "Rumani",
+    "img": "NIKKE:c240.jpg",
+    "source": "NIKKE"
+  },
+  "ly dong a": {
+    "name": "Arare",
+    "img": "KC:48.png",
+    "source": "KC"
+  },
+  "lydia krylova": {
+    "name": "Laffey II",
+    "img": "AL:Laffey_IIShipyardIcon.png",
+    "source": "AL"
+  },
+  "maarten meuldijk": {
+    "name": "El Fail",
+    "img": "GFL:gfl_1010.jpg",
+    "source": "GFL"
+  },
+  "macrino suarez mendez": {
+    "name": "I-58",
+    "img": "AL:I-58ShipyardIcon.png",
+    "source": "AL"
+  },
+  "makhash balmagambetov": {
+    "name": "Long Island",
+    "img": "AL:Long_IslandShipyardIcon.png",
+    "source": "AL"
+  },
+  "malcolm macpherson": {
+    "name": "Gallant",
+    "img": "AL:GallantShipyardIcon.png",
+    "source": "AL"
+  },
+  "mamadou maidah": {
+    "name": "Sakura",
+    "img": "NIKKE:c282.jpg",
+    "source": "NIKKE"
+  },
+  "mamadou tandja": {
+    "name": "Ptolemaios",
+    "img": "HAU/HAU_Ptolemaios.jpg",
+    "source": "REPO_GEN"
+  },
+  "mamazhan dadazhanov": {
+    "name": "Nagatsuki",
+    "img": "AL:NagatsukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "mamerto urriolagoitia": {
+    "name": "Anastasia & Viy",
+    "img": "FGO:servant318_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "mansur abdullin": {
+    "name": "Pamiat Merkuria",
+    "img": "TAR/TAR_Pamiat_Merkuria.jpg",
+    "source": "REPO_GEN"
+  },
+  "manuel contreras": {
+    "name": "Nezha",
+    "img": "FGO:servant193_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "manuel flores mora": {
+    "name": "Yuudachi",
+    "img": "AL:YuudachiShipyardIcon.png",
+    "source": "AL"
+  },
+  "manuel gutierrez mellado": {
+    "name": "Firewatch",
+    "img": "AK:char_158_milu.png",
+    "source": "AK"
+  },
+  "manuel mondelo ronda": {
+    "name": "Maya",
+    "img": "AL:MayaShipyardIcon.png",
+    "source": "AL"
+  },
+  "manuel pineiro": {
+    "name": "Ellen",
+    "img": "ZZZ:ellen.webp",
+    "source": "ZZZ"
+  },
+  "manuel reimundes": {
+    "name": "Geronimo",
+    "img": "FGO:servant104_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "manuel rodrigues lapa": {
+    "name": "Hasumi Hanekawa",
+    "img": "BA:13003.webp",
+    "source": "BA"
+  },
+  "manuel tello baurraud": {
+    "name": "Shangri-La",
+    "img": "AL:Shangri-LaShipyardIcon.png",
+    "source": "AL"
+  },
+  "manuel urrutia lleo": {
+    "name": "Grace",
+    "img": "ZZZ:grace.webp",
+    "source": "ZZZ"
+  },
+  "manuel valdes larranaga": {
+    "name": "Jintsuu",
+    "img": "AL:JintsuuShipyardIcon.png",
+    "source": "AL"
+  },
+  "marc augier": {
+    "name": "Kasumi",
+    "img": "AL:KasumiShipyardIcon.png",
+    "source": "AL"
+  },
+  "marc vila riba": {
+    "name": "M9",
+    "img": "GFL:gfl_3.jpg",
+    "source": "GFL"
+  },
+  "marcel carpentier": {
+    "name": "Jeanne d'Arc Alter",
+    "img": "FRS/FRS_Jeanne_dArc_Alter.jpg",
+    "source": "REPO_GEN"
+  },
+  "marcel peyrouton": {
+    "name": "Chestnut",
+    "img": "AK:char_4041_chnut.png",
+    "source": "AK"
+  },
+  "marcelino dos santos": {
+    "name": "Pepper",
+    "img": "NIKKE:c131.jpg",
+    "source": "NIKKE"
+  },
+  "marcelino garcia barragan": {
+    "name": "Tezcatlipoca",
+    "img": "MEX/MEX_Tezcatlipoca.jpg",
+    "source": "REPO_GEN"
+  },
+  "marcelino oreja aguirre": {
+    "name": "Ibuki",
+    "img": "AL:IbukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "marcello mathias": {
+    "name": "Mk48",
+    "img": "GFL:gfl_121.jpg",
+    "source": "GFL"
+  },
+  "marcelo das neves caetano": {
+    "name": "Warfarin",
+    "img": "AK:char_171_bldsk.png",
+    "source": "AK"
+  },
+  "marcial mora miranda": {
+    "name": "Abigail Williams",
+    "img": "FGO:servant195_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "marcos gandara enriquez": {
+    "name": "Remielle",
+    "img": "ZZZ:remielle.webp",
+    "source": "ZZZ"
+  },
+  "mariano grondona": {
+    "name": "Billy the Kid",
+    "img": "FGO:servant105_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "mariano jose drago": {
+    "name": "Angra Mainyu",
+    "img": "FGO:servant107_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "mariano navarro rubio": {
+    "name": "Product 12",
+    "img": "NIKKE:c303.jpg",
+    "source": "NIKKE"
+  },
+  "mariano rumor": {
+    "name": "Francesco Caracciolo",
+    "img": "AL:Francesco_CaraccioloShipyardIcon.png",
+    "source": "AL"
+  },
+  "marino michelotti": {
+    "name": "I-26",
+    "img": "AL:I-26ShipyardIcon.png",
+    "source": "AL"
+  },
+  "mario amadeo": {
+    "name": "Hassan of the Hundred Faces",
+    "img": "FGO:servant110_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "mario garbarino": {
+    "name": "Zuihou",
+    "img": "AL:ZuihouShipyardIcon.png",
+    "source": "AL"
+  },
+  "mario luis olezza": {
+    "name": "Mochizuki Chiyome",
+    "img": "FGO:servant185_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "marjatta vaananen": {
+    "name": "Kjera",
+    "img": "AK:char_4013_kjera.png",
+    "source": "AK"
+  },
+  "marko nikezic": {
+    "name": "Reisa Uzawa",
+    "img": "BA:10068.webp",
+    "source": "BA"
+  },
+  "markus shtayner": {
+    "name": "Contender",
+    "img": "GFL:gfl_183.jpg",
+    "source": "GFL"
+  },
+  "martin bormann": {
+    "name": "Hina Sorasaki",
+    "img": "BA:10004.webp",
+    "source": "BA"
+  },
+  "martin harlinghausen": {
+    "name": "Kama",
+    "img": "FGO:servant239_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "martin matthiessen": {
+    "name": "Gr G3",
+    "img": "GFL:gfl_63.jpg",
+    "source": "GFL"
+  },
+  "martin mussgnug": {
+    "name": "Iori Shiromi",
+    "img": "BA:10006.webp",
+    "source": "BA"
+  },
+  "martti miettunen": {
+    "name": "Valarqvin",
+    "img": "AK:char_4102_threye.png",
+    "source": "AK"
+  },
+  "matsumura tomokatsu": {
+    "name": "Erich von Rerugen",
+    "img": "MAN/MAN_Erich_von_Rerugen.jpg",
+    "source": "REPO_GEN"
+  },
+  "matsushita masaharu": {
+    "name": "Dusk",
+    "img": "AK:char_2015_dusk.png",
+    "source": "AK"
+  },
+  "matsuzawa takuji": {
+    "name": "Croissant",
+    "img": "AK:char_201_moeshd.png",
+    "source": "AK"
+  },
+  "mauno jussila": {
+    "name": "Degenbrecher",
+    "img": "AK:char_4116_blkkgt.png",
+    "source": "AK"
+  },
+  "mauno koivisto": {
+    "name": "Qanipalaat",
+    "img": "AK:char_466_qanik.png",
+    "source": "AK"
+  },
+  "maurice charretier": {
+    "name": "Pozëmka",
+    "img": "AK:char_4055_bgsnow.png",
+    "source": "AK"
+  },
+  "maurice pinot": {
+    "name": "Paprika",
+    "img": "AK:char_4071_peper.png",
+    "source": "AK"
+  },
+  "maurice schumann": {
+    "name": "Starlight Billy",
+    "img": "ZZZ:starlight-billy.webp",
+    "source": "ZZZ"
+  },
+  "maurice yameogo": {
+    "name": "Miss Crane",
+    "img": "FGO:servant307_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "mauricio de sivatte": {
+    "name": "Anis",
+    "img": "NIKKE:c012.jpg",
+    "source": "NIKKE"
+  },
+  "maurine neuberger": {
+    "name": "Chicago",
+    "img": "AL:ChicagoShipyardIcon.png",
+    "source": "AL"
+  },
+  "maxim starostin": {
+    "name": "Admiral Nakhimov",
+    "img": "MPR/MPR_Admiral_Nakhimov.jpg",
+    "source": "REPO_GEN"
+  },
+  "maxwell taylor": {
+    "name": "Essex",
+    "img": "USA/USA_Essex.jpg",
+    "source": "REPO_GEN"
+  },
+  "maya ulanovskaya": {
+    "name": "INSAS",
+    "img": "GFL:gfl_279.jpg",
+    "source": "GFL"
+  },
+  "mehdi bazargan": {
+    "name": "Quency",
+    "img": "NIKKE:c402.jpg",
+    "source": "NIKKE"
+  },
+  "melvin laird": {
+    "name": "Clarence K. Bronson",
+    "img": "AL:Clarence_K._BronsonShipyardIcon.png",
+    "source": "AL"
+  },
+  "michael noble": {
+    "name": "Glorious",
+    "img": "AL:GloriousShipyardIcon.png",
+    "source": "AL"
+  },
+  "michel d orleans": {
+    "name": "Odda",
+    "img": "AK:char_4131_odda.png",
+    "source": "AK"
+  },
+  "michel micombero": {
+    "name": "Mysterious Ranmaru X",
+    "img": "FGO:servant328_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "midhat shakirov": {
+    "name": "Mélusine",
+    "img": "FGO:servant312_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "miguel angel carcano": {
+    "name": "Irisviel",
+    "img": "FGO:servant111_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "miguel angel iniguez": {
+    "name": "Shuten Dōji",
+    "img": "FGO:servant112_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "miguel angel zavala ortiz": {
+    "name": "Xuanzang Sanzang",
+    "img": "FGO:servant113_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "miguel serrano": {
+    "name": "Altera the San",
+    "img": "FGO:servant197_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "mihail farcasanu": {
+    "name": "Trafalgar",
+    "img": "AL:TrafalgarShipyardIcon.png",
+    "source": "AL"
+  },
+  "mihajlo apostolski": {
+    "name": "CZ75",
+    "img": "GFL:gfl_166.jpg",
+    "source": "GFL"
+  },
+  "mihajlo markovic": {
+    "name": "Ichika Nakamasa",
+    "img": "BA:10077.webp",
+    "source": "BA"
+  },
+  "mikhail devyatayev": {
+    "name": "K11",
+    "img": "GFL:gfl_236.jpg",
+    "source": "GFL"
+  },
+  "mikhail gefter": {
+    "name": "KLIN",
+    "img": "GFL:gfl_177.jpg",
+    "source": "GFL"
+  },
+  "mikhail kaganovich": {
+    "name": "SRS",
+    "img": "GFL:gfl_211.jpg",
+    "source": "GFL"
+  },
+  "mikhail kalashnikov": {
+    "name": "AKS-74U",
+    "img": "ZLT/ZLT_AKS_74U.jpg",
+    "source": "REPO_GEN"
+  },
+  "mikhail katukov": {
+    "name": "Andrei Kalinin",
+    "img": "GOR/GOR_Andrei_Kalinin.jpg",
+    "source": "REPO_GEN"
+  },
+  "mikhail kerchenko": {
+    "name": "SAR-21",
+    "img": "GFL:gfl_237.jpg",
+    "source": "GFL"
+  },
+  "mikhail loginov": {
+    "name": "Kamoi",
+    "img": "KC:162.png",
+    "source": "KC"
+  },
+  "mikhail markheev": {
+    "name": "Reiji Kizaki",
+    "img": "SAB/SAB_Reiji_Kizaki.jpg",
+    "source": "REPO_GEN"
+  },
+  "mikhail mudrov": {
+    "name": "64 Shiki",
+    "img": "GFL:gfl_243.jpg",
+    "source": "GFL"
+  },
+  "mikhail naydov": {
+    "name": "Nodoka Amami",
+    "img": "BA:26006.webp",
+    "source": "BA"
+  },
+  "mikhail pugovkin": {
+    "name": "Akane Murokasa",
+    "img": "BA:13000.webp",
+    "source": "BA"
+  },
+  "mikhail rodionov": {
+    "name": "Stechkin",
+    "img": "GFL:gfl_7.jpg",
+    "source": "GFL"
+  },
+  "mikhail ryumin": {
+    "name": "Type92",
+    "img": "GFL:gfl_13.jpg",
+    "source": "GFL"
+  },
+  "mikhail shalin": {
+    "name": "Richard Mardukas",
+    "img": "GOR/GOR_Richard_Mardukas.jpg",
+    "source": "REPO_GEN"
+  },
+  "mikhail spasovsky": {
+    "name": "C-93",
+    "img": "GFL:gfl_285.jpg",
+    "source": "GFL"
+  },
+  "mikhail suslov": {
+    "name": "G17",
+    "img": "GFL:gfl_15.jpg",
+    "source": "GFL"
+  },
+  "miletiy zykov": {
+    "name": "Type97S",
+    "img": "GFL:gfl_161.jpg",
+    "source": "GFL"
+  },
+  "milos minic": {
+    "name": "STEN MkⅡ",
+    "img": "GFL:gfl_29.jpg",
+    "source": "GFL"
+  },
+  "milosav vasiljevic": {
+    "name": "L85A1",
+    "img": "GFL:gfl_68.jpg",
+    "source": "GFL"
+  },
+  "milton campos": {
+    "name": "Voyager",
+    "img": "R1999:10043.webp",
+    "source": "R1999"
+  },
+  "mirko lalatovic": {
+    "name": "Bren",
+    "img": "GFL:gfl_89.jpg",
+    "source": "GFL"
+  },
+  "mirzamahmud musakhanov": {
+    "name": "Kitakami",
+    "img": "KC:25.png",
+    "source": "KC"
+  },
+  "miyazaki kiyotaka": {
+    "name": "Hwah Jah",
+    "img": "AL:Hwah_JahShipyardIcon.png",
+    "source": "AL"
+  },
+  "mizuta mikio": {
+    "name": "Ayase",
+    "img": "AL:AyaseShipyardIcon.png",
+    "source": "AL"
+  },
+  "modesto rebollo": {
+    "name": "Michiru Chidori",
+    "img": "BA:16009.webp",
+    "source": "BA"
+  },
+  "modibo keita": {
+    "name": "Tennessee",
+    "img": "AL:TennesseeShipyardIcon.png",
+    "source": "AL"
+  },
+  "mohammad beheshti": {
+    "name": "Biscuit",
+    "img": "NIKKE:c381.jpg",
+    "source": "NIKKE"
+  },
+  "mohammad daoud khan": {
+    "name": "Fu Po",
+    "img": "AL:Fu_PoShipyardIcon.png",
+    "source": "AL"
+  },
+  "mohammad rum": {
+    "name": "Yuugure",
+    "img": "AL:YuugureShipyardIcon.png",
+    "source": "AL"
+  },
+  "mohammad yeganeh": {
+    "name": "Anchor",
+    "img": "NIKKE:c351.jpg",
+    "source": "NIKKE"
+  },
+  "mohsen pezeshkpour": {
+    "name": "Serika Kuromi",
+    "img": "BA:13008.webp",
+    "source": "BA"
+  },
+  "moisey averbakh": {
+    "name": "Isonami",
+    "img": "KC:12.png",
+    "source": "KC"
+  },
+  "moisey vainberg": {
+    "name": "T-5000",
+    "img": "GFL:gfl_184.jpg",
+    "source": "GFL"
+  },
+  "mompati merafhe": {
+    "name": "Lady Avalon",
+    "img": "FGO:servant353_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "morita akio": {
+    "name": "Ling",
+    "img": "AK:char_2023_ling.png",
+    "source": "AK"
+  },
+  "morys bruce": {
+    "name": "Juno",
+    "img": "AL:JunoShipyardIcon.png",
+    "source": "AL"
+  },
+  "moussa kargougou": {
+    "name": "Mysterious Idol X",
+    "img": "FGO:servant308_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "moustapha ould mohamed saleck": {
+    "name": "Maki",
+    "img": "MAU/MAU_Maki.jpg",
+    "source": "REPO_GEN"
+  },
+  "muhammad osimi": {
+    "name": "Kizu",
+    "img": "AL:KizuShipyardIcon.png",
+    "source": "AL"
+  },
+  "muhammad shamte hamadi": {
+    "name": "Hayanami",
+    "img": "KC:528.png",
+    "source": "KC"
+  },
+  "muhammed gabdulkhay kurbangaliev": {
+    "name": "Koyanskaya of Light",
+    "img": "FGO:servant314_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "murai sumio": {
+    "name": "Lung Wu",
+    "img": "AL:Lung_WuShipyardIcon.png",
+    "source": "AL"
+  },
+  "myer galpern": {
+    "name": "Glowworm",
+    "img": "AL:GlowwormShipyardIcon.png",
+    "source": "AL"
+  },
+  "mykhailo krat": {
+    "name": "Marcus",
+    "img": "R1999:10073.webp",
+    "source": "R1999"
+  },
+  "mykhailo medvid": {
+    "name": "Le Malin",
+    "img": "AL:Le_MalinShipyardIcon.png",
+    "source": "AL"
+  },
+  "mykola lebed": {
+    "name": "Le Mars",
+    "img": "AL:Le_MarsShipyardIcon.png",
+    "source": "AL"
+  },
+  "mykola zubatenko": {
+    "name": "Nowaki",
+    "img": "AL:NowakiShipyardIcon.png",
+    "source": "AL"
+  },
+  "n famara keita": {
+    "name": "Modernia",
+    "img": "NIKKE:c260.jpg",
+    "source": "NIKKE"
+  },
+  "nagata takeshi": {
+    "name": "Harutsuki",
+    "img": "AL:HarutsukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "nagybaczoni nagy vilmos": {
+    "name": "Skorpion",
+    "img": "GFL:gfl_27.jpg",
+    "source": "GFL"
+  },
+  "nakai haruo": {
+    "name": "Haruna",
+    "img": "AL:HarunaShipyardIcon.png",
+    "source": "AL"
+  },
+  "nakasone yasuhiro": {
+    "name": "Chikuma",
+    "img": "AL:ChikumaShipyardIcon.png",
+    "source": "AL"
+  },
+  "ne win": {
+    "name": "Hai Chi",
+    "img": "AL:Hai_ChiShipyardIcon.png",
+    "source": "AL"
+  },
+  "nematollah nassiri": {
+    "name": "Gieve",
+    "img": "PER/PER_Gieve.jpg",
+    "source": "REPO_GEN"
+  },
+  "ngo dinh can": {
+    "name": "Tenryu",
+    "img": "KC:51.png",
+    "source": "KC"
+  },
+  "ngo dinh diem": {
+    "name": "Tatsuta",
+    "img": "KC:52.png",
+    "source": "KC"
+  },
+  "ngo dinh nhu": {
+    "name": "Tone",
+    "img": "KC:71.png",
+    "source": "KC"
+  },
+  "ngone sananikone": {
+    "name": "Jing Yuan",
+    "img": "HSR:1204.png",
+    "source": "HSR"
+  },
+  "nguyen ngoc tho": {
+    "name": "Oboro",
+    "img": "KC:93.png",
+    "source": "KC"
+  },
+  "nguyen phuc buu loc": {
+    "name": "Sazanami",
+    "img": "KC:94.png",
+    "source": "KC"
+  },
+  "nguyen tuong long": {
+    "name": "Kuma",
+    "img": "KC:99.png",
+    "source": "KC"
+  },
+  "nguyen xuan oanh": {
+    "name": "Tama",
+    "img": "KC:100.png",
+    "source": "KC"
+  },
+  "nguyen yen sa": {
+    "name": "Hatsuyuki",
+    "img": "KC:32.png",
+    "source": "KC"
+  },
+  "nicanor costa mendez": {
+    "name": "Minamoto no Raikō",
+    "img": "FGO:servant114_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "nicholas edwards": {
+    "name": "Jupiter",
+    "img": "AL:JupiterShipyardIcon.png",
+    "source": "AL"
+  },
+  "niclas y glais": {
+    "name": "Kagerou",
+    "img": "AL:KagerouShipyardIcon.png",
+    "source": "AL"
+  },
+  "nicolae penescu": {
+    "name": "Trinidad",
+    "img": "AL:TrinidadShipyardIcon.png",
+    "source": "AL"
+  },
+  "nicolas kayanakis": {
+    "name": "Ascalon",
+    "img": "AK:char_4132_ascln.png",
+    "source": "AK"
+  },
+  "nicolas storace arrosa": {
+    "name": "Tsukuyo Ono",
+    "img": "BA:10040.webp",
+    "source": "BA"
+  },
+  "niilo kosola": {
+    "name": "Miyako Tsukiyuki",
+    "img": "BA:10038.webp",
+    "source": "BA"
+  },
+  "nikita i": {
+    "name": "HSM10",
+    "img": "GFL:gfl_299.jpg",
+    "source": "GFL"
+  },
+  "nikita khrushchev": {
+    "name": "K5",
+    "img": "GFL:gfl_212.jpg",
+    "source": "GFL"
+  },
+  "nikola geshev": {
+    "name": "Justice Knight",
+    "img": "AK:char_4000_jnight.png",
+    "source": "AK"
+  },
+  "nikola kavaja": {
+    "name": "IDW",
+    "img": "GFL:gfl_93.jpg",
+    "source": "GFL"
+  },
+  "nikola ljubicic": {
+    "name": "Welrod MkⅡ",
+    "img": "GFL:gfl_114.jpg",
+    "source": "GFL"
+  },
+  "nikola petkov": {
+    "name": "Proviso",
+    "img": "AK:char_4032_provs.png",
+    "source": "AK"
+  },
+  "nikolai kardashev": {
+    "name": "M3",
+    "img": "GFL:gfl_17.jpg",
+    "source": "GFL"
+  },
+  "nikolai omelin": {
+    "name": "DP28",
+    "img": "ONG/ONG_DP28.jpg",
+    "source": "REPO_GEN"
+  },
+  "nikolai tikhonov": {
+    "name": "4 Shiki",
+    "img": "GFL:gfl_270.jpg",
+    "source": "GFL"
+  },
+  "nikolay baibakov": {
+    "name": "Tokitsukaze",
+    "img": "KC:186.png",
+    "source": "KC"
+  },
+  "nikolay bayteryakov": {
+    "name": "Crow",
+    "img": "NIKKE:c110.jpg",
+    "source": "NIKKE"
+  },
+  "nikolay dudetsky": {
+    "name": "C14",
+    "img": "GFL:gfl_308.jpg",
+    "source": "GFL"
+  },
+  "nikolay dushin": {
+    "name": "Sasha Blouse",
+    "img": "OMS/OMS_Sasha_Blouse.jpg",
+    "source": "REPO_GEN"
+  },
+  "nikolay fomichev": {
+    "name": "Jackal",
+    "img": "NIKKE:c111.jpg",
+    "source": "NIKKE"
+  },
+  "nikolay kamov": {
+    "name": "OTs-39",
+    "img": "GFL:gfl_209.jpg",
+    "source": "GFL"
+  },
+  "nikolay kossov": {
+    "name": "89 Shiki",
+    "img": "GFL:gfl_290.jpg",
+    "source": "GFL"
+  },
+  "nikolay nikitin": {
+    "name": "Shuji Miwa",
+    "img": "SAB/SAB_Shuji_Miwa.jpg",
+    "source": "REPO_GEN"
+  },
+  "nikolay oleynikov": {
+    "name": "Kord",
+    "img": "GFL:gfl_276.jpg",
+    "source": "GFL"
+  },
+  "nikolay pauzin": {
+    "name": "AR70",
+    "img": "GFL:gfl_134.jpg",
+    "source": "GFL"
+  },
+  "nikolay petlin": {
+    "name": "PPK",
+    "img": "GFL:gfl_10.jpg",
+    "source": "GFL"
+  },
+  "nikolay peyko": {
+    "name": "DP-12",
+    "img": "GFL:gfl_282.jpg",
+    "source": "GFL"
+  },
+  "nikolay ryzhkov": {
+    "name": "Hatsukaze",
+    "img": "KC:190.png",
+    "source": "KC"
+  },
+  "nikolay sokolovsky": {
+    "name": "AA-12",
+    "img": "GFL:gfl_163.jpg",
+    "source": "GFL"
+  },
+  "nikolay talberg": {
+    "name": "FMG-9",
+    "img": "GFL:gfl_19.jpg",
+    "source": "GFL"
+  },
+  "nikolay troitsky": {
+    "name": "FP-6",
+    "img": "GFL:gfl_164.jpg",
+    "source": "GFL"
+  },
+  "nikolay ukhtomsky": {
+    "name": "CAR",
+    "img": "GFL:gfl_300.jpg",
+    "source": "GFL"
+  },
+  "nikolay zabolotsky": {
+    "name": "AK-Alfa",
+    "img": "GFL:gfl_306.jpg",
+    "source": "GFL"
+  },
+  "nikolay zaerko": {
+    "name": "K-PDW",
+    "img": "GFL:gfl_286.jpg",
+    "source": "GFL"
+  },
+  "nils svenningsen": {
+    "name": "The Twins",
+    "img": "R1999:10132.webp",
+    "source": "R1999"
+  },
+  "noel de tissot": {
+    "name": "Logos",
+    "img": "AK:char_4133_logos.png",
+    "source": "AK"
+  },
+  "norman st john stevas": {
+    "name": "Bena",
+    "img": "AK:char_369_bena.png",
+    "source": "AK"
+  },
+  "nouhak phomsavan": {
+    "name": "Sushang",
+    "img": "HSR:1206.png",
+    "source": "HSR"
+  },
+  "noumandian keita": {
+    "name": "Armakan Amun-Ra",
+    "img": "GUI/GUI_Armakan_Amun_Ra.jpg",
+    "source": "REPO_GEN"
+  },
+  "nuno simoes": {
+    "name": "Suzumi Morizuki",
+    "img": "BA:16003.webp",
+    "source": "BA"
+  },
+  "nureddin namangani": {
+    "name": "Ilterish",
+    "img": "UTL/UTL_Ilterish.jpg",
+    "source": "REPO_GEN"
+  },
+  "nusratullo abdulkhakov": {
+    "name": "Kouen Ren",
+    "img": "TAJ/TAJ_Kouen_Ren.jpg",
+    "source": "REPO_GEN"
+  },
+  "obafemi awolowo": {
+    "name": "Arashi",
+    "img": "KC:454.png",
+    "source": "KC"
+  },
+  "octaviano campos salas": {
+    "name": "Smalley",
+    "img": "AL:SmalleyShipyardIcon.png",
+    "source": "AL"
+  },
+  "odilio denys": {
+    "name": "Medicine Pocket",
+    "img": "R1999:10042.webp",
+    "source": "R1999"
+  },
+  "olavi borg": {
+    "name": "Saki Sorai",
+    "img": "BA:20014.webp",
+    "source": "BA"
+  },
+  "ole myrvoll": {
+    "name": "Pekola",
+    "img": "GFL:gfl_1031.jpg",
+    "source": "GFL"
+  },
+  "oleg shtul": {
+    "name": "Tester",
+    "img": "AL:TesterShipyardIcon.png",
+    "source": "AL"
+  },
+  "oleg troyanovsky": {
+    "name": "Mc Call",
+    "img": "AL:McCallShipyardIcon.png",
+    "source": "AL"
+  },
+  "oleksandr ohloblyn": {
+    "name": "Poli",
+    "img": "NIKKE:c030.jpg",
+    "source": "NIKKE"
+  },
+  "olivier giscard d estaing": {
+    "name": "Civilight Eterna",
+    "img": "AK:char_4134_cetsyr.png",
+    "source": "AK"
+  },
+  "olivier guichard": {
+    "name": "Humus",
+    "img": "AK:char_491_humus.png",
+    "source": "AK"
+  },
+  "olusegun obasanjo": {
+    "name": "Benimaru Shinmon",
+    "img": "YOR/YOR_Benimaru_Shinmon.jpg",
+    "source": "REPO_GEN"
+  },
+  "olyk ipay": {
+    "name": "Maruyu",
+    "img": "KC:163.png",
+    "source": "KC"
+  },
+  "olympiada kozlova": {
+    "name": "M38",
+    "img": "GFL:gfl_31.jpg",
+    "source": "GFL"
+  },
+  "omar ali saifuddien iii": {
+    "name": "37",
+    "img": "R1999:10060.webp",
+    "source": "R1999"
+  },
+  "omar diaz": {
+    "name": "Kaho Kuwakami",
+    "img": "BA:10065.webp",
+    "source": "BA"
+  },
+  "omar torrijos herrera": {
+    "name": "Tequila",
+    "img": "PAN/PAN_Tequila.jpg",
+    "source": "REPO_GEN"
+  },
+  "omori kan": {
+    "name": "Shu",
+    "img": "AK:char_2025_shu.png",
+    "source": "AK"
+  },
+  "oraz orazmukhamedov": {
+    "name": "Naka",
+    "img": "AL:NakaShipyardIcon.png",
+    "source": "AL"
+  },
+  "orde wingate": {
+    "name": "Sirius",
+    "img": "ENG/ENG_Sirius.jpg",
+    "source": "REPO_GEN"
+  },
+  "oreste popescu": {
+    "name": "Ibaraki Dōji",
+    "img": "FGO:servant116_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "orestes lanza": {
+    "name": "Wakamo Kosaka",
+    "img": "BA:10033.webp",
+    "source": "BA"
+  },
+  "orlando cristina": {
+    "name": "Hatsuharu",
+    "img": "AL:HatsuharuShipyardIcon.png",
+    "source": "AL"
+  },
+  "orlando reffi": {
+    "name": "I-404",
+    "img": "AL:I-404ShipyardIcon.png",
+    "source": "AL"
+  },
+  "orton chirwa": {
+    "name": "Horropedia",
+    "img": "R1999:10056.webp",
+    "source": "R1999"
+  },
+  "oscar dias correia": {
+    "name": "Silverwing Eagle",
+    "img": "R1999:10128.webp",
+    "source": "R1999"
+  },
+  "oscar gestido": {
+    "name": "Misaka Mikoto Misaka",
+    "img": "BA:10079.webp",
+    "source": "BA"
+  },
+  "oscar ivanissevich": {
+    "name": "Fūma Kotarō",
+    "img": "FGO:servant117_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "oscar pinochet": {
+    "name": "Katsushika Hokusai",
+    "img": "FGO:servant198_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "osende afana": {
+    "name": "March 7th",
+    "img": "HSR:1001.png",
+    "source": "HSR"
+  },
+  "osiris guillermo villegas": {
+    "name": "Tawara Tōta",
+    "img": "FGO:servant125_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "oskar kuul": {
+    "name": "A-91",
+    "img": "GFL:gfl_227.jpg",
+    "source": "GFL"
+  },
+  "osmo p karttunen": {
+    "name": "Miyu Kasumizawa",
+    "img": "BA:10039.webp",
+    "source": "BA"
+  },
+  "oswald pohl": {
+    "name": "Derringer",
+    "img": "GFL:gfl_332.jpg",
+    "source": "GFL"
+  },
+  "otto abetz": {
+    "name": "TS12",
+    "img": "GFL:gfl_321.jpg",
+    "source": "GFL"
+  },
+  "otto ambros": {
+    "name": "QSB-91",
+    "img": "GFL:gfl_322.jpg",
+    "source": "GFL"
+  },
+  "otto arosemena gomez": {
+    "name": "Rina",
+    "img": "ZZZ:rina.webp",
+    "source": "ZZZ"
+  },
+  "otto bradfisch": {
+    "name": "LTLX7000",
+    "img": "GFL:gfl_323.jpg",
+    "source": "GFL"
+  },
+  "otto braun": {
+    "name": "CAWS",
+    "img": "GFL:gfl_281.jpg",
+    "source": "GFL"
+  },
+  "otto christandl": {
+    "name": "Fubuki Nemugaki",
+    "img": "BA:16008.webp",
+    "source": "BA"
+  },
+  "otto ernst remer": {
+    "name": "G36C",
+    "img": "GER/GER_G36C.jpg",
+    "source": "REPO_GEN"
+  },
+  "otto grieg tidemand": {
+    "name": "Medusa",
+    "img": "GFL:gfl_1032.jpg",
+    "source": "GFL"
+  },
+  "otto heinrich drechsler": {
+    "name": "Elbe",
+    "img": "OST/OST_Elbe.jpg",
+    "source": "REPO_GEN"
+  },
+  "otto herrigel": {
+    "name": "Sei Shōnagon",
+    "img": "FGO:servant276_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "otto ohlendorf": {
+    "name": "Lorelei",
+    "img": "R1999:10079.webp",
+    "source": "R1999"
+  },
+  "otto wohler": {
+    "name": "M6 ASW",
+    "img": "GFL:gfl_324.jpg",
+    "source": "GFL"
+  },
+  "ouane rattikone": {
+    "name": "Yukong",
+    "img": "HSR:1207.png",
+    "source": "HSR"
+  },
+  "oudone sananikone": {
+    "name": "Fu Xuan",
+    "img": "HSR:1208.png",
+    "source": "HSR"
+  },
+  "paavo susitaival": {
+    "name": "Moe Kazekura",
+    "img": "BA:20018.webp",
+    "source": "BA"
+  },
+  "paavo talvela": {
+    "name": "Trigger",
+    "img": "ZZZ:trigger.webp",
+    "source": "ZZZ"
+  },
+  "pablo gonzalez bergez": {
+    "name": "Illyasviel von Einzbern",
+    "img": "FGO:servant136_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "pablo martin alonso": {
+    "name": "Nightingale",
+    "img": "AK:char_179_cgbird.png",
+    "source": "AK"
+  },
+  "pablo moratorio": {
+    "name": "Shokuhou Misaki Shokuhou",
+    "img": "BA:10080.webp",
+    "source": "BA"
+  },
+  "paivio hetemaki": {
+    "name": "Velina",
+    "img": "ZZZ:velina.webp",
+    "source": "ZZZ"
+  },
+  "paolo emilio taviani": {
+    "name": "Ugolino Vivaldi",
+    "img": "AL:Ugolino_VivaldiShipyardIcon.png",
+    "source": "AL"
+  },
+  "pascual pery junquera": {
+    "name": "Ikazuchi",
+    "img": "AL:IkazuchiShipyardIcon.png",
+    "source": "AL"
+  },
+  "paul bomani": {
+    "name": "Mutsu",
+    "img": "AL:MutsuShipyardIcon.png",
+    "source": "AL"
+  },
+  "paul chaudet": {
+    "name": "Kinugasa",
+    "img": "AL:KinugasaShipyardIcon.png",
+    "source": "AL"
+  },
+  "paul d harkins": {
+    "name": "Hibiki Nekozuka",
+    "img": "BA:20000.webp",
+    "source": "BA"
+  },
+  "paul delouvrier": {
+    "name": "Quercus",
+    "img": "AK:char_492_quercu.png",
+    "source": "AK"
+  },
+  "paul demange": {
+    "name": "Yorktown II",
+    "img": "AL:Yorktown_IIShipyardIcon.png",
+    "source": "AL"
+  },
+  "paul hasluck": {
+    "name": "Houston II",
+    "img": "AL:Houston_IIShipyardIcon.png",
+    "source": "AL"
+  },
+  "paul legentilhomme": {
+    "name": "Sunna",
+    "img": "ZZZ:sunna.webp",
+    "source": "ZZZ"
+  },
+  "paul marie yembit": {
+    "name": "Liter",
+    "img": "NIKKE:c082.jpg",
+    "source": "NIKKE"
+  },
+  "paul nitze": {
+    "name": "Karin Kakudate",
+    "img": "BA:20001.webp",
+    "source": "BA"
+  },
+  "paul pili korner": {
+    "name": "Izumi Shishidou",
+    "img": "BA:10009.webp",
+    "source": "BA"
+  },
+  "paul pleiger": {
+    "name": "Herta",
+    "img": "HSR:1013.png",
+    "source": "HSR"
+  },
+  "paul robeson": {
+    "name": "Colorado",
+    "img": "AL:ColoradoShipyardIcon.png",
+    "source": "AL"
+  },
+  "paul wegener": {
+    "name": "Akari Wanibuchi",
+    "img": "BA:13002.webp",
+    "source": "BA"
+  },
+  "pauline gower": {
+    "name": "Goldenglow",
+    "img": "AK:char_377_gdglow.png",
+    "source": "AK"
+  },
+  "pauxy gentil nunes": {
+    "name": "Epinel",
+    "img": "NIKKE:c241.jpg",
+    "source": "NIKKE"
+  },
+  "pavel belyayev": {
+    "name": "Kai Schulen",
+    "img": "VOL/VOL_Kai_Schulen.jpg",
+    "source": "REPO_GEN"
+  },
+  "pavel bulanov": {
+    "name": "K3",
+    "img": "GFL:gfl_271.jpg",
+    "source": "GFL"
+  },
+  "pavle djurisic": {
+    "name": "Zastava M21",
+    "img": "MNT/MNT_Zastava_M21.jpg",
+    "source": "REPO_GEN"
+  },
+  "pavlo shandruk": {
+    "name": "Bkornblume",
+    "img": "R1999:10016.webp",
+    "source": "R1999"
+  },
+  "pavol carnogursky": {
+    "name": "Houshou",
+    "img": "AL:HoushouShipyardIcon.png",
+    "source": "AL"
+  },
+  "pedro aleixo": {
+    "name": "Barbara",
+    "img": "R1999:10085.webp",
+    "source": "R1999"
+  },
+  "pedro dos santos soares": {
+    "name": "M37",
+    "img": "GFL:gfl_153.jpg",
+    "source": "GFL"
+  },
+  "pedro ribera mendez": {
+    "name": "Kawakaze",
+    "img": "AL:KawakazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "pedro teotonio pereira": {
+    "name": "Super SASS",
+    "img": "GFL:gfl_124.jpg",
+    "source": "GFL"
+  },
+  "per von hirsch": {
+    "name": "Hanazono Yurine",
+    "img": "GFL:gfl_1033.jpg",
+    "source": "GFL"
+  },
+  "peri constant bevilacqua": {
+    "name": "Ulu",
+    "img": "R1999:10066.webp",
+    "source": "R1999"
+  },
+  "petar aladzhov": {
+    "name": "Młynar",
+    "img": "AK:char_4064_mlynar.png",
+    "source": "AK"
+  },
+  "petar stambolic": {
+    "name": "Bren Ten",
+    "img": "GFL:gfl_139.jpg",
+    "source": "GFL"
+  },
+  "peter katjavivi": {
+    "name": "Kotama Otose",
+    "img": "BA:26001.webp",
+    "source": "BA"
+  },
+  "peter kleist": {
+    "name": "U-2501",
+    "img": "AL:U-2501ShipyardIcon.png",
+    "source": "AL"
+  },
+  "peter kozhevnikov": {
+    "name": "Whydah",
+    "img": "AL:WhydahShipyardIcon.png",
+    "source": "AL"
+  },
+  "peter mweshihange": {
+    "name": "Aris Tendou",
+    "img": "BA:10015.webp",
+    "source": "BA"
+  },
+  "peter shore": {
+    "name": "Mint",
+    "img": "AK:char_388_mint.png",
+    "source": "AK"
+  },
+  "peter thorneycroft": {
+    "name": "Puzzle",
+    "img": "AK:char_4017_puzzle.png",
+    "source": "AK"
+  },
+  "peter zatko": {
+    "name": "Hyuuga",
+    "img": "AL:HyuugaShipyardIcon.png",
+    "source": "AL"
+  },
+  "pham dang lam": {
+    "name": "Kiso",
+    "img": "KC:101.png",
+    "source": "KC"
+  },
+  "pham van dong": {
+    "name": "Murakumo",
+    "img": "KC:33.png",
+    "source": "KC"
+  },
+  "phan huy quat": {
+    "name": "Maikaze",
+    "img": "KC:122.png",
+    "source": "KC"
+  },
+  "phasouk s rajphakdy": {
+    "name": "Guinaifen",
+    "img": "HSR:1210.png",
+    "source": "HSR"
+  },
+  "pheng phongsavanh": {
+    "name": "Bailu",
+    "img": "HSR:1211.png",
+    "source": "HSR"
+  },
+  "philip b davidson": {
+    "name": "Kijyo Kōyō",
+    "img": "FGO:servant282_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "philip toynbee": {
+    "name": "Shalem",
+    "img": "AK:char_4025_aprot2.png",
+    "source": "AK"
+  },
+  "philipp bouhler": {
+    "name": "Kayoko Onikata",
+    "img": "BA:13005.webp",
+    "source": "BA"
+  },
+  "philippe aries": {
+    "name": "Cantabile",
+    "img": "AK:char_497_ctable.png",
+    "source": "AK"
+  },
+  "philippe marcais": {
+    "name": "Hatsushimo",
+    "img": "AL:HatsushimoShipyardIcon.png",
+    "source": "AL"
+  },
+  "phoui sananikone": {
+    "name": "Jingliu",
+    "img": "HSR:1212.png",
+    "source": "HSR"
+  },
+  "phoumi nosavan": {
+    "name": "Xueyi",
+    "img": "HSR:1214.png",
+    "source": "HSR"
+  },
+  "phoun sipaseuth": {
+    "name": "Hanya",
+    "img": "HSR:1215.png",
+    "source": "HSR"
+  },
+  "piero sraffa": {
+    "name": "Soda",
+    "img": "NIKKE:c312.jpg",
+    "source": "NIKKE"
+  },
+  "pierre antoine cousteau": {
+    "name": "Okada Izō",
+    "img": "FGO:servant210_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "pierre charton": {
+    "name": "Noir Corne",
+    "img": "AK:char_500_noirc.png",
+    "source": "AK"
+  },
+  "pierre constantini": {
+    "name": "Durin",
+    "img": "AK:char_501_durin.png",
+    "source": "AK"
+  },
+  "pierre debizet": {
+    "name": "Yato",
+    "img": "AK:char_502_nblade.png",
+    "source": "AK"
+  },
+  "pierre descaves": {
+    "name": "Hatsuzuki",
+    "img": "AL:HatsuzukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "pierre drieu la rochelle": {
+    "name": "Sharp",
+    "img": "AK:char_508_aguard.png",
+    "source": "AK"
+  },
+  "pierre mauroy": {
+    "name": "Pith",
+    "img": "AK:char_509_acast.png",
+    "source": "AK"
+  },
+  "pierre pucheu": {
+    "name": "Touch",
+    "img": "AK:char_510_amedic.png",
+    "source": "AK"
+  },
+  "pierre pujo": {
+    "name": "Stormeye",
+    "img": "AK:char_511_asnipe.png",
+    "source": "AK"
+  },
+  "pierre voizard": {
+    "name": "Eimi Izumimoto",
+    "img": "BA:10001.webp",
+    "source": "BA"
+  },
+  "pino rauti": {
+    "name": "Vittorio Cuniberti",
+    "img": "AL:Vittorio_CunibertiShipyardIcon.png",
+    "source": "AL"
+  },
+  "pio cabanillas": {
+    "name": "iDoll Flower",
+    "img": "NIKKE:c304.jpg",
+    "source": "NIKKE"
+  },
+  "pirkko tyolajarvi": {
+    "name": "Vivian",
+    "img": "ZZZ:vivian.webp",
+    "source": "ZZZ"
+  },
+  "piru singh": {
+    "name": "Taira no Kagekiyo",
+    "img": "FGO:servant303_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "pobisk kuznetsov": {
+    "name": "SVCh",
+    "img": "GFL:gfl_329.jpg",
+    "source": "GFL"
+  },
+  "poda annaorazov": {
+    "name": "Natori",
+    "img": "AL:NatoriShipyardIcon.png",
+    "source": "AL"
+  },
+  "ponatshego kedikilwe": {
+    "name": "Thrúd",
+    "img": "FGO:servant359_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "porfirio herrera baez": {
+    "name": "Orphie Magus",
+    "img": "ZZZ:orphie-magus.webp",
+    "source": "ZZZ"
+  },
+  "pramarn adireksarn": {
+    "name": "Mikuma",
+    "img": "AL:MikumaShipyardIcon.png",
+    "source": "AL"
+  },
+  "ptolemy reid": {
+    "name": "Kansas",
+    "img": "AL:KansasShipyardIcon.png",
+    "source": "AL"
+  },
+  "pyotr babichev": {
+    "name": "K2",
+    "img": "GFL:gfl_194.jpg",
+    "source": "GFL"
+  },
+  "pyotr baranovsky": {
+    "name": "Langley",
+    "img": "AL:LangleyShipyardIcon.png",
+    "source": "AL"
+  },
+  "pyotr bayandin": {
+    "name": "Yuuka Hayase",
+    "img": "BA:13010.webp",
+    "source": "BA"
+  },
+  "pyotr lashchenko": {
+    "name": "Melissa Mao",
+    "img": "GOR/GOR_Melissa_Mao.jpg",
+    "source": "REPO_GEN"
+  },
+  "pyotr lomako": {
+    "name": "Memphis",
+    "img": "AL:MemphisShipyardIcon.png",
+    "source": "AL"
+  },
+  "pyotr shabelsky bork": {
+    "name": "Type56R",
+    "img": "GFL:gfl_49.jpg",
+    "source": "GFL"
+  },
+  "pyotr siuda": {
+    "name": "TEC-9",
+    "img": "GFL:gfl_244.jpg",
+    "source": "GFL"
+  },
+  "pyotr sokolov": {
+    "name": "Toki Asuma",
+    "img": "BA:10062.webp",
+    "source": "BA"
+  },
+  "pyotr sysoyev": {
+    "name": "Viper",
+    "img": "NIKKE:c112.jpg",
+    "source": "NIKKE"
+  },
+  "quett masire": {
+    "name": "Hildr",
+    "img": "FGO:servant360_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "quinim pholsena": {
+    "name": "Huohuo",
+    "img": "HSR:1217.png",
+    "source": "HSR"
+  },
+  "radu campeanu": {
+    "name": "Urakaze",
+    "img": "AL:UrakazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "rafael bagdasarian": {
+    "name": "Asashimo",
+    "img": "KC:425.png",
+    "source": "KC"
+  },
+  "rafael fernandez alvarez": {
+    "name": "Michishio",
+    "img": "AL:MichishioShipyardIcon.png",
+    "source": "AL"
+  },
+  "rafael paasio": {
+    "name": "Yanagi",
+    "img": "ZZZ:yanagi.webp",
+    "source": "ZZZ"
+  },
+  "rafel j milans": {
+    "name": "Mimori Mizuha",
+    "img": "BA:10034.webp",
+    "source": "BA"
+  },
+  "raffaele delfino": {
+    "name": "Spectre M4",
+    "img": "GFL:gfl_92.jpg",
+    "source": "GFL"
+  },
+  "raffaele guariglia": {
+    "name": "PM-06",
+    "img": "GFL:gfl_224.jpg",
+    "source": "GFL"
+  },
+  "rakhimzhan qoshqarbaev": {
+    "name": "Nina",
+    "img": "KAZ/KAZ_Nina.jpg",
+    "source": "REPO_GEN"
+  },
+  "ralph assheton": {
+    "name": "Rockrock",
+    "img": "AK:char_4040_rockr.png",
+    "source": "AK"
+  },
+  "ramon barquin": {
+    "name": "Harumasa",
+    "img": "ZZZ:harumasa.webp",
+    "source": "ZZZ"
+  },
+  "ramon otero pedrayo": {
+    "name": "Eunhwa",
+    "img": "NIKKE:c092.jpg",
+    "source": "NIKKE"
+  },
+  "ramon perera comorera": {
+    "name": "Aria",
+    "img": "ZZZ:aria.webp",
+    "source": "ZZZ"
+  },
+  "ramon serrano suner": {
+    "name": "Brid",
+    "img": "NIKKE:c070.jpg",
+    "source": "NIKKE"
+  },
+  "ranieri di campello": {
+    "name": "Vestal",
+    "img": "AL:VestalShipyardIcon.png",
+    "source": "AL"
+  },
+  "ranieri mazzilli": {
+    "name": "Name Day",
+    "img": "R1999:10102.webp",
+    "source": "R1999"
+  },
+  "rashidi kawawa": {
+    "name": "Mutsuki",
+    "img": "AL:MutsukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "ratko parezanin": {
+    "name": "Spitfire",
+    "img": "GFL:gfl_168.jpg",
+    "source": "GFL"
+  },
+  "raul arango": {
+    "name": "M1918",
+    "img": "GFL:gfl_75.jpg",
+    "source": "GFL"
+  },
+  "raul cepero bonilla": {
+    "name": "Hugo",
+    "img": "ZZZ:hugo.webp",
+    "source": "ZZZ"
+  },
+  "raul ondarts": {
+    "name": "Chloe von Einzbern",
+    "img": "FGO:servant137_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "raul prebisch": {
+    "name": "Jaguar Man",
+    "img": "FGO:servant148_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "raul salinas lozano": {
+    "name": "Spence",
+    "img": "AL:SpenceShipyardIcon.png",
+    "source": "AL"
+  },
+  "raymond barre": {
+    "name": "Adventure",
+    "img": "AL:AdventureShipyardIcon.png",
+    "source": "AL"
+  },
+  "raymond williams": {
+    "name": "Kent",
+    "img": "AL:KentShipyardIcon.png",
+    "source": "AL"
+  },
+  "reg birch": {
+    "name": "Heidi",
+    "img": "AK:char_4045_heidi.png",
+    "source": "AK"
+  },
+  "regulo gaitan patino": {
+    "name": "Daisuke Aramaki",
+    "img": "COL/COL_Daisuke_Aramaki.jpg",
+    "source": "REPO_GEN"
+  },
+  "reinhard gehlen": {
+    "name": "Mutsuki Asagi",
+    "img": "BA:13006.webp",
+    "source": "BA"
+  },
+  "remenyi schneller lajos": {
+    "name": "Saori Joumae",
+    "img": "BA:10048.webp",
+    "source": "BA"
+  },
+  "rene belin": {
+    "name": "De Zeven Provinciën",
+    "img": "AL:De_Zeven_ProvinciënShipyardIcon.png",
+    "source": "AL"
+  },
+  "rene binet": {
+    "name": "Observer",
+    "img": "AL:ObserverShipyardIcon.png",
+    "source": "AL"
+  },
+  "rene lagrou": {
+    "name": "Five-seven",
+    "img": "GFL:gfl_142.jpg",
+    "source": "GFL"
+  },
+  "reuben kamanga": {
+    "name": "Estelle",
+    "img": "ZAM/ZAM_Estelle.jpg",
+    "source": "REPO_GEN"
+  },
+  "revilo p oliver": {
+    "name": "Columbia",
+    "img": "AL:ColumbiaShipyardIcon.png",
+    "source": "AL"
+  },
+  "reynaldo varea donoso": {
+    "name": "Roxy",
+    "img": "ZZZ:roxy.webp",
+    "source": "ZZZ"
+  },
+  "ricardo elias aparicio": {
+    "name": "M26-MASS",
+    "img": "GFL:gfl_351.jpg",
+    "source": "GFL"
+  },
+  "ricardo espriella": {
+    "name": "M2HB",
+    "img": "GFL:gfl_77.jpg",
+    "source": "GFL"
+  },
+  "riccardio lombardi": {
+    "name": "Barcarola",
+    "img": "R1999:10094.webp",
+    "source": "R1999"
+  },
+  "riccardo maraffa": {
+    "name": "Vincennes",
+    "img": "AL:VincennesShipyardIcon.png",
+    "source": "AL"
+  },
+  "richard baer": {
+    "name": "Bramedb",
+    "img": "GRO/GRO_Bramedb.jpg",
+    "source": "REPO_GEN"
+  },
+  "richard wagner": {
+    "name": "Mondlicht",
+    "img": "R1999:10021.webp",
+    "source": "R1999"
+  },
+  "richardheinrich schirmacher": {
+    "name": "Sima Yi",
+    "img": "FGO:servant241_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "robert a lovett": {
+    "name": "Utsumi Erice",
+    "img": "FGO:servant283_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "robert byrd": {
+    "name": "Concord",
+    "img": "AL:ConcordShipyardIcon.png",
+    "source": "AL"
+  },
+  "robert gibrat": {
+    "name": "U-Official",
+    "img": "AK:char_4091_ulika.png",
+    "source": "AK"
+  },
+  "robert mcnamara": {
+    "name": "Cooper",
+    "img": "AL:CooperShipyardIcon.png",
+    "source": "AL"
+  },
+  "robert mugabe": {
+    "name": "Kunashiri",
+    "img": "KC:518.png",
+    "source": "KC"
+  },
+  "robert nunlist": {
+    "name": "Blonney",
+    "img": "R1999:10055.webp",
+    "source": "R1999"
+  },
+  "robert van genechten": {
+    "name": "Jill Stingray",
+    "img": "GFL:gfl_1017.jpg",
+    "source": "GFL"
+  },
+  "roberto campos": {
+    "name": "Diggers",
+    "img": "R1999:10059.webp",
+    "source": "R1999"
+  },
+  "roderic bowden": {
+    "name": "Lion",
+    "img": "AL:LionShipyardIcon.png",
+    "source": "AL"
+  },
+  "rodolfo martinez": {
+    "name": "Miyamoto Musashi",
+    "img": "FGO:servant153_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "rogelio julio frigerio": {
+    "name": "The Old Man of the Mountain",
+    "img": "FGO:servant154_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "rolando cubela secades": {
+    "name": "Jane",
+    "img": "ZZZ:jane.webp",
+    "source": "ZZZ"
+  },
+  "rolf gunther": {
+    "name": "Lucia",
+    "img": "ZZZ:lucia.webp",
+    "source": "ZZZ"
+  },
+  "rolf jorgen fuglesang": {
+    "name": "Minos",
+    "img": "GFL:gfl_1034.jpg",
+    "source": "GFL"
+  },
+  "rolf nevanlinna": {
+    "name": "Ye Shunguang",
+    "img": "ZZZ:ye-shunguang.webp",
+    "source": "ZZZ"
+  },
+  "rolf steiner": {
+    "name": "Rappa",
+    "img": "HSR:1317.png",
+    "source": "HSR"
+  },
+  "roman dashkevich": {
+    "name": "S-ACR",
+    "img": "GFL:gfl_313.jpg",
+    "source": "GFL"
+  },
+  "roman gul": {
+    "name": "6P62",
+    "img": "GFL:gfl_138.jpg",
+    "source": "GFL"
+  },
+  "roman mytsyk": {
+    "name": "AUG Para",
+    "img": "GFL:gfl_315.jpg",
+    "source": "GFL"
+  },
+  "roman rozdolskyi": {
+    "name": "Oite",
+    "img": "AL:OiteShipyardIcon.png",
+    "source": "AL"
+  },
+  "roman shukhevych": {
+    "name": "Le Téméraire",
+    "img": "AL:Le_TéméraireShipyardIcon.png",
+    "source": "AL"
+  },
+  "roman subiza": {
+    "name": "James Moriarty",
+    "img": "FGO:servant156_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "romeu de campos vergal": {
+    "name": "Necrologist",
+    "img": "R1999:10032.webp",
+    "source": "R1999"
+  },
+  "romulo almeida": {
+    "name": "Lady by the Lake",
+    "img": "R1999:10123.webp",
+    "source": "R1999"
+  },
+  "rooseno surjohadikusumo": {
+    "name": "Saya Yakushi",
+    "img": "BA:20002.webp",
+    "source": "BA"
+  },
+  "rosendo fraga": {
+    "name": "Yan Qing",
+    "img": "FGO:servant159_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "rostam yaxin": {
+    "name": "Makinami",
+    "img": "AL:MakinamiShipyardIcon.png",
+    "source": "AL"
+  },
+  "rostyslav voloshyn": {
+    "name": "Lyon",
+    "img": "AL:LyonShipyardIcon.png",
+    "source": "AL"
+  },
+  "roy medvedev": {
+    "name": "FF FN49",
+    "img": "GFL:gfl_51.jpg",
+    "source": "GFL"
+  },
+  "ruan zhenduo": {
+    "name": "Mulberry",
+    "img": "AK:char_473_mberry.png",
+    "source": "AK"
+  },
+  "rubens paiva": {
+    "name": "Balloon Party",
+    "img": "R1999:10019.webp",
+    "source": "R1999"
+  },
+  "rudolf diels": {
+    "name": "Junko Akashi",
+    "img": "BA:13007.webp",
+    "source": "BA"
+  },
+  "rudolf mentzel": {
+    "name": "Astraea",
+    "img": "FGO:servant242_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "rudolf rahn": {
+    "name": "Gray",
+    "img": "FGO:servant243_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "rudolf schmundt": {
+    "name": "Arthur von Streit",
+    "img": "CRN/CRN_Arthur_von_Streit.jpg",
+    "source": "REPO_GEN"
+  },
+  "rudolf toussaint": {
+    "name": "Manato",
+    "img": "ZZZ:manato.webp",
+    "source": "ZZZ"
+  },
+  "ruslan abdulgani": {
+    "name": "Shun Sunohara",
+    "img": "BA:10011.webp",
+    "source": "BA"
+  },
+  "russell b long": {
+    "name": "Cowpens",
+    "img": "AL:CowpensShipyardIcon.png",
+    "source": "AL"
+  },
+  "rutilio sermonti": {
+    "name": "Pavia",
+    "img": "R1999:10012.webp",
+    "source": "R1999"
+  },
+  "ruzi nazar": {
+    "name": "Akebono",
+    "img": "KC:15.png",
+    "source": "KC"
+  },
+  "sagadat nurmagambetov": {
+    "name": "Alina",
+    "img": "KAZ/KAZ_Alina.jpg",
+    "source": "REPO_GEN"
+  },
+  "saito noboru": {
+    "name": "Chitose",
+    "img": "AL:ChitoseShipyardIcon.png",
+    "source": "AL"
+  },
+  "sakomizu hisatsune": {
+    "name": "An Shan",
+    "img": "AL:An_ShanShipyardIcon.png",
+    "source": "AL"
+  },
+  "sakurauchi yoshio": {
+    "name": "Chiyoda",
+    "img": "AL:ChiyodaShipyardIcon.png",
+    "source": "AL"
+  },
+  "sam yorty": {
+    "name": "Craven",
+    "img": "AL:CravenShipyardIcon.png",
+    "source": "AL"
+  },
+  "samora machel": {
+    "name": "Sugar",
+    "img": "NIKKE:c140.jpg",
+    "source": "NIKKE"
+  },
+  "sandro pertini": {
+    "name": "Amiya",
+    "img": "AK:char_002_amiya.png",
+    "source": "AK"
+  },
+  "sang phathanothai": {
+    "name": "Minase",
+    "img": "AL:MinaseShipyardIcon.png",
+    "source": "AL"
+  },
+  "santiago carrillo solares": {
+    "name": "Inazuma",
+    "img": "AL:InazumaShipyardIcon.png",
+    "source": "AL"
+  },
+  "santiago roel garcia": {
+    "name": "Stanly",
+    "img": "AL:StanlyShipyardIcon.png",
+    "source": "AL"
+  },
+  "sarwo edhie wibowo": {
+    "name": "Kokona Sunohara",
+    "img": "BA:10050.webp",
+    "source": "BA"
+  },
+  "sato eisaku": {
+    "name": "Utage",
+    "img": "AK:char_337_utage.png",
+    "source": "AK"
+  },
+  "sato kenryo": {
+    "name": "Daisen",
+    "img": "AL:DaisenShipyardIcon.png",
+    "source": "AL"
+  },
+  "sava yaskevich": {
+    "name": "General Liu",
+    "img": "GFL:gfl_316.jpg",
+    "source": "GFL"
+  },
+  "savic markovic stedimlija": {
+    "name": "Wasp",
+    "img": "AL:WaspShipyardIcon.png",
+    "source": "AL"
+  },
+  "sean francis macentee": {
+    "name": "Nubian",
+    "img": "AL:NubianShipyardIcon.png",
+    "source": "AL"
+  },
+  "sejdo bajramovic": {
+    "name": "Lewis",
+    "img": "GFL:gfl_253.jpg",
+    "source": "GFL"
+  },
+  "sejima ryuzo": {
+    "name": "Chao Ho",
+    "img": "AL:Chao_HoShipyardIcon.png",
+    "source": "AL"
+  },
+  "sekula drljevic": {
+    "name": "West Virginia",
+    "img": "AL:West_VirginiaShipyardIcon.png",
+    "source": "AL"
+  },
+  "selwyn lloyd": {
+    "name": "Verdant",
+    "img": "AK:char_4107_vrdant.png",
+    "source": "AK"
+  },
+  "semyon timoshenko": {
+    "name": "Harusame",
+    "img": "KC:405.png",
+    "source": "KC"
+  },
+  "serafima amosova": {
+    "name": "Seth",
+    "img": "ZZZ:seth.webp",
+    "source": "ZZZ"
+  },
+  "serge obolensky": {
+    "name": "PP-90",
+    "img": "GFL:gfl_23.jpg",
+    "source": "GFL"
+  },
+  "sergey bessonov": {
+    "name": "Desert Eagle",
+    "img": "GFL:gfl_272.jpg",
+    "source": "GFL"
+  },
+  "sergey burmistrov": {
+    "name": "Oleg",
+    "img": "MPR/MPR_Oleg.jpg",
+    "source": "REPO_GEN"
+  },
+  "sergey ilyushin": {
+    "name": "Makigumo",
+    "img": "KC:134.png",
+    "source": "KC"
+  },
+  "sergey izvekov": {
+    "name": "Zas M21",
+    "img": "GFL:gfl_196.jpg",
+    "source": "GFL"
+  },
+  "sergey semanov": {
+    "name": "VM59",
+    "img": "GFL:gfl_52.jpg",
+    "source": "GFL"
+  },
+  "sergey solovyev": {
+    "name": "PP-2000",
+    "img": "GFL:gfl_24.jpg",
+    "source": "GFL"
+  },
+  "sergey vikulov": {
+    "name": "Yahagi",
+    "img": "KC:139.png",
+    "source": "KC"
+  },
+  "seyni kountche": {
+    "name": "Nozel Silva",
+    "img": "ZAR/ZAR_Nozel_Silva.jpg",
+    "source": "REPO_GEN"
+  },
+  "shehu shagari": {
+    "name": "Cleopatra",
+    "img": "HAU/HAU_Cleopatra.jpg",
+    "source": "REPO_GEN"
+  },
+  "sher muhammad korsirmat": {
+    "name": "Guiscard",
+    "img": "UTL/UTL_Guiscard.jpg",
+    "source": "REPO_GEN"
+  },
+  "shiina etsusaburo": {
+    "name": "Fujinami",
+    "img": "AL:FujinamiShipyardIcon.png",
+    "source": "AL"
+  },
+  "shirley williams": {
+    "name": "Delphine",
+    "img": "AK:char_4110_delphn.png",
+    "source": "AK"
+  },
+  "sid mcmath": {
+    "name": "Dace",
+    "img": "AL:DaceShipyardIcon.png",
+    "source": "AL"
+  },
+  "sigismund von braun": {
+    "name": "Haruka Igusa",
+    "img": "BA:16000.webp",
+    "source": "BA"
+  },
+  "silvano santander": {
+    "name": "Arthur Pendragon",
+    "img": "FGO:servant160_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "silvio villegas": {
+    "name": "Rin Tohsaka",
+    "img": "HSR:1508.png",
+    "source": "HSR"
+  },
+  "singkapo sikhotchounlamany": {
+    "name": "Jiaoqiu",
+    "img": "HSR:1218.png",
+    "source": "HSR"
+  },
+  "siseno ramos sarmento": {
+    "name": "Dikke",
+    "img": "R1999:10017.webp",
+    "source": "R1999"
+  },
+  "sisouk na champassak": {
+    "name": "Feixiao",
+    "img": "HSR:1220.png",
+    "source": "HSR"
+  },
+  "slava stetsko": {
+    "name": "Maillé Brézé",
+    "img": "AL:Maillé_BrézéShipyardIcon.png",
+    "source": "AL"
+  },
+  "soewirjo": {
+    "name": "Rumi Akeshiro",
+    "img": "BA:10069.webp",
+    "source": "BA"
+  },
+  "somsanith vongkotrattana": {
+    "name": "Yunli",
+    "img": "HSR:1221.png",
+    "source": "HSR"
+  },
+  "son sann": {
+    "name": "Huan Ch'ang",
+    "img": "AL:Huan_Ch'angShipyardIcon.png",
+    "source": "AL"
+  },
+  "song xilian": {
+    "name": "Ren Pa",
+    "img": "YUN/YUN_Ren_Pa.jpg",
+    "source": "REPO_GEN"
+  },
+  "sotero del rio gundian": {
+    "name": "Wu Zetian",
+    "img": "FGO:servant170_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "soukane vilaysarn": {
+    "name": "Lingsha",
+    "img": "HSR:1222.png",
+    "source": "HSR"
+  },
+  "sounthone patthammavong": {
+    "name": "Moze",
+    "img": "HSR:1223.png",
+    "source": "HSR"
+  },
+  "souphanouvong": {
+    "name": "Ruan Mei",
+    "img": "HSR:1303.png",
+    "source": "HSR"
+  },
+  "souvanna phouma": {
+    "name": "Northampton",
+    "img": "AL:NorthamptonShipyardIcon.png",
+    "source": "AL"
+  },
+  "spiro agnew": {
+    "name": "Denver",
+    "img": "AL:DenverShipyardIcon.png",
+    "source": "AL"
+  },
+  "stanislav balan": {
+    "name": "Blemishine",
+    "img": "AK:char_423_blemsh.png",
+    "source": "AK"
+  },
+  "stanley ho": {
+    "name": "Rope",
+    "img": "AK:char_236_rope.png",
+    "source": "AK"
+  },
+  "stefan klechkov": {
+    "name": "Fartooth",
+    "img": "AK:char_430_fartth.png",
+    "source": "AK"
+  },
+  "stefan tiso": {
+    "name": "I-13",
+    "img": "AL:I-13ShipyardIcon.png",
+    "source": "AL"
+  },
+  "stepan lenkavskyi": {
+    "name": "Masséna",
+    "img": "AL:MassénaShipyardIcon.png",
+    "source": "AL"
+  },
+  "stepan nosov": {
+    "name": "Kazan",
+    "img": "AL:KazanShipyardIcon.png",
+    "source": "AL"
+  },
+  "stepan vasiliev": {
+    "name": "Asagumo",
+    "img": "KC:413.png",
+    "source": "KC"
+  },
+  "stojiljko kajevic": {
+    "name": "Webley",
+    "img": "GFL:gfl_294.jpg",
+    "source": "GFL"
+  },
+  "stylianos pattakos": {
+    "name": "Novel",
+    "img": "NIKKE:c212.jpg",
+    "source": "NIKKE"
+  },
+  "sugita ichiji": {
+    "name": "Myoko",
+    "img": "SHO/SHO_Myoko.jpg",
+    "source": "REPO_GEN"
+  },
+  "suharto": {
+    "name": "Tomimi",
+    "img": "INS/INS_Tomimi.jpg",
+    "source": "REPO_GEN"
+  },
+  "sukhan babayev": {
+    "name": "Nayoro",
+    "img": "AL:NayoroShipyardIcon.png",
+    "source": "AL"
+  },
+  "sukich nimmanheminda": {
+    "name": "Minazuki",
+    "img": "AL:MinazukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "sulo suorttanen": {
+    "name": "Yidhari",
+    "img": "ZZZ:yidhari.webp",
+    "source": "ZZZ"
+  },
+  "sultan ibraimov": {
+    "name": "Nautilus",
+    "img": "AL:NautilusShipyardIcon.png",
+    "source": "AL"
+  },
+  "sun liren": {
+    "name": "Asakaze",
+    "img": "KC:472.png",
+    "source": "KC"
+  },
+  "sunyat rakhmatullin": {
+    "name": "Louisville",
+    "img": "AL:LouisvilleShipyardIcon.png",
+    "source": "AL"
+  },
+  "surya bahadur thapa": {
+    "name": "Yuzu Hanaoka",
+    "img": "BA:10018.webp",
+    "source": "BA"
+  },
+  "susanna pechuro": {
+    "name": "Liberator",
+    "img": "GFL:gfl_283.jpg",
+    "source": "GFL"
+  },
+  "sutan sjahrir": {
+    "name": "Mina Konoe",
+    "img": "BA:10070.webp",
+    "source": "BA"
+  },
+  "suzuki kyuhei": {
+    "name": "Hanazuki",
+    "img": "AL:HanazukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "suzuki teiichi": {
+    "name": "Fumizuki",
+    "img": "AL:FumizukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "sven arntzen": {
+    "name": "Evelyn",
+    "img": "R1999:10140.webp",
+    "source": "R1999"
+  },
+  "sven stray": {
+    "name": "Perchta",
+    "img": "R1999:10139.webp",
+    "source": "R1999"
+  },
+  "svere riisns": {
+    "name": "Narcissus",
+    "img": "R1999:10135.webp",
+    "source": "R1999"
+  },
+  "sylvestre nsanzimana": {
+    "name": "Serina Sumi",
+    "img": "BA:26003.webp",
+    "source": "BA"
+  },
+  "tabare berreta": {
+    "name": "Saten Ruiko Saten",
+    "img": "BA:26011.webp",
+    "source": "BA"
+  },
+  "tadanori nagayama": {
+    "name": "Furutaka",
+    "img": "AL:FurutakaShipyardIcon.png",
+    "source": "AL"
+  },
+  "tahi bonar simatupang": {
+    "name": "Ceylon",
+    "img": "INS/INS_Ceylon.jpg",
+    "source": "REPO_GEN"
+  },
+  "takase jiro": {
+    "name": "Chaser",
+    "img": "AL:ChaserShipyardIcon.png",
+    "source": "AL"
+  },
+  "takashima masuo": {
+    "name": "Mullany",
+    "img": "AL:MullanyShipyardIcon.png",
+    "source": "AL"
+  },
+  "takeda goro": {
+    "name": "Shirayuki",
+    "img": "GNG/GNG_Shirayuki.jpg",
+    "source": "REPO_GEN"
+  },
+  "takeshita yoshiharu": {
+    "name": "Chen Hai",
+    "img": "AL:Chen_HaiShipyardIcon.png",
+    "source": "AL"
+  },
+  "tancredo neves": {
+    "name": "Charlie",
+    "img": "R1999:10014.webp",
+    "source": "R1999"
+  },
+  "tao xisheng": {
+    "name": "Shaw",
+    "img": "AK:char_277_sqrrel.png",
+    "source": "AK"
+  },
+  "tatyana okuneva": {
+    "name": "62 Shiki",
+    "img": "GFL:gfl_249.jpg",
+    "source": "GFL"
+  },
+  "temirlan alibievich dzhangildin": {
+    "name": "Olga",
+    "img": "KYR/KYR_Olga.jpg",
+    "source": "REPO_GEN"
+  },
+  "teo snellman": {
+    "name": "Yixuan",
+    "img": "ZZZ:yixuan.webp",
+    "source": "ZZZ"
+  },
+  "terence o neill": {
+    "name": "Shimakaze",
+    "img": "AL:ShimakazeShipyardIcon.png",
+    "source": "AL"
+  },
+  "teymur bakhtiar": {
+    "name": "Shirin Bakhtiar",
+    "img": "IRL/IRL_Shirin_Bakhtiar.jpg",
+    "source": "REPO_GEN"
+  },
+  "thakin mya": {
+    "name": "Hai Chou",
+    "img": "AL:Hai_ChouShipyardIcon.png",
+    "source": "AL"
+  },
+  "thakin nu": {
+    "name": "Hai Tien",
+    "img": "AL:Hai_TienShipyardIcon.png",
+    "source": "AL"
+  },
+  "theodor frundt": {
+    "name": "MP-446",
+    "img": "GFL:gfl_91.jpg",
+    "source": "GFL"
+  },
+  "theodor oberlander": {
+    "name": "Fuuka Aikiyo",
+    "img": "BA:23001.webp",
+    "source": "BA"
+  },
+  "thomas ndabemeye": {
+    "name": "Koyanskaya of Darkness",
+    "img": "FGO:servant334_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "tido j gaspar": {
+    "name": "I-168",
+    "img": "AL:I-168ShipyardIcon.png",
+    "source": "AL"
+  },
+  "todor zhekov": {
+    "name": "Ashlock",
+    "img": "AK:char_431_ashlok.png",
+    "source": "AK"
+  },
+  "todor zhivkov": {
+    "name": "Wild Mane",
+    "img": "AK:char_496_wildmn.png",
+    "source": "AK"
+  },
+  "togtokh": {
+    "name": "Raleigh",
+    "img": "AL:RaleighShipyardIcon.png",
+    "source": "AL"
+  },
+  "tomas garcia garcia": {
+    "name": "Paris",
+    "img": "FGO:servant255_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "tomas garcia rebull": {
+    "name": "Junyou",
+    "img": "AL:JunyouShipyardIcon.png",
+    "source": "AL"
+  },
+  "torcuato fernandez miranda": {
+    "name": "Perfumer",
+    "img": "AK:char_181_flower.png",
+    "source": "AK"
+  },
+  "torcuato s di tella": {
+    "name": "Hijikata Toshizō",
+    "img": "FGO:servant161_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "touby lyfoung": {
+    "name": "Northampton II",
+    "img": "AL:Northampton_IIShipyardIcon.png",
+    "source": "AL"
+  },
+  "tran van van": {
+    "name": "Yamato",
+    "img": "KC:131.png",
+    "source": "KC"
+  },
+  "truong chinh": {
+    "name": "Nenohi",
+    "img": "KC:39.png",
+    "source": "KC"
+  },
+  "truong tu anh": {
+    "name": "Akigumo",
+    "img": "KC:132.png",
+    "source": "KC"
+  },
+  "tsuchida kuniyasu": {
+    "name": "FEater",
+    "img": "AK:char_241_panda.png",
+    "source": "AK"
+  },
+  "tulsi giri": {
+    "name": "Chihiro Kagami",
+    "img": "BA:20013.webp",
+    "source": "BA"
+  },
+  "tun abdul razak": {
+    "name": "Melania",
+    "img": "R1999:10057.webp",
+    "source": "R1999"
+  },
+  "turdakun usubaliev": {
+    "name": "Nevada",
+    "img": "AL:NevadaShipyardIcon.png",
+    "source": "AL"
+  },
+  "tuure junnila": {
+    "name": "Yuzuha",
+    "img": "ZZZ:yuzuha.webp",
+    "source": "ZZZ"
+  },
+  "tuure lehen": {
+    "name": "Tuesday",
+    "img": "R1999:10084.webp",
+    "source": "R1999"
+  },
+  "txabi etxebarrieta": {
+    "name": "Minamoto no Tametomo",
+    "img": "FGO:servant350_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "tydeo larre borges": {
+    "name": "Yukari Kadenokouji",
+    "img": "BA:10081.webp",
+    "source": "BA"
+  },
+  "ueki koshiro": {
+    "name": "Ayanami",
+    "img": "AL:AyanamiShipyardIcon.png",
+    "source": "AL"
+  },
+  "ugo la malfa": {
+    "name": "Kal'tsit",
+    "img": "AK:char_003_kalts.png",
+    "source": "AK"
+  },
+  "ulisses cortes": {
+    "name": "iDoll Ocean",
+    "img": "NIKKE:c305.jpg",
+    "source": "NIKKE"
+  },
+  "ulrich sahm": {
+    "name": "P7",
+    "img": "GFL:gfl_100.jpg",
+    "source": "GFL"
+  },
+  "unenbayan": {
+    "name": "Ranger",
+    "img": "AL:RangerShipyardIcon.png",
+    "source": "AL"
+  },
+  "urazynbet khalmuratov": {
+    "name": "Marblehead",
+    "img": "AL:MarbleheadShipyardIcon.png",
+    "source": "AL"
+  },
+  "ushiba nobuhiko": {
+    "name": "Fusou",
+    "img": "AL:FusouShipyardIcon.png",
+    "source": "AL"
+  },
+  "vadim kozhinov": {
+    "name": "416",
+    "img": "GFL:gfl_65.jpg",
+    "source": "GFL"
+  },
+  "valentin abramov": {
+    "name": "SVT-38",
+    "img": "GFL:gfl_40.jpg",
+    "source": "GFL"
+  },
+  "valentin rasputin": {
+    "name": "Type56-1",
+    "img": "GFL:gfl_66.jpg",
+    "source": "GFL"
+  },
+  "valentina stupina": {
+    "name": "Severian",
+    "img": "ZZZ:severian.webp",
+    "source": "ZZZ"
+  },
+  "valery yemelyanov": {
+    "name": "M12",
+    "img": "GFL:gfl_191.jpg",
+    "source": "GFL"
+  },
+  "varlam shamalov": {
+    "name": "Fr FAMAS",
+    "img": "GFL:gfl_69.jpg",
+    "source": "GFL"
+  },
+  "vasco leitao da cunha": {
+    "name": "Baby Blue",
+    "img": "R1999:10013.webp",
+    "source": "R1999"
+  },
+  "vasil boydev": {
+    "name": "Misaki Imashino",
+    "img": "BA:10041.webp",
+    "source": "BA"
+  },
+  "vasily belov": {
+    "name": "Katori",
+    "img": "KC:154.png",
+    "source": "KC"
+  },
+  "vasily blokhin": {
+    "name": "Amatsukaze",
+    "img": "KC:181.png",
+    "source": "KC"
+  },
+  "vasily boyarshinov": {
+    "name": "KSVK",
+    "img": "ZLT/ZLT_KSVK.jpg",
+    "source": "REPO_GEN"
+  },
+  "vasily ledkov": {
+    "name": "Akitsushima",
+    "img": "KC:445.png",
+    "source": "KC"
+  },
+  "vasily likhanov": {
+    "name": "Tomoe Sashiro",
+    "img": "BA:16007.webp",
+    "source": "BA"
+  },
+  "vasily lytkin": {
+    "name": "FF FNC",
+    "img": "GFL:gfl_70.jpg",
+    "source": "GFL"
+  },
+  "vasily semyonov": {
+    "name": "Rupee",
+    "img": "NIKKE:c200.jpg",
+    "source": "NIKKE"
+  },
+  "vasily shukshin": {
+    "name": "Type03",
+    "img": "GFL:gfl_239.jpg",
+    "source": "GFL"
+  },
+  "vasily shulgin": {
+    "name": "PSM",
+    "img": "GFL:gfl_140.jpg",
+    "source": "GFL"
+  },
+  "vasily yuksern": {
+    "name": "Yayoi",
+    "img": "KC:164.png",
+    "source": "KC"
+  },
+  "vasily zaytsev": {
+    "name": "Vasily",
+    "img": "URL/URL_Vasily.jpg",
+    "source": "REPO_GEN"
+  },
+  "vasyl halasa": {
+    "name": "Tartu",
+    "img": "AL:TartuShipyardIcon.png",
+    "source": "AL"
+  },
+  "vasyl stus": {
+    "name": "Miranda",
+    "img": "NIKKE:c032.jpg",
+    "source": "NIKKE"
+  },
+  "vause raw": {
+    "name": "Shouhou",
+    "img": "AL:ShouhouShipyardIcon.png",
+    "source": "AL"
+  },
+  "veikko vennamo": {
+    "name": "Zhao",
+    "img": "ZZZ:zhao.webp",
+    "source": "ZZZ"
+  },
+  "velibor jonic": {
+    "name": "Flutterpage",
+    "img": "R1999:10092.webp",
+    "source": "R1999"
+  },
+  "velimir piletic": {
+    "name": "Willow",
+    "img": "R1999:10091.webp",
+    "source": "R1999"
+  },
+  "ventura rodriguez": {
+    "name": "Renge Fuwa",
+    "img": "BA:10082.webp",
+    "source": "BA"
+  },
+  "victor garcia costa": {
+    "name": "Chacha",
+    "img": "FGO:servant162_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "victor saude maria": {
+    "name": "Julia",
+    "img": "NIKKE:c150.jpg",
+    "source": "NIKKE"
+  },
+  "viktor abakumov": {
+    "name": "100 Shiki",
+    "img": "GFL:gfl_228.jpg",
+    "source": "GFL"
+  },
+  "viktor astafyev": {
+    "name": "Miller",
+    "img": "AL:MillerShipyardIcon.png",
+    "source": "AL"
+  },
+  "viktor bezverkhiy": {
+    "name": "TAC-50",
+    "img": "GFL:gfl_222.jpg",
+    "source": "GFL"
+  },
+  "viktor mitrakov": {
+    "name": "Mk 12",
+    "img": "GFL:gfl_226.jpg",
+    "source": "GFL"
+  },
+  "vil lipatov": {
+    "name": "Krasny Kavkaz",
+    "img": "AL:Krasny_KavkazShipyardIcon.png",
+    "source": "AL"
+  },
+  "vildan saidovich khabiev": {
+    "name": "Murmansk",
+    "img": "UZB/UZB_Murmansk.jpg",
+    "source": "REPO_GEN"
+  },
+  "ville pessi": {
+    "name": "Lucy",
+    "img": "R1999:10078.webp",
+    "source": "R1999"
+  },
+  "viorel v tilea": {
+    "name": "Vampire",
+    "img": "AL:VampireShipyardIcon.png",
+    "source": "AL"
+  },
+  "virgilio alvarez pina": {
+    "name": "Piper",
+    "img": "ZZZ:piper.webp",
+    "source": "ZZZ"
+  },
+  "virgilio tavora": {
+    "name": "Erick",
+    "img": "R1999:10053.webp",
+    "source": "R1999"
+  },
+  "vitaliy nikitchenko": {
+    "name": "Oumi",
+    "img": "AL:OumiShipyardIcon.png",
+    "source": "AL"
+  },
+  "vitaly vorotnikov": {
+    "name": "Gr HK45",
+    "img": "GFL:gfl_167.jpg",
+    "source": "GFL"
+  },
+  "vitka kempner": {
+    "name": "TAR-21",
+    "img": "UPO/UPO_TAR_21.jpg",
+    "source": "REPO_GEN"
+  },
+  "vladimir baskov": {
+    "name": "Asuna Ichinose",
+    "img": "BA:16001.webp",
+    "source": "BA"
+  },
+  "vladimir bezukladnikov": {
+    "name": "M870",
+    "img": "GFL:gfl_229.jpg",
+    "source": "GFL"
+  },
+  "vladimir chelomei": {
+    "name": "AUG",
+    "img": "GFL:gfl_73.jpg",
+    "source": "GFL"
+  },
+  "vladimir goltsov": {
+    "name": "AK-74U",
+    "img": "GFL:gfl_59.jpg",
+    "source": "GFL"
+  },
+  "vladimir kharzhevsky": {
+    "name": "Gr USPCompact",
+    "img": "GFL:gfl_141.jpg",
+    "source": "GFL"
+  },
+  "vladimir kibardin": {
+    "name": "RPD",
+    "img": "GFL:gfl_84.jpg",
+    "source": "GFL"
+  },
+  "vladimir konovalov": {
+    "name": "Unyo",
+    "img": "KC:522.png",
+    "source": "KC"
+  },
+  "vladimir novikov": {
+    "name": "SSG3000",
+    "img": "GFL:gfl_273.jpg",
+    "source": "GFL"
+  },
+  "vladimir samarin": {
+    "name": "SCW",
+    "img": "GFL:gfl_169.jpg",
+    "source": "GFL"
+  },
+  "vladimir semichastny": {
+    "name": "SIG-510",
+    "img": "GFL:gfl_74.jpg",
+    "source": "GFL"
+  },
+  "vladimir sobolev": {
+    "name": "RT-20",
+    "img": "GFL:gfl_241.jpg",
+    "source": "GFL"
+  },
+  "vladimir soloukhin": {
+    "name": "FF M249SAW",
+    "img": "GFL:gfl_79.jpg",
+    "source": "GFL"
+  },
+  "vladimir trapeznikov": {
+    "name": "M82A1",
+    "img": "GFL:gfl_231.jpg",
+    "source": "GFL"
+  },
+  "vo nguyen giap": {
+    "name": "Murasame",
+    "img": "KC:44.png",
+    "source": "KC"
+  },
+  "volodymyr horbovyi": {
+    "name": "Vauquelin",
+    "img": "AL:VauquelinShipyardIcon.png",
+    "source": "AL"
+  },
+  "vsevolod holubnychyi": {
+    "name": "Owari",
+    "img": "AL:OwariShipyardIcon.png",
+    "source": "AL"
+  },
+  "vsevolod kochetov": {
+    "name": "FF FNP9",
+    "img": "GFL:gfl_90.jpg",
+    "source": "GFL"
+  },
+  "vu van mau": {
+    "name": "Yugumo",
+    "img": "KC:133.png",
+    "source": "KC"
+  },
+  "vyacheslav malyshev": {
+    "name": "Type64",
+    "img": "GFL:gfl_94.jpg",
+    "source": "GFL"
+  },
+  "vyacheslav molotov": {
+    "name": "C-MS",
+    "img": "GFL:gfl_213.jpg",
+    "source": "GFL"
+  },
+  "wada hiro": {
+    "name": "Chi An",
+    "img": "AL:Chi_AnShipyardIcon.png",
+    "source": "AL"
+  },
+  "waldemar kraft": {
+    "name": "Mondragon M1908",
+    "img": "GFL:gfl_317.jpg",
+    "source": "GFL"
+  },
+  "waldemar magunia": {
+    "name": "PM1910",
+    "img": "GFL:gfl_319.jpg",
+    "source": "GFL"
+  },
+  "walt rostow": {
+    "name": "Dewey",
+    "img": "AL:DeweyShipyardIcon.png",
+    "source": "AL"
+  },
+  "walter bertsch": {
+    "name": "Miyabi",
+    "img": "ZZZ:miyabi.webp",
+    "source": "ZZZ"
+  },
+  "walter emmerich": {
+    "name": "Mihara",
+    "img": "NIKKE:c161.jpg",
+    "source": "NIKKE"
+  },
+  "walter gordon": {
+    "name": "Herring",
+    "img": "AL:HerringShipyardIcon.png",
+    "source": "AL"
+  },
+  "walter judd": {
+    "name": "Downes",
+    "img": "AL:DownesShipyardIcon.png",
+    "source": "AL"
+  },
+  "walter neum": {
+    "name": "Gr G36c",
+    "img": "GFL:gfl_104.jpg",
+    "source": "GFL"
+  },
+  "walter schellenberg": {
+    "name": "VP1915",
+    "img": "GFL:gfl_333.jpg",
+    "source": "GFL"
+  },
+  "walther hewel": {
+    "name": "Chinatsu Hinomiya",
+    "img": "BA:26000.webp",
+    "source": "BA"
+  },
+  "walther hofmann": {
+    "name": "Aśvatthāman",
+    "img": "FGO:servant248_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "walther moreira salles": {
+    "name": "Glyndŵr",
+    "img": "R1999:10137.webp",
+    "source": "R1999"
+  },
+  "walther schroder": {
+    "name": "Gr MG5",
+    "img": "GFL:gfl_109.jpg",
+    "source": "GFL"
+  },
+  "wang jiashan": {
+    "name": "Chien Wu",
+    "img": "AL:Chien_WuShipyardIcon.png",
+    "source": "AL"
+  },
+  "wang shaoyuan": {
+    "name": "Harukaze",
+    "img": "KC:473.png",
+    "source": "KC"
+  },
+  "ward hermans": {
+    "name": "Ribeyrolles",
+    "img": "GFL:gfl_171.jpg",
+    "source": "GFL"
+  },
+  "washington beltran mullin": {
+    "name": "Umika Satohama",
+    "img": "BA:10090.webp",
+    "source": "BA"
+  },
+  "watanabe keitaro": {
+    "name": "Hoshiguma",
+    "img": "GNG/GNG_Hoshiguma.jpg",
+    "source": "REPO_GEN"
+  },
+  "werner dankwort": {
+    "name": "Asclepius",
+    "img": "FGO:servant249_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "wichit wichitwathakan": {
+    "name": "Mikazuki",
+    "img": "AL:MikazukiShipyardIcon.png",
+    "source": "AL"
+  },
+  "wilbur mills": {
+    "name": "Fargo",
+    "img": "AL:FargoShipyardIcon.png",
+    "source": "AL"
+  },
+  "wilhelm burgdorf": {
+    "name": "Agir",
+    "img": "GER/GER_Agir.jpg",
+    "source": "REPO_GEN"
+  },
+  "wilhelm heuber": {
+    "name": "Privaty",
+    "img": "NIKKE:c170.jpg",
+    "source": "NIKKE"
+  },
+  "wilhelm koppe": {
+    "name": "Yulha",
+    "img": "NIKKE:c171.jpg",
+    "source": "NIKKE"
+  },
+  "wilhelm ritter von thoma": {
+    "name": "Mydei",
+    "img": "HSR:1404.png",
+    "source": "HSR"
+  },
+  "wilhelm stuckart": {
+    "name": "Juri Ushimaki",
+    "img": "BA:26002.webp",
+    "source": "BA"
+  },
+  "william guy": {
+    "name": "Flasher",
+    "img": "AL:FlasherShipyardIcon.png",
+    "source": "AL"
+  },
+  "william henry fitzjohn": {
+    "name": "Sotheby",
+    "img": "R1999:10006.webp",
+    "source": "R1999"
+  },
+  "william martin": {
+    "name": "Foote",
+    "img": "AL:FooteShipyardIcon.png",
+    "source": "AL"
+  },
+  "william odongo omamo": {
+    "name": "Pensacola",
+    "img": "AL:PensacolaShipyardIcon.png",
+    "source": "AL"
+  },
+  "william p rogers": {
+    "name": "Franklin",
+    "img": "AL:FranklinShipyardIcon.png",
+    "source": "AL"
+  },
+  "william r peers": {
+    "name": "Hare Omagari",
+    "img": "BA:23003.webp",
+    "source": "BA"
+  },
+  "william rip robertson": {
+    "name": "Ingraham",
+    "img": "AL:IngrahamShipyardIcon.png",
+    "source": "AL"
+  },
+  "william tolbert": {
+    "name": "Pasadena",
+    "img": "AL:PasadenaShipyardIcon.png",
+    "source": "AL"
+  },
+  "william w momyer": {
+    "name": "Artoria Caster",
+    "img": "FGO:servant284_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "william winter": {
+    "name": "Georgia",
+    "img": "AL:GeorgiaShipyardIcon.png",
+    "source": "AL"
+  },
+  "winnie ewing": {
+    "name": "Grenville",
+    "img": "AL:GrenvilleShipyardIcon.png",
+    "source": "AL"
+  },
+  "wolfgang schenck": {
+    "name": "Himiko",
+    "img": "FGO:servant292_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "xabier zumalde": {
+    "name": "Archetype: Earth",
+    "img": "FGO:servant351_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "xavier vallat": {
+    "name": "Dolphin",
+    "img": "AL:DolphinShipyardIcon.png",
+    "source": "AL"
+  },
+  "xiao shuxuan": {
+    "name": "Leizi",
+    "img": "AK:char_306_leizi.png",
+    "source": "AK"
+  },
+  "yakov agranov": {
+    "name": "ACR",
+    "img": "GFL:gfl_274.jpg",
+    "source": "GFL"
+  },
+  "yakov malik": {
+    "name": "43M",
+    "img": "GFL:gfl_291.jpg",
+    "source": "GFL"
+  },
+  "yamagiwa masamichi": {
+    "name": "Hakuhou",
+    "img": "AL:HakuhouShipyardIcon.png",
+    "source": "AL"
+  },
+  "yaroslav stetsko": {
+    "name": "Émile Bertin",
+    "img": "AL:Émile_BertinShipyardIcon.png",
+    "source": "AL"
+  },
+  "yegor burlov": {
+    "name": "Minneapolis",
+    "img": "AL:MinneapolisShipyardIcon.png",
+    "source": "AL"
+  },
+  "yegor ligachev": {
+    "name": "Type88",
+    "img": "GFL:gfl_95.jpg",
+    "source": "GFL"
+  },
+  "yekaterina furtseva": {
+    "name": "SPP-1",
+    "img": "GFL:gfl_98.jpg",
+    "source": "GFL"
+  },
+  "yelena bonner": {
+    "name": "Gr Mk23",
+    "img": "GFL:gfl_99.jpg",
+    "source": "GFL"
+  },
+  "yelena karbysheva": {
+    "name": "PPD-40",
+    "img": "GFL:gfl_336.jpg",
+    "source": "GFL"
+  },
+  "yevdokya rachkevich": {
+    "name": "Sigrid",
+    "img": "ZZZ:sigrid.webp",
+    "source": "ZZZ"
+  },
+  "yevgeniy yevseyev": {
+    "name": "Mk46",
+    "img": "GFL:gfl_240.jpg",
+    "source": "GFL"
+  },
+  "yevgeniy yudin": {
+    "name": "Ooyodo",
+    "img": "KC:183.png",
+    "source": "KC"
+  },
+  "yevgeniya taratuta": {
+    "name": "Scout",
+    "img": "GFL:gfl_255.jpg",
+    "source": "GFL"
+  },
+  "yevgeny dragunov": {
+    "name": "Thunder",
+    "img": "GFL:gfl_202.jpg",
+    "source": "GFL"
+  },
+  "yevgeny primakov": {
+    "name": "Type80",
+    "img": "GFL:gfl_199.jpg",
+    "source": "GFL"
+  },
+  "yevsei liberman": {
+    "name": "UMP40",
+    "img": "GFL:gfl_102.jpg",
+    "source": "GFL"
+  },
+  "yigael gluckstein": {
+    "name": "Harold",
+    "img": "AK:char_4114_harold.png",
+    "source": "AK"
+  },
+  "yitzhak arad": {
+    "name": "Gouden Leeuw",
+    "img": "AL:Gouden_LeeuwShipyardIcon.png",
+    "source": "AL"
+  },
+  "yitzhak wittenberg": {
+    "name": "Götz von Berlichingen",
+    "img": "AL:Götz_von_BerlichingenShipyardIcon.png",
+    "source": "AL"
+  },
+  "yokoi hideki": {
+    "name": "Jaye",
+    "img": "AK:char_272_strong.png",
+    "source": "AK"
+  },
+  "yoshino shinji": {
+    "name": "Hakuryuu",
+    "img": "AL:HakuryuuShipyardIcon.png",
+    "source": "AL"
+  },
+  "younoussi toure": {
+    "name": "Thatcher",
+    "img": "AL:ThatcherShipyardIcon.png",
+    "source": "AL"
+  },
+  "yrjo von gronhagen": {
+    "name": "Katō Danzō",
+    "img": "FGO:servant188_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "yu jingtao": {
+    "name": "Curlew",
+    "img": "AL:CurlewShipyardIcon.png",
+    "source": "AL"
+  },
+  "yu jingyuan": {
+    "name": "Fei Yuen",
+    "img": "AL:Fei_YuenShipyardIcon.png",
+    "source": "AL"
+  },
+  "yuri andropov": {
+    "name": "FF F2000",
+    "img": "GFL:gfl_107.jpg",
+    "source": "GFL"
+  },
+  "yuriy vlasov": {
+    "name": "PK",
+    "img": "GFL:gfl_85.jpg",
+    "source": "GFL"
+  },
+  "yury hamretskyi": {
+    "name": "Oyashio",
+    "img": "AL:OyashioShipyardIcon.png",
+    "source": "AL"
+  },
+  "yuryi tys": {
+    "name": "GM6 Lynx",
+    "img": "GFL:gfl_320.jpg",
+    "source": "GFL"
+  },
+  "yves bouthillier": {
+    "name": "Evertsen",
+    "img": "AL:EvertsenShipyardIcon.png",
+    "source": "AL"
+  },
+  "zbigniew brzezinski": {
+    "name": "Gridley",
+    "img": "AL:GridleyShipyardIcon.png",
+    "source": "AL"
+  },
+  "zeng wanzhong": {
+    "name": "Heki",
+    "img": "YUN/YUN_Heki.jpg",
+    "source": "REPO_GEN"
+  },
+  "zhang chong": {
+    "name": "Go Hou Mei",
+    "img": "YUN/YUN_Go_Hou_Mei.jpg",
+    "source": "REPO_GEN"
+  },
+  "zhang renli": {
+    "name": "Bison",
+    "img": "AK:char_325_bison.png",
+    "source": "AK"
+  },
+  "zhou fohai": {
+    "name": "Snowsant",
+    "img": "AK:char_383_snsant.png",
+    "source": "AK"
+  },
+  "zodi ikhia": {
+    "name": "Ibuki Dōji",
+    "img": "FGO:servant299_asc1_thumbnail.png",
+    "source": "FGO"
+  },
+  "zurakan imankalykova": {
+    "name": "New Orleans",
+    "img": "AL:New_OrleansShipyardIcon.png",
+    "source": "AL"
+  },
+  "zviad gamsakhurdia": {
+    "name": "Saber",
+    "img": "HSR:1014.png",
+    "source": "HSR"
+  }
+}

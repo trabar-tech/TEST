@@ -1,0 +1,9 @@
+{
+  "advisors": [
+    {"id": "custom_advisor_5", "name": "New Military Staff 5", "slot": "army_chief", "pic": "", "tag": "", "desc": "", "style": "tfr", "cost": 100, "rank": 0, "mods": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "traits": []},
+    {"id": "custom_advisor_4", "name": "Security Minister example", "slot": "sec", "pic": "", "tag": "", "desc": "", "style": "tno", "cost": 100, "mods": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "traits": []},
+    {"id": "custom_advisor_3", "name": "Economy Minister Example", "slot": "eco", "pic": "tno:idea_aaa_mario_luis_olezza.png", "tag": "", "desc": "", "style": "tno", "cost": 100, "mods": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "traits": []},
+    {"id": "custom_advisor_2", "name": "Head of Goverment example", "slot": "hog", "pic": "tno:idea_aaa_gustavo_adolfo_giro.png", "tag": "", "desc": "", "style": "tno", "cost": 100, "mods": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "traits": []},
+    {"id": "custom_advisor_1", "name": "Foreing Minister Example", "slot": "for", "pic": "", "tag": "", "desc": "", "style": "tno", "cost": 100, "mods": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "traits": []}
+  ]
+}
