@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 9,
+  "fontHelp": "font = a font of game/fonts/fonts.txt (or a .ttf / .otf there): in body / content (the text), decisions / button (the options) and each text component (title, date); none = the game font",
+  "template": "superevent",
+  "extends": "news",
+  "replaceComponents": true,
+  "layout": {
+    "canvasWidth": 752,
+    "canvasHeight": 639,
+    "widthRatio": 0.45,
+    "minWidth": 360,
+    "maxWidth": 1800,
+    "maxHeightRatio": 0.92,
+    "fitWidthToHeight": false,
+    "topMargin": 0,
+    "dragBorder": 0
+  },
+  "image": {
+    "maxWidth": 512,
+    "maxHeight": 0
+  },
+  "audio": {
+    "notifySound": false,
+    "pictureMusic": true
+  },
+  "dragRegions": [
+    {
+      "id": "titleHeaderHandle",
+      "anchor": "canvas",
+      "x": 1,
+      "y": 0,
+      "width": 748,
+      "height": 54
+    },
+    {
+      "id": "footerHandle",
+      "anchor": "viewportBottom",
+      "x": 1,
+      "y": 0,
+      "width": 748,
+      "height": 71
+    }
+  ],
+  "header": {
+    "target": "title",
+    "x": 11,
+    "y": 8,
+    "width": 724,
+    "height": 40
+  },
+  "content": {"font": "Bomb_24", 
+    "x": 71,
+    "y": 403,
+    "width": 666,
+    "height": 122,
+    "autoHeight": false,
+    "textSource": "pictureLanguageKey",
+    "align": "right",
+    "textScale": 0.60,
+    "color": "F5F1FFFF"
+  },
+  "button": {"font": "Bomb_24", 
+    "anchor": "canvas",
+    "x": 236,
+    "y": 584,
+    "width": 280,
+    "height": 36,
+    "gap": 0,
+    "textScale": 0.72,
+    "wrapText": false,
+    "textColor": "FFFFFFFF",
+    "normalAsset": "spacebar.png",
+    "hoverAsset": "spacebar.png"
+  },
+  "components": [
+    {
+      "id": "eventPicture",
+      "type": "eventPicture",
+      "fit": "cover",
+      "x": 1,
+      "y": 52,
+      "width": 750,
+      "height": 516,
+      "cropToTemplate": true
+    },
+    {
+      "id": "tnoTemplate",
+      "type": "image",
+      "asset": "Super_event_bg.png",
+      "clipPicture": true,
+      "x": 0,
+      "y": 0,
+      "width": 752,
+      "height": 639
+    },
+    {
+      "id": "title", "font": "aldrich_24_outline",
+      "type": "title",
+      "align": "central",
+      "verticalAlign": "central",
+      "textScale": 0.88,
+      "color": "FFFFFFFF"
+    },
+    {
+      "id": "date", "font": "Bomb_24",
+      "type": "date",
+      "enabled": false,
+      "x": 236,
+      "y": 560,
+      "width": 280,
+      "height": 18,
+      "align": "central",
+      "textScale": 0.60,
+      "color": "D8C9EDFF"
+    }
+  ]
+}

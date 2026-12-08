@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 9,
+  "fontHelp": "font = a font of game/fonts/fonts.txt (or a .ttf / .otf there): in body / content (the text), decisions / button (the options) and each text component (title, date); none = the game font",
+  "template": "news",
+  "style": "tno-herald-courier-separated",
+  "replaceComponents": true,
+  "layout": {
+    "canvasWidth": 528,
+    "canvasHeight": 595,
+    "widthRatio": 0.37,
+    "minWidth": 260,
+    "maxWidth": 1800,
+    "maxHeightRatio": 0.90,
+    "fitWidthToHeight": true,
+    "topMargin": 0,
+    "dragBorder": 0
+  },
+  "image": {
+    "maxWidth": 512,
+    "maxHeight": 0
+  },
+  "audio": {
+    "notifySound": true,
+    "pictureMusic": false
+  },
+  "dragRegions": [
+    {
+      "id": "mastheadHandle",
+      "anchor": "canvas",
+      "x": 18,
+      "y": 15,
+      "width": 492,
+      "height": 82
+    }
+  ],
+  "body": {"font": "hoi4_typewriter16", 
+    "x": 185,
+    "y": 146,
+    "width": 315,
+    "height": 347,
+    "autoHeight": false,
+    "textScale": 0.50,
+    "color": "24211BFF"
+  },
+  "decisions": {"font": "hoi4_typewriter16", 
+    "anchor": "afterBody",
+    "x": 212,
+    "y": 12,
+    "width": 300,
+    "height": 44,
+    "gap": 5,
+    "textScale": 0.40,
+    "wrapText": true,
+    "minTextScale": 0.32,
+    "textPadding": 10,
+    "lineGap": 1,
+    "textColor": "2A2720FF",
+    "normalAsset": "event_option_entry.png",
+    "hoverAsset": "event_option_entry.png"
+  },
+  "components": [
+    {
+      "id": "newspaperHeader",
+      "type": "image",
+      "asset": "event_news_top.png",
+      "x": 0,
+      "y": 0,
+      "width": 528,
+      "height": 114
+    },
+    {
+      "id": "reportTop",
+      "type": "image",
+      "asset": "event_report_top_win.png",
+      "x": 0,
+      "y": 114,
+      "width": 528,
+      "height": 70
+    },
+    {
+      "id": "reportMiddle",
+      "type": "image",
+      "asset": "event_report_tileable_midsection.png",
+      "heightMode": "toAfterDecisions",
+      "x": 0,
+      "y": 184,
+      "width": 528,
+      "height": 8
+    },
+    {
+      "id": "reportBottom",
+      "type": "image",
+      "asset": "event_report_bottom_win_2.png",
+      "anchor": "afterDecisions",
+      "x": 0,
+      "y": 8,
+      "width": 528,
+      "height": 38
+    },
+    {
+      "id": "title", "font": "hoi4_typewriter22",
+      "type": "title",
+      "x": 42,
+      "y": 104,
+      "width": 444,
+      "height": 30,
+      "align": "center",
+      "textScale": 0.54,
+      "color": "24211BFF"
+    },
+    {
+      "id": "eventPicture",
+      "type": "eventPicture",
+      "fit": "cover",
+      "align": "center",
+      "verticalAlign": "center",
+      "x": 28,
+      "y": 140,
+      "width": 158,
+      "height": 418
+    },
+    {
+      "id": "date", "font": "hoi4_typewriter16",
+      "type": "date",
+      "enabled": false,
+      "x": 185,
+      "y": 482,
+      "width": 315,
+      "height": 18,
+      "align": "right",
+      "textScale": 0.52,
+      "color": "5A5142FF"
+    }
+  ]
+}
