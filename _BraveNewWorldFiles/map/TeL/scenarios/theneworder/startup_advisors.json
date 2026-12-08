@@ -1,0 +1,13 @@
+{
+"countries": {
+	"1586918373363mvttfsvw_n": {
+		"style": "tno",
+		"choices": {
+			"hog": "GER_Martin_Bormann_hog",
+			"eco": "GER_Albert_Speer_eco",
+			"sec": "FUK_Taras_Bulba_Borovets_sec",
+			"for": "ENG_Roland_Ian_Kerr_Ritchie_for"
+		}
+	}
+}
+}
