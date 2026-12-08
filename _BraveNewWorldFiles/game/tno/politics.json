@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "civs": {
+    "italb": {"gov": "", "election": "none", "years": 4, "month": 1, "year": 0,
+      "parties": [
+        {"name": "Partia Fashiste e Shqipërisë", "color": "5D4037", "popularity": 78.24, "mods": [2, 6, 5, 1, 10, 3, -5, 2, 3, 1, 1]}
+      ]}
+  }
+}

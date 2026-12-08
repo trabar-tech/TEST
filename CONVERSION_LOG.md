@@ -1605,3 +1605,17 @@ All 261/261 indexed country folders (`1,664` officers), `_generic/` (`60` region
 - Re-cropped/updated **`892`** zoomed-out portraits (`851` country officers + `41` `_generic/` portraits) into tight **Head + Upper Torso** close-ups (`300×400` RGB `.jpg`, `quality=93, subsampling=0`, generous headroom preserving caps, helmets, crowns, and ears while trimming lower torso/waist/hips), leaving **`832`** already tight close-ups untouched at native resolution.
 - Rebuilt **`9`** pre-existing clipped/headless portraits (`BRD/BRD_Komana_Mwiinga.jpg`, `BRD/BRD_Temwe.jpg`, `BRD/BRD_Zee.jpg`, `BRY/BRY_Kiroranke.jpg`, `CHT/CHT_Sofia_Golden_Hand.jpg`, `CHT/CHT_Yuri_Plisetsky.jpg`, `COG/COG_Koko_Hekmatyar.jpg`, `CTL/CTL_Antonio_Fernandez_Carriedo.jpg`, `FIN/FIN_Mika.jpg`) and **`2`** wide-rigging shipgirl portraits (`DAH/DAH_Alsace.jpg`, `MPR/MPR_Admiral_Nakhimov.jpg`) from full uncropped high-resolution character artwork.
 
+---
+
+## Complete `_BraveNewWorldFiles` Overhaul Summary (UI, Decisions, Advisors, Events & Country Leaders)
+
+All remaining assets from `origin/main` (`_BraveNewWorldFiles/`) have been converted and synchronized with the general portrait cast:
+
+| Subsystem | Directory / Files | Total Files | Details |
+|---|---|---:|---|
+| **Loading Screens & Templates** | `_BraveNewWorldFiles/UI/bg/`, `UI/event_templates/`, `UI/gfx/politics/leader_unknown.png` | `34` | `16` full-HD TNO Cold-War CRT anime loading screens (`bg0.png..bg15.png`), `17` event UI frames/JSONs, and neon-cyan anime `leader_unknown.png`. |
+| **Decisions & Category Art** | `_BraveNewWorldFiles/UI/gfx/decisions/`, `game/languages/decisions/Bundle.properties` | `1,490` | All `179` decision category pictures/tiles (`75` historical human/troop scenes converted to TNO CRT anime; `104` pure map/emblem/architecture graphics preserved) + `1,310` category/decision icons & `decisions.json`. |
+| **Political Advisors & Localization** | `_BraveNewWorldFiles/UI/gfx/politics/advisors/`, `advisors.json`, `game/languages/{advisors,chiefs}/Bundle.properties`, `game/tno/advisors.json`, `startup_advisors.json` | `1,655` | `1,645` human advisor portraits rendered in tilted `65×67` TNO Polaroid + dossier-slip frames (`5` non-human vacant/council icons preserved), `1,775` `advisors.json` entries & `3,870`-line `Bundle.properties` synchronized with regional anime names & bios, plus `CHARACTER_REGISTRY.json` (`1,636` historical identities). |
+| **Super Events, News Banners & Focus Medallions** | `_BraveNewWorldFiles/UI/events/`, `map/TeL/scenarios/theneworder/{preview.png,events/theneworder_E}` | `1,015` | `627` unique TNO CRT anime Super Event & News Banner CGs (preserving crisp original Super Event historical quotes & letterbox masks), `107` anime statesman focus-wreath medallions, `13` dossier Polaroids, and `266` non-human emblem/map icons. |
+| **Country Leader Portraits** | `_BraveNewWorldFiles/game/leadersIMG/`, `game/tno/politics.json` | `2,436` | All `2,435` leader portraits unified in `156×210` TNO studio style (`1,000` *Moe Order* anime portraits preserved, `169` multi-stage/2WRW/WW2 sibling variants matched so leaders never change identity across stages, `126` general-continuity matches, `1,067` studio-backdrop anime conversions, `10` `312×210` dual portraits, and `65` non-human council/chair/anarchy cards). |
+
