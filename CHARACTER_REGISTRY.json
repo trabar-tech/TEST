@@ -8178,5 +8178,2195 @@
     "name": "Saber",
     "img": "HSR:1014.png",
     "source": "HSR"
+  },
+  "amadeo de cia": {
+    "name": "Chiara Rocino",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dhimiter beratti": {
+    "name": "Giorno Giovanna",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "francesco jacomoni": {
+    "name": "Bruno Bucciarati",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "xhemil dino": {
+    "name": "Guido Mista",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "lazar semyonov": {
+    "name": "Kyojuro Rengoku",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "valery lazarev": {
+    "name": "Illya Platiere",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "georgy shekherev": {
+    "name": "Sonia Baelz",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "lev okhotin": {
+    "name": "Ingrid Brandl Galatea",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hellmut von leipzig": {
+    "name": "Giliath Osborne",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alberto eduardo ottalagano": {
+    "name": "Hana Morenos",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "augusto vandor": {
+    "name": "Pepe Lima",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "carlos sanchez viamonte": {
+    "name": "Yasutora Sado",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "eduardo mc loughlin": {
+    "name": "Lilynette Gingerbuck",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "eugenio conde": {
+    "name": "Emilou Apacci",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "felipe yofre": {
+    "name": "Franceska Mila Rose",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "francisco j gabrielli": {
+    "name": "Cyan Sung-Sun",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "italo luder": {
+    "name": "Aaroniero Arruruerie",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jorge carcagno": {
+    "name": "Dordoni Alessandro Del Socaccio",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jose lopez rega": {
+    "name": "Cirucci Sanderwicci",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "julio barbaro": {
+    "name": "Luppi Antenor",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "leopoldo bravo": {
+    "name": "Gantenbainne Mosqueda",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "pedro eugenio aramburu": {
+    "name": "Charlotte Chuhlhourne",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "rodolfo decker": {
+    "name": "Findorr Calius",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "victor h martinez": {
+    "name": "Abirama Redder",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "arshavir shirakyan": {
+    "name": "Feri Al-Fayed",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gourgen yanikyan": {
+    "name": "Masaomi Kida",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hussain muhammad ershad": {
+    "name": "Euphemia li Britannia",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "kanwal singh": {
+    "name": "Clovis la Britannia",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tagir kusimov": {
+    "name": "Odysseus eu Britannia",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "barys rahula": {
+    "name": "Frederica Rosenfort",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "francisak kusal": {
+    "name": "Henrietta Penrose",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "george cadle price": {
+    "name": "Guinevere de Britannia",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "philip goldson": {
+    "name": "Carine ne Britannia",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alberto crespo carpio": {
+    "name": "Choe Neng Poww",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alfredo mollinedo": {
+    "name": "Wonderweiss Margela",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "antenor patino": {
+    "name": "Tesra Lindocruz",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "bol luis fernando guachalla": {
+    "name": "Shawlong Koufang",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ivan butkovskyi": {
+    "name": "Elaine Auclair",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "vasyl kuk": {
+    "name": "Rene Kincaid",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "yosyp pozychanyuk": {
+    "name": "Agnes Claudel",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ignacio rangel": {
+    "name": "Edrad Liones",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jose maria alkmin": {
+    "name": "Yylfordt Granz",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "magalhaes pinto": {
+    "name": "Di Roy Rinker",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "oromar osorio": {
+    "name": "Nakeem Grindina",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "santiago dantas": {
+    "name": "Loly Aivirrne",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "sebastiao paes de almeida": {
+    "name": "Menoly Mallia",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ulysses silveira guimaraes": {
+    "name": "Rudbornn Chelute",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "bert eriksson": {
+    "name": "Hunter",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "pablo beldarrain olalde": {
+    "name": "Loid Forger",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alexandar belev": {
+    "name": "Jerome Karlstahl",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alexandar lilov": {
+    "name": "Lev Aldrecht",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "borislav baychev": {
+    "name": "Vika Idinarohk",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dimitar peshev": {
+    "name": "Dustin Jaeger",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dimitar valchev": {
+    "name": "Shiden Iida",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dimo kamasov": {
+    "name": "Kaie Taniya",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dobri dzhurov": {
+    "name": "Daiya Irma",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gavril genov": {
+    "name": "Haruto Keats",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "georgi mihov dimitrov": {
+    "name": "Kujo Nico",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ilya minev": {
+    "name": "Lecca Lin",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ivan dochev": {
+    "name": "Mikuri Cairo",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ivan gyoshev": {
+    "name": "Myna Yatomika",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jordan sevov": {
+    "name": "Kevin Graham",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "krum lekarski": {
+    "name": "Ries Argent",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "lyuben kostov": {
+    "name": "Wazy Hemisphere",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "milan drenchev": {
+    "name": "Wald Wales",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "petar gabrovski": {
+    "name": "Petra Macneary",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "petar mladenov": {
+    "name": "Ashe Ubert",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "petar uvaliev": {
+    "name": "Leonie Pinelli",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "rafail zhechev": {
+    "name": "Raphael Kirsten",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "stancho chokalov": {
+    "name": "Ignatz Victor",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "stanko todorov": {
+    "name": "Cyril Almyra",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "stefan popov": {
+    "name": "Seteth Cichol",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "stefan savov": {
+    "name": "Flayn Cethleann",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tsenko barev": {
+    "name": "Himeko Murata",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "vladimir stoychev": {
+    "name": "Patros",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "zmey goryanin": {
+    "name": "Edward Wong Hau Pepelu Tivrusky IV",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dap chhuon": {
+    "name": "Rixia Mao",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam ea sichau": {
+    "name": "Cao Lee",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam hou yuon": {
+    "name": "Zin Vathek",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam khieu samphan": {
+    "name": "Kilika Rouran",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam nuon chea": {
+    "name": "Aaron Wei",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam pach chhoeun": {
+    "name": "Shizuna Rem Misurugi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam saloth sar": {
+    "name": "Lau",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam sam sary": {
+    "name": "Ran-Mao",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam trinh hoanh": {
+    "name": "May Chang",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam var karmel": {
+    "name": "Zhou Xianglin",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cam yem sambaur": {
+    "name": "Hong Gu",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "john diefenbaker": {
+    "name": "Edward Elric",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "otto stapf": {
+    "name": "Rodrigue Achille Fraldarius",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "victor lundula": {
+    "name": "Milly Ashford",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alhadj adam adji hassan": {
+    "name": "Judith Lanster",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "bernardo leighton": {
+    "name": "Roco Bonnaro",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "domingo santa maria": {
+    "name": "Electra Ovilo",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gabriel valdes subercaseaux": {
+    "name": "Vincent Volaju",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "juan de dios carmona": {
+    "name": "Asimov Solensan",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "sergio onofre jarpa": {
+    "name": "Katerina Solensan",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "grigory semyonov": {
+    "name": "Sergei Smirnov",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alberto gomez arenas": {
+    "name": "Nobuchika Ginoza",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "carlos ardila lulle": {
+    "name": "Tubalcain Alhambra",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cesar augusto cuellar velandia": {
+    "name": "Tomomi Masaoka",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "efrain gonzalez": {
+    "name": "Shusei Kagari",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "fernando londono y londono": {
+    "name": "Alexander Anderson",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "harold bedoya pizarro": {
+    "name": "Teppei Sugou",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hernando currea cubides": {
+    "name": "Frederica Hanashiro",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hernando forero gomez": {
+    "name": "Yayoi Kunizuka",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ignacio rodriguez guerrero": {
+    "name": "Heinkel Wolfe",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jair giraldo": {
+    "name": "Shogo Makishima",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jose antonio montalvo berbeo": {
+    "name": "Yumiko Takagi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jose elias del hierro guerrero": {
+    "name": "Enrico Maxwell",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jose gonzalo forero delgadillo": {
+    "name": "Kei Mikhail Ignatov",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "julio mario santo domingo": {
+    "name": "Isaac Dian",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "luis carlos camacho leyva": {
+    "name": "Batou",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "miguel francisco vega uribe": {
+    "name": "Akane Tsunemori",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alfonso gomez gomez": {
+    "name": "Miria Harvent",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "augusto duran ospino": {
+    "name": "Maiza Avaro",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "fabio vasquez castano": {
+    "name": "Eugene Sevenstark",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gerardo molina ramirez": {
+    "name": "Chane Laforet",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "humberto salcedo collante": {
+    "name": "Lua Klein",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "isauro yosa": {
+    "name": "Biscuit Griffon",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "joaquin moreno diaz": {
+    "name": "Jacuzzi Splot",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jose jaramillo giraldo": {
+    "name": "Nice Holystone",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "juan de la cruz varela": {
+    "name": "Chad Chadan",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "julio cesar pernia": {
+    "name": "Czeslaw Meyer",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mariano ospina navia": {
+    "name": "Luck Gandor",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "orlando fals borda": {
+    "name": "Keith Gandor",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "pastor perez": {
+    "name": "Berga Gandor",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "roberto gonzalez prieto": {
+    "name": "Dallas Genoard",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tulio bayer jaramillo": {
+    "name": "Eve Genoard",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "abdon espinosa valderrama": {
+    "name": "Sylvie Lumiere",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "abelardo forero benavides": {
+    "name": "Elmer C. Albatross",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alberto ruiz novoa": {
+    "name": "Togusa",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "carlos sanz de santamaria": {
+    "name": "Huey Laforet",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dario echandia olaya": {
+    "name": "Ennis",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "deogracias fonseca espinosa": {
+    "name": "Ishikawa",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "douglas botero boshell": {
+    "name": "Millions Knives",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "elias salazar garcia": {
+    "name": "Midvalley the Hornfreak",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "enrique gomez hurtado": {
+    "name": "Hopperdine the Gauntlet",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "esmeralda arboleda cadavid": {
+    "name": "Zazie the Beast",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "evaristo sourdis juliao": {
+    "name": "Rai-Dei the Blade",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "col gerardo ayerbe chaux": {
+    "name": "Rufus Albarea",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "german zea hernandez": {
+    "name": "Olivert Reise Arnor",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gustavo rojas pinilla": {
+    "name": "Motoko Kusanagi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hernando agudelo villa": {
+    "name": "Lechter Arundel",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "indalecio lievano aguirre": {
+    "name": "Claire Rieveldt",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "juan lozano y lozano": {
+    "name": "Aurelia Le Guin",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "julio cesar turbay ayala": {
+    "name": "Victor S. Arseid",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "lucio pabon": {
+    "name": "Laura S. Arseid",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "luis ernesto ordonez castillo": {
+    "name": "Jusis Albarea",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "col luis ignacio andrade": {
+    "name": "Machias Regnitz",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "misael eduardo pastrana borrero": {
+    "name": "Emma Millstein",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "rafael delgado barreneche": {
+    "name": "Altina Orion",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "raimundo emiliani": {
+    "name": "Kurt Vander",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "roberto arenas bonilla": {
+    "name": "Musse Egret",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "roberto urdaneta arbelaez": {
+    "name": "Ash Carbide",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ruben piedrahita arango": {
+    "name": "Sara Valestein",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ramon grau": {
+    "name": "Towa Herschel",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "raul castro": {
+    "name": "Alisa Reinford",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hermann von hanneken": {
+    "name": "Fie Claussell",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hector trujillo": {
+    "name": "Borsalino",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "fritz schmedes": {
+    "name": "Shirley Fenette",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "oskar dirlewanger": {
+    "name": "Rivalz Cardemonde",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alec douglas home": {
+    "name": "Nina Einstein",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "andrew fountaine": {
+    "name": "Lloyd Asplund",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "angus maude": {
+    "name": "Gilbert G.P. Guilford",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "anthony crosland": {
+    "name": "Andreas Darlton",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "arthur bryant": {
+    "name": "Bismarck Waldstein",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "arthur kenneth chesterton": {
+    "name": "Kanon Maldini",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "claude auchinleck": {
+    "name": "King George V",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "denis pirie": {
+    "name": "Kewell Soresi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "diana mosley": {
+    "name": "Cordelia gi Randgriz",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "doris chesterton": {
+    "name": "Estelle Bright",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "edmund veesenmayer": {
+    "name": "Joshua Bright",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "fenner brockway": {
+    "name": "Scherazard Harvey",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "fitzroy maclean": {
+    "name": "Sheffield",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "geoffrey rippon": {
+    "name": "Agate Crosner",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gerard wallop": {
+    "name": "Tita Russell",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hastings russell 12th marquess of tavistock and 12th duke of bedford": {
+    "name": "Erika Russell",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hugh scanlon": {
+    "name": "Dan Russell",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "iain macleod": {
+    "name": "Hilda Valentine Goneril",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jack jones": {
+    "name": "Ange",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "james lonsdale bryans": {
+    "name": "Lorenz Hellman Gloucester",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jane birdwood 2nd baroness birdwood": {
+    "name": "Lysithea von Ordelia",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jeffrey hamm": {
+    "name": "Marianne von Edmund",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jimmy reid": {
+    "name": "Alois Rangeld",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jock haston": {
+    "name": "Waver Velvet",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "john bean": {
+    "name": "Kayneth El-Melloi Archibald",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "john tyndall": {
+    "name": "Sola-Ui Nuada-Re Sophia-Ri",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "julian amery": {
+    "name": "Reines El-Melloi Archisorte",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "manny shinwell": {
+    "name": "Flat Escardos",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "merlyn rees": {
+    "name": "Svin Glascheit",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "quintin hogg": {
+    "name": "Melvin Weins",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "rab butler": {
+    "name": "Olga Marie Animusphere",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "reginald manningham buller": {
+    "name": "Marisbury Animusphere",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "reginald maudling": {
+    "name": "Romani Archaman",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "robert edwards": {
+    "name": "Ciel Phantomhive",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "robert row": {
+    "name": "Sebastian Michaelis",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "roland kerr ritchie": {
+    "name": "Baldroi Bardroy",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "rolf gardiner": {
+    "name": "Finnian Finny",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ronald nall cain": {
+    "name": "Mey-Rin",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "rudolf wulf": {
+    "name": "Belfast",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "thomas haller cooper": {
+    "name": "Curacoa",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "anthony greenwood": {
+    "name": "Grell Sutcliff",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "w e d allen": {
+    "name": "William T. Spears",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "richard hull": {
+    "name": "Monarch",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dimitri amilakhvari": {
+    "name": "Quatre Salision",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "edouard balladur": {
+    "name": "Risette Twinings",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "michel debre": {
+    "name": "Van Arkride",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "arvo salminen": {
+    "name": "Elliot Craig",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "asko ivalo": {
+    "name": "Crow Armbrust",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "carl olof tallgren": {
+    "name": "Rean Schwarzer",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "eero lattula": {
+    "name": "Patrick T. Hyarms",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ensio kytomaa": {
+    "name": "Carl Regnitz",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "erkki lindfors": {
+    "name": "Irina Reinford",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "johan otto soderhjelm": {
+    "name": "Gwyn Reinford",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "pekka malinen": {
+    "name": "Franz Reinford",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "taisto tahkamaa": {
+    "name": "Olaf Craig",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "teuvo aura": {
+    "name": "Matteus Vander",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "veikko pihlajamaki": {
+    "name": "Zechs Vander",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "murtala mohammed": {
+    "name": "Jean Pierre Polnareff",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tunde idiagbon": {
+    "name": "N'Doul",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "taras bulba borovets": {
+    "name": "Talulah",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jose fernando fernandez": {
+    "name": "Yor Forger",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "zosim makarov": {
+    "name": "Johanna",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "rolf dahlgrun": {
+    "name": "Mueller Vander",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "theodor tolsdorff": {
+    "name": "Prinz Rupprecht",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "joao de almeida bruno": {
+    "name": "Ganj-i-Sawai",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gre antonio gandin": {
+    "name": "Narancia Ghirga",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gre antonis livieratos": {
+    "name": "Leone Abbacchio",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gre athanasios kanellopoulos": {
+    "name": "Pannacotta Fugo",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "evangelos averoff": {
+    "name": "Trish Una",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gre georgios athanasiadis novas": {
+    "name": "Risotto Nero",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "georgios papadopoulos": {
+    "name": "Odysseus",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "grigoris lambrakis": {
+    "name": "Caesar Anthonio Zeppeli",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ilias tsirimokos": {
+    "name": "Rohan Kishibe",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gre ioannis toumbas": {
+    "name": "Enrico Pucci",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gre ioannis voulpiotis": {
+    "name": "Jolyne Cujoh",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gre ioannis zigdis": {
+    "name": "Ermes Costello",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "komninos pyromaglou": {
+    "name": "Narciso Anasui",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "konstantinos karamanlis": {
+    "name": "Gyro Zeppeli",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "konstantinos tsatsos": {
+    "name": "Diego Brando",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "kostas perrikos": {
+    "name": "Angelo Lagusa",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "kapetan markos": {
+    "name": "Nero Vanetti",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "panagiotis kanellopoulos": {
+    "name": "Vanno Clemente",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "petros garoufalias": {
+    "name": "Corteo",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ydraios": {
+    "name": "Vincent Vanetti",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gre phaedon gizikis": {
+    "name": "Frate Vanetti",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "echtoras": {
+    "name": "Fango",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "arthur liebehenschel": {
+    "name": "Nimogen",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "franz hossler": {
+    "name": "Julia Schwarz",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "friedrich von mellenthin": {
+    "name": "Cassius Bright",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gerd von blottnitz": {
+    "name": "Kloe Rinz",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hans ulrich rudel": {
+    "name": "Edytha Rossmann",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "karl chmielewski": {
+    "name": "Mercurows",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "otto forschner": {
+    "name": "Narciss",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "wilhelm dommes": {
+    "name": "Maximilian Gaius",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "franck lavaud": {
+    "name": "Dracule Mihawk",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "meinoud rost van tonningen": {
+    "name": "Perrine Clostermann",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "giuseppe castellano": {
+    "name": "Federica N. Doglio",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "wilopo": {
+    "name": "Gao Hai",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "zulkifli lubis": {
+    "name": "Scene",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gholam ali oveissi": {
+    "name": "Narsus",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "karim sanjabi": {
+    "name": "Ronald Knox",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gino birindelli": {
+    "name": "Barbero",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "giovanni de lorenzo": {
+    "name": "Raffaello",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ivan nemkov": {
+    "name": "Kafka Hibino",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "abdoulaye soumare": {
+    "name": "Julius Novachrono",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "moussa traore": {
+    "name": "Yami Sukehiro",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "yoro diakite": {
+    "name": "Mereoleona Vermillion",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ivan yakovlev": {
+    "name": "Brynhildr",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "yuriy krylov": {
+    "name": "Kadoc Zemlupus",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "nikolay smirnov": {
+    "name": "Captain Nemo",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "pavel kolesnik": {
+    "name": "Klaus Walz",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "aleksandr korotkov": {
+    "name": "Fyodor Dostoevsky",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alexander prokhanov": {
+    "name": "Nikolai Gogol",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dmitry ustinov": {
+    "name": "Chkalov",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ivan melkikh": {
+    "name": "Chuya Nakahara",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "petro grigorenko": {
+    "name": "Yukichi Fukuzawa",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "valentin glushko": {
+    "name": "Gilbert Pronislav",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "viktor larionov": {
+    "name": "Ougai Mori",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "nikolai lyashchenko": {
+    "name": "Soshiro Hoshina",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "viktor us": {
+    "name": "Crymaria Levin",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alford russ": {
+    "name": "Saria",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "angel chemerski": {
+    "name": "Nikola Graf",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dragan bogdanovski": {
+    "name": "Linhardt von Hevring",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "lazar kolisevski": {
+    "name": "Caspar von Bergliez",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "lazar mojsov": {
+    "name": "Bernadetta von Varley",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "metodija shatorov sharlo": {
+    "name": "Constance von Nuvelle",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tihomir milosevski": {
+    "name": "Hanneman von Essar",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alexander pavlov": {
+    "name": "Kirov",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "andrey vrastil": {
+    "name": "Tallinn",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "chiyoki ikeda": {
+    "name": "Yuri Leclerc",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "fernando calistrat": {
+    "name": "Balthus von Albrecht",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "genrikh lyushkov": {
+    "name": "Kureo Mado",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gerry moggach": {
+    "name": "Dedue Molinaro",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gerry patrick hemming": {
+    "name": "Nina Aleksandrovna",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "gurgen aseryants": {
+    "name": "Kuki Urie",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "john peters": {
+    "name": "Sasha Necron",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "nancy wake": {
+    "name": "Misha Necron",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "roger faulques": {
+    "name": "Irina Jelavic",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "roy larsen": {
+    "name": "Tadaomi Karasuma",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "yuri vitvitsky": {
+    "name": "Minsk",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "man fuji soji": {
+    "name": "Jiang Lihua",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "man katsumata seiichi": {
+    "name": "Kaguya Sumeragi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "andrey golovko": {
+    "name": "Ozen",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "nikolay vasilyev": {
+    "name": "Reg",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "stepan bunkov": {
+    "name": "Bondrewd",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mohamed oukfir": {
+    "name": "Passenger",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "johan beichmann": {
+    "name": "Helmut Lennenkampf",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dmitry glinka": {
+    "name": "Suguru Geto",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "georgy langemak": {
+    "name": "Kokichi Muta",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "nikolay skomorokhov": {
+    "name": "Choso",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alexei rykov": {
+    "name": "Lev Haiba",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mikhail tomsky": {
+    "name": "Alisa Haiba",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ponyina zhemchuzhina": {
+    "name": "Mila Babicheva",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "vasily blyukher": {
+    "name": "Georgi Popovich",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "aleksandr sakharovsky": {
+    "name": "Zeke Yeager",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dmitry yazov": {
+    "name": "Eren Yeager",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "evgeny savintsev": {
+    "name": "Reiner Braun",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "yuriy drozdov": {
+    "name": "Annie Leonhart",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alexander rodimtsev": {
+    "name": "Ernst Zimmerman",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "franz bake": {
+    "name": "Otto von Alvensleben",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "eduard rossell": {
+    "name": "Konrad von Modell",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "manuel noriega": {
+    "name": "Alphonse Elric",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "max devalle": {
+    "name": "Winry Rockbell",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "manuel gomes de araujo": {
+    "name": "Skadi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "grigory shtern": {
+    "name": "Dozle Zabi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jamiyangiin lkhagvasuren": {
+    "name": "Ramba Ral",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "anatoly ivanov skuratov": {
+    "name": "Nicholas Boltik",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "baldur goltz": {
+    "name": "Demiurge",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tristan shmit": {
+    "name": "Sebas Tian",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "taisto sinisalo": {
+    "name": "Heinrich von Kummel",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "clodomir sa viana de alvarenga": {
+    "name": "São Martinho",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "andrey vlasov": {
+    "name": "Hisoka Morow",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "fyodor trukhin": {
+    "name": "Phinks Magcub",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "georgy zhilenkov": {
+    "name": "Shizuku Murasaki",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mikhail meandrov": {
+    "name": "Feitan Portor",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "sergey bunyachenko": {
+    "name": "Chrollo Lucilfer",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "vasily malyshkin": {
+    "name": "Uvogin",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "vladimir artsezo": {
+    "name": "Soma Peries",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "vladimir bayersky": {
+    "name": "Franklin Bordeau",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ivan stepanov": {
+    "name": "Rossiu Adai",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mikhail kilchichakov": {
+    "name": "Simon",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "stepan valenteev": {
+    "name": "Kamina",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "david eyton james": {
+    "name": "Sig Curtis",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "kashiraj pradhan": {
+    "name": "Van Hohenheim",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "martam topdem": {
+    "name": "Pinako Rockbell",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "netuk tshering": {
+    "name": "Dan Bentley",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ram singh thakuri": {
+    "name": "Ronald Albee",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "pedro cortina mauri": {
+    "name": "Miles Arbeck",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alfonso perez vineta": {
+    "name": "Anya Forger",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "elfy albrecht": {
+    "name": "Isara Gunther",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hugo banzer": {
+    "name": "Vicious",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "melchor pinto": {
+    "name": "Largo Potter",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "modesto saavadera": {
+    "name": "Rosie Stark",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "hamazasp babadzhanian": {
+    "name": "Norito Goshi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ivan bagramyan": {
+    "name": "Sayuri Hanayori",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "pavel batov": {
+    "name": "Kureto Hiragi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "matvey shaposhnikov": {
+    "name": "Tsukasa Shishio",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "anna kareyev": {
+    "name": "Chapayev",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "batyr kurbanovich sarjaev": {
+    "name": "Tashkent",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "guwanch myratlyev": {
+    "name": "Andrei Smirnov",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "shamsuddin babakhan": {
+    "name": "Anastasia Hoshin",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "sobir rakhimovo": {
+    "name": "Sovetskaya Rossiya",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "habib thameur": {
+    "name": "Dingo Brad",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mohamed chenik": {
+    "name": "Nadia Rayne",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mohamed habib essoussi": {
+    "name": "Hannibal Barca",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mustapha kaak": {
+    "name": "Swin Abel",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "adnan menderes": {
+    "name": "Shizuo Heiwajima",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur avni erakalin": {
+    "name": "Izaya Orihara",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "bulent ecevit": {
+    "name": "Celty Sturluson",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "cemal gursel": {
+    "name": "Zağanos Pasha",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ekrem alican": {
+    "name": "Shinra Kishitani",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "fuat koprulu": {
+    "name": "Mikado Ryugamine",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur hasan isik": {
+    "name": "Anri Sonohara",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur hasan polatkan": {
+    "name": "Simon Brezhnev",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur ilhami sancar": {
+    "name": "Kyohei Kadota",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "kasm gulek": {
+    "name": "Walker Yumasaki",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur kemal turkler": {
+    "name": "Erika Karisawa",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mehmet ali aybar": {
+    "name": "Saburo Togusa",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur nihat erim": {
+    "name": "Kasuka Heiwajima",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur refik koraltan": {
+    "name": "Koumei Ren",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "sadettin bilgic": {
+    "name": "Titus Alexius",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur sadun aren": {
+    "name": "Allelujah Haptism",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "seyfi kurtbek": {
+    "name": "Riyala Bey",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "suleyman demirel": {
+    "name": "Tieria Erde",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur turan gunes": {
+    "name": "Graham Aker",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "tur turgut ozal": {
+    "name": "Billy Katagiri",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "turhan feyzioglu": {
+    "name": "Faldio Landzaat",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "turkan akyol": {
+    "name": "Eleanor Varrot",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ivan konev": {
+    "name": "Makima",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "idi amin dada": {
+    "name": "Fourth Raikage A",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "juma butabika": {
+    "name": "Darui",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "juma oris": {
+    "name": "Cee",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "mustafa adrisi": {
+    "name": "Omoi",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "albrecht mertz von quirnheim": {
+    "name": "P08",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alfred frauenfeld": {
+    "name": "Walter von Schonkopf",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "paul reichelt": {
+    "name": "Kar98k",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "theodor kretschmer": {
+    "name": "StG44",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "borys shulzhenko": {
+    "name": "Dwight Greenhill",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "oleksiy fedorov": {
+    "name": "Ognevoy",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "adolfo tejera": {
+    "name": "Jessica Edwards",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alberto manini rios": {
+    "name": "Job Trunicht",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alejandro vegh villegas": {
+    "name": "Walter Islands",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "armando malet": {
+    "name": "Roy Focker",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "arturo lezama": {
+    "name": "Claudia LaSalle",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "benito medero": {
+    "name": "Misa Hayase",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "carlos fischer": {
+    "name": "Hikaru Ichijyo",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "carlos vegh garzon": {
+    "name": "Maximilian Jenius",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "enrique rodriguez fabregat": {
+    "name": "Bruno J. Global",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "francisco forteza": {
+    "name": "Vanessa Laird",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "glauco segovia": {
+    "name": "Kim Kabirov",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ledo arroyo torres": {
+    "name": "Shammy Milliome",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "luis giannattasio": {
+    "name": "Ash Lynx",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "salvador ferrer serra": {
+    "name": "Eiji Okumura",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ilya starinov": {
+    "name": "Julius Juukulius",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "henry m jackson": {
+    "name": "Max Lobo",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alfredo tarre murzi": {
+    "name": "Dino Golzine",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "fabricio ojeda": {
+    "name": "Shorter Wong",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jaime lusinchi": {
+    "name": "Blanca Sergei",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "jovito villalba": {
+    "name": "Seele Vollerei",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "leonardo montiel ortega": {
+    "name": "Natasha Harrower",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "miguel angel burelli": {
+    "name": "Serval Landau",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "boris trofimov": {
+    "name": "Magellan",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "stepan garanin": {
+    "name": "Hannyabal",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "nikolay rumyantsev": {
+    "name": "Lynx Landau",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "dennis coslett": {
+    "name": "Barghest",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "george taylor": {
+    "name": "Lancelot",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "julian cayo evans": {
+    "name": "Oberon",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "owain williams": {
+    "name": "Pela Sergeyevna",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alexander altunin": {
+    "name": "Arkhangelsk",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "alexey yepishev": {
+    "name": "RPK-16",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "andrey grechko": {
+    "name": "AK-12",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "ieronim uborevich": {
+    "name": "OTs-14",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "konstantin telegin": {
+    "name": "AK-74M",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "sergey akhromeyev": {
+    "name": "AN-94",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "yan gamarnik": {
+    "name": "PKP",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "anatoly cherkasov": {
+    "name": "Firo Prochainezo",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
+  },
+  "vasily babushkin": {
+    "name": "Ladd Russo",
+    "img": "vacant_slot",
+    "source": "ANIME_CAST"
   }
 }
