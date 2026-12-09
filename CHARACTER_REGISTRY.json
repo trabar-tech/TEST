@@ -10368,5 +10368,3510 @@
     "name": "Ladd Russo",
     "img": "vacant_slot",
     "source": "ANIME_CAST"
+  },
+  "georgy zhukov": {
+    "name": "Nonna",
+    "img": "leadersIMG/zhuk2.png",
+    "source": "EVENT_LEADER"
+  },
+  "mikhail tukhachevsky": {
+    "name": "Beehunter",
+    "img": "leadersIMG/tukh2.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexander men": {
+    "name": "Saga",
+    "img": "leadersIMG/men_70.png",
+    "source": "EVENT_LEADER"
+  },
+  "sergei bessonov": {
+    "name": "Pallas",
+    "img": "leadersIMG/2wrw_bessonov.png",
+    "source": "EVENT_LEADER"
+  },
+  "genrikh yagoda": {
+    "name": "Gangut",
+    "img": "leadersIMG/2wrw_yagoda.png",
+    "source": "EVENT_LEADER"
+  },
+  "rurik iii": {
+    "name": "Koyanskaya",
+    "img": "leadersIMG/2wrw_yuriy.png",
+    "source": "EVENT_LEADER"
+  },
+  "valeri sablin": {
+    "name": "Tallinn",
+    "img": "leadersIMG/sablin2.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexei ii kosygin romanov": {
+    "name": "SilverAsh",
+    "img": "leadersIMG/tkosy70.png",
+    "source": "EVENT_LEADER"
+  },
+  "sergei belozerskid": {
+    "name": "Snowsant",
+    "img": "leadersIMG/belozerskid_70.png",
+    "source": "EVENT_LEADER"
+  },
+  "jeba ioseliani": {
+    "name": "L'Audacieux",
+    "img": "leadersIMG/jeba2.png",
+    "source": "EVENT_LEADER"
+  },
+  "konstantin rodzaevsky": {
+    "name": "Tanya Degurechaff",
+    "img": "leadersIMG/rodz2.png",
+    "source": "EVENT_LEADER"
+  },
+  "theodor hoffmann": {
+    "name": "12F",
+    "img": "leadersIMG/not_bush.png",
+    "source": "EVENT_LEADER"
+  },
+  "reggie fils aime": {
+    "name": "Palutena",
+    "img": "leadersIMG/aime.png",
+    "source": "EVENT_LEADER"
+  },
+  "takeo kurosawa": {
+    "name": "Conviction",
+    "img": "leadersIMG/kurosawa.png",
+    "source": "EVENT_LEADER"
+  },
+  "ivan serov": {
+    "name": "Grozny",
+    "img": "leadersIMG/2wrw_serov.png",
+    "source": "EVENT_LEADER"
+  },
+  "willy brandt": {
+    "name": "Köln",
+    "img": "leadersIMG/brandt2.png",
+    "source": "EVENT_LEADER"
+  },
+  "heinz george lemm": {
+    "name": "U-101",
+    "img": "leadersIMG/lemm3.png",
+    "source": "EVENT_LEADER"
+  },
+  "lev gumilyov": {
+    "name": "Gitano",
+    "img": "leadersIMG/2wrw_gummy.png",
+    "source": "EVENT_LEADER"
+  },
+  "gutrum vagner": {
+    "name": "Lappland",
+    "img": "leadersIMG/2wrw_perm.png",
+    "source": "EVENT_LEADER"
+  },
+  "mikhail baganov": {
+    "name": "Muichiro Tokito",
+    "img": "leadersIMG/baganov.png",
+    "source": "EVENT_LEADER"
+  },
+  "daniil kharms": {
+    "name": "Lava",
+    "img": "leadersIMG/2wrw_kharms.png",
+    "source": "EVENT_LEADER"
+  },
+  "mikhail ii": {
+    "name": "Anastasia",
+    "img": "leadersIMG/2wrw_chita.png",
+    "source": "EVENT_LEADER"
+  },
+  "nikita i boris shepunov": {
+    "name": "HSM10 - SL8",
+    "img": "leadersIMG/70chita.png",
+    "source": "EVENT_LEADER"
+  },
+  "svetlana bukharina": {
+    "name": "Sora",
+    "img": "leadersIMG/2wrw_bukh.png",
+    "source": "EVENT_LEADER"
+  },
+  "william hikaru watterson": {
+    "name": "Luo Xiaohei",
+    "img": "leadersIMG/william.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexander burba": {
+    "name": "Windscoot",
+    "img": "leadersIMG/burba.png",
+    "source": "EVENT_LEADER"
+  },
+  "boris kamkov": {
+    "name": "Matchless",
+    "img": "leadersIMG/kamkov.png",
+    "source": "EVENT_LEADER"
+  },
+  "nico berghuijs": {
+    "name": "Contrail",
+    "img": "leadersIMG/berghuijs.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexander lazarenko": {
+    "name": "Floch Forster",
+    "img": "leadersIMG/lazarenko2.png",
+    "source": "EVENT_LEADER"
+  },
+  "boris yeltsin": {
+    "name": "Nearl",
+    "img": "leadersIMG/2wrw_yeltsin.png",
+    "source": "EVENT_LEADER"
+  },
+  "rogneda i": {
+    "name": "Mori Calliope",
+    "img": "leadersIMG/2wrw_lydia.png",
+    "source": "EVENT_LEADER"
+  },
+  "charles de gaulle": {
+    "name": "Richelieu",
+    "img": "leadersIMG/gaulle2.png",
+    "source": "EVENT_LEADER"
+  },
+  "walter scheel": {
+    "name": "Mainz",
+    "img": "leadersIMG/scheel.png",
+    "source": "EVENT_LEADER"
+  },
+  "odilo globocnik": {
+    "name": "Quency",
+    "img": "leadersIMG/globocnik.png",
+    "source": "EVENT_LEADER"
+  },
+  "kurt george kiesinger": {
+    "name": "Z36",
+    "img": "leadersIMG/kiesinger.png",
+    "source": "EVENT_LEADER"
+  },
+  "nikolay shchelokov": {
+    "name": "Fang The Fire-Sharpened",
+    "img": "leadersIMG/shchelokov.png",
+    "source": "EVENT_LEADER"
+  },
+  "hiroshi yamauchi": {
+    "name": "Blacknight",
+    "img": "leadersIMG/yamauchi.png",
+    "source": "EVENT_LEADER"
+  },
+  "william luther pierce": {
+    "name": "Mitm",
+    "img": "leadersIMG/pierce.png",
+    "source": "EVENT_LEADER"
+  },
+  "matthias koehl jr": {
+    "name": "Chilchuck",
+    "img": "leadersIMG/koehl.png",
+    "source": "EVENT_LEADER"
+  },
+  "david duke": {
+    "name": "Surfer",
+    "img": "leadersIMG/duke.png",
+    "source": "EVENT_LEADER"
+  },
+  "james mason": {
+    "name": "Yuubari",
+    "img": "leadersIMG/mason.png",
+    "source": "EVENT_LEADER"
+  },
+  "willis carto": {
+    "name": "Doc",
+    "img": "leadersIMG/carto.png",
+    "source": "EVENT_LEADER"
+  },
+  "josip broz tito": {
+    "name": "Vittorio Veneto",
+    "img": "leadersIMG/tito2.png",
+    "source": "EVENT_LEADER"
+  },
+  "malcolm x": {
+    "name": "U-556",
+    "img": "leadersIMG/malcolm.png",
+    "source": "EVENT_LEADER"
+  },
+  "mikhail matkovsky": {
+    "name": "Kroos",
+    "img": "leadersIMG/2wrw_matkov.png",
+    "source": "EVENT_LEADER"
+  },
+  "mikhail antipin": {
+    "name": "Georgios",
+    "img": "leadersIMG/antipin.png",
+    "source": "EVENT_LEADER"
+  },
+  "sergei izvekov": {
+    "name": "Zas M21",
+    "img": "leadersIMG/izvekov.png",
+    "source": "EVENT_LEADER"
+  },
+  "sergei bunyachenko": {
+    "name": "Exusiai",
+    "img": "leadersIMG/2wrw_bunya.png",
+    "source": "EVENT_LEADER"
+  },
+  "andrei sakharov": {
+    "name": "Kurisu Makise",
+    "img": "leadersIMG/2wrw_sakharov.png",
+    "source": "EVENT_LEADER"
+  },
+  "blondie": {
+    "name": "Laios",
+    "img": "leadersIMG/blondie2.png",
+    "source": "EVENT_LEADER"
+  },
+  "roman von ungern sternberg": {
+    "name": "Fuze",
+    "img": "leadersIMG/sternberg.png",
+    "source": "EVENT_LEADER"
+  },
+  "rotting corpse of joseph stalin": {
+    "name": "Sideroca",
+    "img": "leadersIMG/zstalin.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel ydigoras fuentes": {
+    "name": "Rathalos S Noir Corne",
+    "img": "leadersIMG/fuentes.png",
+    "source": "EVENT_LEADER"
+  },
+  "h v evatt": {
+    "name": "Gracebearer",
+    "img": "leadersIMG/evatt.png",
+    "source": "EVENT_LEADER"
+  },
+  "momcilo dujic": {
+    "name": "Ayase",
+    "img": "leadersIMG/dujic.png",
+    "source": "EVENT_LEADER"
+  },
+  "john gorton": {
+    "name": "GreyThroat",
+    "img": "leadersIMG/gorton.png",
+    "source": "EVENT_LEADER"
+  },
+  "arthur calwell": {
+    "name": "Kroos The Keen Glint",
+    "img": "leadersIMG/calwell.png",
+    "source": "EVENT_LEADER"
+  },
+  "clyde cameron": {
+    "name": "Odda",
+    "img": "leadersIMG/cameron.png",
+    "source": "EVENT_LEADER"
+  },
+  "raul poggi": {
+    "name": "Lava The Purgatory",
+    "img": "leadersIMG/poggi.png",
+    "source": "EVENT_LEADER"
+  },
+  "dmitry shostakovich": {
+    "name": "Warmy",
+    "img": "leadersIMG/shostakovich.png",
+    "source": "EVENT_LEADER"
+  },
+  "zvonimir ii": {
+    "name": "Miss.Christine",
+    "img": "leadersIMG/zvonimir.png",
+    "source": "EVENT_LEADER"
+  },
+  "nayef hawatmeh": {
+    "name": "I-25",
+    "img": "leadersIMG/hawatmeh.png",
+    "source": "EVENT_LEADER"
+  },
+  "the dust": {
+    "name": "Tecno",
+    "img": "leadersIMG/dust.png",
+    "source": "EVENT_LEADER"
+  },
+  "ruben alonso rosales": {
+    "name": "Sand Reckoner",
+    "img": "leadersIMG/rosales.png",
+    "source": "EVENT_LEADER"
+  },
+  "george leibbrandt": {
+    "name": "Gr HK33",
+    "img": "leadersIMG/leibbrandt.png",
+    "source": "EVENT_LEADER"
+  },
+  "konstantin katushev": {
+    "name": "Hibiscus",
+    "img": "leadersIMG/katushev.png",
+    "source": "EVENT_LEADER"
+  },
+  "g erhard klopfer": {
+    "name": "Nowaki",
+    "img": "leadersIMG/klopfer.png",
+    "source": "EVENT_LEADER"
+  },
+  "karl donitz": {
+    "name": "Nowell",
+    "img": "leadersIMG/donitz.png",
+    "source": "EVENT_LEADER"
+  },
+  "ernst kaltebrunner": {
+    "name": "Honeyberry",
+    "img": "leadersIMG/kaltebrunner2.png",
+    "source": "EVENT_LEADER"
+  },
+  "behice boran": {
+    "name": "Hibiscus The Purifier",
+    "img": "leadersIMG/boran2.png",
+    "source": "EVENT_LEADER"
+  },
+  "andrei zhdanov": {
+    "name": "Hung",
+    "img": "leadersIMG/zhdanov2.png",
+    "source": "EVENT_LEADER"
+  },
+  "sergei taboritsky": {
+    "name": "Dusk",
+    "img": "leadersIMG/taboritsky.png",
+    "source": "EVENT_LEADER"
+  },
+  "svetlana stalina": {
+    "name": "May",
+    "img": "leadersIMG/stalina.png",
+    "source": "EVENT_LEADER"
+  },
+  "joseph goebbels": {
+    "name": "Halford",
+    "img": "leadersIMG/goebbels.png",
+    "source": "EVENT_LEADER"
+  },
+  "musa anter": {
+    "name": "Senshi",
+    "img": "leadersIMG/anter.png",
+    "source": "EVENT_LEADER"
+  },
+  "konstantine ii": {
+    "name": "Pasadena",
+    "img": "leadersIMG/konstantine.png",
+    "source": "EVENT_LEADER"
+  },
+  "power vacuum": {
+    "name": "Waai Fu",
+    "img": "leadersIMG/gerpowervac.png",
+    "source": "EVENT_LEADER"
+  },
+  "norman manley": {
+    "name": "Figurino",
+    "img": "leadersIMG/manley.png",
+    "source": "EVENT_LEADER"
+  },
+  "emil maurice": {
+    "name": "Z15",
+    "img": "leadersIMG/maurice.png",
+    "source": "EVENT_LEADER"
+  },
+  "alphonse juin": {
+    "name": "Lung",
+    "img": "leadersIMG/juin.png",
+    "source": "EVENT_LEADER"
+  },
+  "sean mckeown": {
+    "name": "Vulcan",
+    "img": "leadersIMG/mckeown.png",
+    "source": "EVENT_LEADER"
+  },
+  "cornelis van geelkerken": {
+    "name": "Lynette Bishop",
+    "img": "leadersIMG/geelkerken.png",
+    "source": "EVENT_LEADER"
+  },
+  "h a sinclair de rochemont": {
+    "name": "Asbestos",
+    "img": "leadersIMG/rochemont.png",
+    "source": "EVENT_LEADER"
+  },
+  "barend biesheuvel": {
+    "name": "Blitz",
+    "img": "leadersIMG/biesheuvel.png",
+    "source": "EVENT_LEADER"
+  },
+  "henk feldmeijer": {
+    "name": "Francesca Lucchini",
+    "img": "leadersIMG/feldmeijer.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexander solzhenitsyn": {
+    "name": "Serdyukov",
+    "img": "leadersIMG/solzhenitsyn.png",
+    "source": "EVENT_LEADER"
+  },
+  "benjamin menendez": {
+    "name": "Firewhistle",
+    "img": "leadersIMG/menendez.png",
+    "source": "EVENT_LEADER"
+  },
+  "conseil des ministres": {
+    "name": "Cement",
+    "img": "leadersIMG/france.png",
+    "source": "EVENT_LEADER"
+  },
+  "vicente solano lima": {
+    "name": "Philae",
+    "img": "leadersIMG/lima.png",
+    "source": "EVENT_LEADER"
+  },
+  "alfredo palacios": {
+    "name": "Erato",
+    "img": "leadersIMG/palacios.png",
+    "source": "EVENT_LEADER"
+  },
+  "osman iv fu ad": {
+    "name": "Fleuret",
+    "img": "leadersIMG/fuad.png",
+    "source": "EVENT_LEADER"
+  },
+  "jens otto krag": {
+    "name": "Greyy The Lightningbearer",
+    "img": "leadersIMG/krag.png",
+    "source": "EVENT_LEADER"
+  },
+  "neil blaney": {
+    "name": "Brigid",
+    "img": "leadersIMG/blaney.png",
+    "source": "EVENT_LEADER"
+  },
+  "erhard milch": {
+    "name": "Adolfine Galland",
+    "img": "leadersIMG/milch.png",
+    "source": "EVENT_LEADER"
+  },
+  "grigore bastan": {
+    "name": "Catherine",
+    "img": "leadersIMG/bastan.png",
+    "source": "EVENT_LEADER"
+  },
+  "ahmad boestamam": {
+    "name": "Alanna",
+    "img": "leadersIMG/boestamam.png",
+    "source": "EVENT_LEADER"
+  },
+  "burhanuddin al helmy": {
+    "name": "Nine-Colored Deer",
+    "img": "leadersIMG/helmy.png",
+    "source": "EVENT_LEADER"
+  },
+  "dato onn jaafar": {
+    "name": "Xingzhu",
+    "img": "leadersIMG/jaafar.png",
+    "source": "EVENT_LEADER"
+  },
+  "mostafa el nahas": {
+    "name": "Casablanca",
+    "img": "leadersIMG/el-nahas.png",
+    "source": "EVENT_LEADER"
+  },
+  "jan golian": {
+    "name": "Irisdina Bernhard",
+    "img": "leadersIMG/golian.png",
+    "source": "EVENT_LEADER"
+  },
+  "brendon corish": {
+    "name": "Insider",
+    "img": "leadersIMG/corish.png",
+    "source": "EVENT_LEADER"
+  },
+  "fuad serragedine": {
+    "name": "Bobbing",
+    "img": "leadersIMG/serragedine.png",
+    "source": "EVENT_LEADER"
+  },
+  "ulrike meinhof": {
+    "name": "Frost",
+    "img": "leadersIMG/meinhof.png",
+    "source": "EVENT_LEADER"
+  },
+  "hussein al hudaybi": {
+    "name": "Mostima",
+    "img": "leadersIMG/al-hudaybi.png",
+    "source": "EVENT_LEADER"
+  },
+  "gamal abdel nasser": {
+    "name": "Wulfenite",
+    "img": "leadersIMG/nasser.png",
+    "source": "EVENT_LEADER"
+  },
+  "sayyid qutb": {
+    "name": "Iana",
+    "img": "leadersIMG/qutb.png",
+    "source": "EVENT_LEADER"
+  },
+  "mohammed naguib": {
+    "name": "Tin Man",
+    "img": "leadersIMG/naguib.png",
+    "source": "EVENT_LEADER"
+  },
+  "knud borg martinsen": {
+    "name": "Tippi",
+    "img": "leadersIMG/martinsen.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose emilio visca": {
+    "name": "Ruan Mei",
+    "img": "leadersIMG/visca.png",
+    "source": "EVENT_LEADER"
+  },
+  "mehmet fuat koprulu": {
+    "name": "Pennsylvania",
+    "img": "leadersIMG/koprulu.png",
+    "source": "EVENT_LEADER"
+  },
+  "tevfik rustu aras": {
+    "name": "Reed",
+    "img": "leadersIMG/aras.png",
+    "source": "EVENT_LEADER"
+  },
+  "v k krishna menon": {
+    "name": "Ash",
+    "img": "leadersIMG/menon.png",
+    "source": "EVENT_LEADER"
+  },
+  "hubert maga": {
+    "name": "Urakaze",
+    "img": "leadersIMG/maga.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel seoade": {
+    "name": "Lemuen",
+    "img": "leadersIMG/seoade.png",
+    "source": "EVENT_LEADER"
+  },
+  "moreyra paz soldan": {
+    "name": "Wiš'adel",
+    "img": "leadersIMG/soldan.png",
+    "source": "EVENT_LEADER"
+  },
+  "pedro beltran": {
+    "name": "Rosmontis",
+    "img": "leadersIMG/beltran.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel odria": {
+    "name": "Ch'en The Holungday",
+    "img": "leadersIMG/odria.png",
+    "source": "EVENT_LEADER"
+  },
+  "fernando belaunde terry": {
+    "name": "Marcille",
+    "img": "leadersIMG/terry.png",
+    "source": "EVENT_LEADER"
+  },
+  "hirohito": {
+    "name": "Indiana",
+    "img": "leadersIMG/hirohito.png",
+    "source": "EVENT_LEADER"
+  },
+  "eric williams": {
+    "name": "Lappland The Decadenza",
+    "img": "leadersIMG/ewill.png",
+    "source": "EVENT_LEADER"
+  },
+  "gregory xviii": {
+    "name": "Nymph",
+    "img": "leadersIMG/gregory_xviii.png",
+    "source": "EVENT_LEADER"
+  },
+  "john xxiii": {
+    "name": "Blaze The Igniting Spark",
+    "img": "leadersIMG/john_xxi.png",
+    "source": "EVENT_LEADER"
+  },
+  "paul vi": {
+    "name": "Necrass",
+    "img": "leadersIMG/paul_vi.png",
+    "source": "EVENT_LEADER"
+  },
+  "pius xiii": {
+    "name": "Raidian",
+    "img": "leadersIMG/pius_xiii.png",
+    "source": "EVENT_LEADER"
+  },
+  "pierre poujade": {
+    "name": "Skadi The Corrupting Heart",
+    "img": "leadersIMG/poujade.png",
+    "source": "EVENT_LEADER"
+  },
+  "pierre sidos": {
+    "name": "Silence The Paradigmatic",
+    "img": "leadersIMG/sidos.png",
+    "source": "EVENT_LEADER"
+  },
+  "antoine pinay": {
+    "name": "Tragodia",
+    "img": "leadersIMG/pinay.png",
+    "source": "EVENT_LEADER"
+  },
+  "pierre gaxotte": {
+    "name": "Fusou",
+    "img": "leadersIMG/gaxotte.png",
+    "source": "EVENT_LEADER"
+  },
+  "yeop mahidin": {
+    "name": "Dutch",
+    "img": "leadersIMG/mahidin.png",
+    "source": "EVENT_LEADER"
+  },
+  "stanislaw radkiewicz": {
+    "name": "Texas The Omertosa",
+    "img": "leadersIMG/radkiewicz.png",
+    "source": "EVENT_LEADER"
+  },
+  "maciej giertych": {
+    "name": "Guam",
+    "img": "leadersIMG/giertych.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir gil": {
+    "name": "Kirin R Yato",
+    "img": "leadersIMG/gil2.png",
+    "source": "EVENT_LEADER"
+  },
+  "kono ichiro": {
+    "name": "Oyashio",
+    "img": "leadersIMG/kono.png",
+    "source": "EVENT_LEADER"
+  },
+  "konoe fumimaro": {
+    "name": "Ozornoy",
+    "img": "leadersIMG/konoe.png",
+    "source": "EVENT_LEADER"
+  },
+  "per borten": {
+    "name": "Misery",
+    "img": "leadersIMG/borten.png",
+    "source": "EVENT_LEADER"
+  },
+  "masazumi inada": {
+    "name": "Kamikaze",
+    "img": "leadersIMG/inada.png",
+    "source": "EVENT_LEADER"
+  },
+  "norbert zafimahova": {
+    "name": "Lee",
+    "img": "leadersIMG/zafimahova.png",
+    "source": "EVENT_LEADER"
+  },
+  "gilles andriamahazo": {
+    "name": "Swire The Elegant Wit",
+    "img": "leadersIMG/andriamahazo.png",
+    "source": "EVENT_LEADER"
+  },
+  "terrence o neill": {
+    "name": "Aak",
+    "img": "leadersIMG/neil.png",
+    "source": "EVENT_LEADER"
+  },
+  "pavel fitin": {
+    "name": "Dmitri",
+    "img": "leadersIMG/fitin.png",
+    "source": "EVENT_LEADER"
+  },
+  "nikolay onoprienko": {
+    "name": "Exusiai The New Covenant",
+    "img": "leadersIMG/onoprienko.png",
+    "source": "EVENT_LEADER"
+  },
+  "jakt ljotic": {
+    "name": "Specter The Unchained",
+    "img": "leadersIMG/ljotic2.png",
+    "source": "EVENT_LEADER"
+  },
+  "alv kjos": {
+    "name": "Princess Zelda",
+    "img": "leadersIMG/alv.png",
+    "source": "EVENT_LEADER"
+  },
+  "einar gerhardsen": {
+    "name": "Grenville",
+    "img": "leadersIMG/gerhardsen.png",
+    "source": "EVENT_LEADER"
+  },
+  "gunnar garson": {
+    "name": "Ela",
+    "img": "leadersIMG/gunnar.png",
+    "source": "EVENT_LEADER"
+  },
+  "knut lofsnes": {
+    "name": "Thorns The Lodestar",
+    "img": "leadersIMG/lofsnes.png",
+    "source": "EVENT_LEADER"
+  },
+  "wolf heinrich von helldorf": {
+    "name": "Eyjafjalla The Hvít Aska",
+    "img": "leadersIMG/helldorff3.png",
+    "source": "EVENT_LEADER"
+  },
+  "claus von stauffenberg": {
+    "name": "Reed The Flame Shadow",
+    "img": "leadersIMG/stauffenberg2.png",
+    "source": "EVENT_LEADER"
+  },
+  "bronislav kaminski": {
+    "name": "Mon3tr",
+    "img": "leadersIMG/kaminski.png",
+    "source": "EVENT_LEADER"
+  },
+  "dmitry medvedev": {
+    "name": "Mechanist",
+    "img": "leadersIMG/medvedevfree.png",
+    "source": "EVENT_LEADER"
+  },
+  "nikolay pavlenko": {
+    "name": "Jessica The Liberated",
+    "img": "leadersIMG/pavlenko.png",
+    "source": "EVENT_LEADER"
+  },
+  "mkhitar ambartsumyan": {
+    "name": "Sankta Miksaparato",
+    "img": "leadersIMG/ambartsumyan.png",
+    "source": "EVENT_LEADER"
+  },
+  "kwame nkrumah": {
+    "name": "Mountain",
+    "img": "leadersIMG/nkrumah.png",
+    "source": "EVENT_LEADER"
+  },
+  "philibert tsiranana": {
+    "name": "Gavial The Invincible",
+    "img": "leadersIMG/tsiranana.png",
+    "source": "EVENT_LEADER"
+  },
+  "didier ratsiraka": {
+    "name": "Vina Victoria",
+    "img": "leadersIMG/ratsiraka.png",
+    "source": "EVENT_LEADER"
+  },
+  "charles ravoajanahary": {
+    "name": "Nearl The Radiant Knight",
+    "img": "leadersIMG/ravoajanahary.png",
+    "source": "EVENT_LEADER"
+  },
+  "gisele rabesahala": {
+    "name": "Executor The Ex Foedere",
+    "img": "leadersIMG/rabesahala.png",
+    "source": "EVENT_LEADER"
+  },
+  "emilio hardoy": {
+    "name": "Entelechia",
+    "img": "leadersIMG/hardoy.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose luis romero": {
+    "name": "Aru",
+    "img": "leadersIMG/romero.png",
+    "source": "EVENT_LEADER"
+  },
+  "arturo humberto illia": {
+    "name": "Eimi",
+    "img": "leadersIMG/illia.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos alberto perez companc": {
+    "name": "Hifumi",
+    "img": "leadersIMG/companc.png",
+    "source": "EVENT_LEADER"
+  },
+  "davide fossa": {
+    "name": "Eskimo",
+    "img": "leadersIMG/fossa.png",
+    "source": "EVENT_LEADER"
+  },
+  "richard ratsimandrava": {
+    "name": "Hina",
+    "img": "leadersIMG/ratsimandrava.png",
+    "source": "EVENT_LEADER"
+  },
+  "monja jaona": {
+    "name": "Kitakaze",
+    "img": "leadersIMG/jaona.png",
+    "source": "EVENT_LEADER"
+  },
+  "jacques rabemanjara": {
+    "name": "Hoshino",
+    "img": "leadersIMG/rabemanjara.png",
+    "source": "EVENT_LEADER"
+  },
+  "luis taruc": {
+    "name": "Iori",
+    "img": "leadersIMG/taruc2.png",
+    "source": "EVENT_LEADER"
+  },
+  "dwight edward beach": {
+    "name": "Baltimore",
+    "img": "leadersIMG/beach.png",
+    "source": "EVENT_LEADER"
+  },
+  "norman kirk": {
+    "name": "Ning",
+    "img": "leadersIMG/kirk.png",
+    "source": "EVENT_LEADER"
+  },
+  "interimregierung": {
+    "name": "Neru",
+    "img": "leadersIMG/reich.png",
+    "source": "EVENT_LEADER"
+  },
+  "palden thondup namgyal": {
+    "name": "Izumi",
+    "img": "leadersIMG/pt_namgyal.png",
+    "source": "EVENT_LEADER"
+  },
+  "jure francetic": {
+    "name": "Fargo",
+    "img": "leadersIMG/francetic.png",
+    "source": "EVENT_LEADER"
+  },
+  "wilhelm ritterbusch": {
+    "name": "Shiroko",
+    "img": "leadersIMG/ritterbusch.png",
+    "source": "EVENT_LEADER"
+  },
+  "antonin artaud": {
+    "name": "Executor",
+    "img": "leadersIMG/artaud.png",
+    "source": "EVENT_LEADER"
+  },
+  "napoleon bonaparte": {
+    "name": "Champagne",
+    "img": "leadersIMG/napoleon.png",
+    "source": "EVENT_LEADER"
+  },
+  "james dillon": {
+    "name": "Arashio",
+    "img": "leadersIMG/dillon.png",
+    "source": "EVENT_LEADER"
+  },
+  "mikhail oktan": {
+    "name": "Helm",
+    "img": "leadersIMG/oktan3.png",
+    "source": "EVENT_LEADER"
+  },
+  "shinobu takayama": {
+    "name": "Shun",
+    "img": "leadersIMG/takayama.png",
+    "source": "EVENT_LEADER"
+  },
+  "frederico chavez": {
+    "name": "Sumire",
+    "img": "leadersIMG/fredericochavez.png",
+    "source": "EVENT_LEADER"
+  },
+  "mutshuito villasboa": {
+    "name": "Tsurugi",
+    "img": "leadersIMG/villasboa.png",
+    "source": "EVENT_LEADER"
+  },
+  "ezio balducci": {
+    "name": "Suzuran",
+    "img": "leadersIMG/balducci2.png",
+    "source": "EVENT_LEADER"
+  },
+  "umberto ii": {
+    "name": "Gepard",
+    "img": "leadersIMG/umberto.png",
+    "source": "EVENT_LEADER"
+  },
+  "jean jacques dessalines ambroise": {
+    "name": "Akane",
+    "img": "leadersIMG/ambroise.png",
+    "source": "EVENT_LEADER"
+  },
+  "max hudicourt": {
+    "name": "Jersey",
+    "img": "leadersIMG/hudicourt.png",
+    "source": "EVENT_LEADER"
+  },
+  "clement jumelle": {
+    "name": "Laffey",
+    "img": "leadersIMG/jemelle.png",
+    "source": "EVENT_LEADER"
+  },
+  "boris shcherbina": {
+    "name": "Chise",
+    "img": "leadersIMG/shcherbina.png",
+    "source": "EVENT_LEADER"
+  },
+  "sarry karryev": {
+    "name": "Michishio",
+    "img": "leadersIMG/karryev.png",
+    "source": "EVENT_LEADER"
+  },
+  "juan natalicio gonzalez": {
+    "name": "Akari",
+    "img": "leadersIMG/natalicio.png",
+    "source": "EVENT_LEADER"
+  },
+  "bela imredy": {
+    "name": "Hasumi",
+    "img": "leadersIMG/imredy.png",
+    "source": "EVENT_LEADER"
+  },
+  "italo balbo": {
+    "name": "Surtr",
+    "img": "leadersIMG/balbo.png",
+    "source": "EVENT_LEADER"
+  },
+  "alessandro pavolini": {
+    "name": "Nonomi",
+    "img": "leadersIMG/pavolini.png",
+    "source": "EVENT_LEADER"
+  },
+  "ettore muti": {
+    "name": "Kayoko",
+    "img": "leadersIMG/muti.png",
+    "source": "EVENT_LEADER"
+  },
+  "niccolo giani": {
+    "name": "Junko",
+    "img": "leadersIMG/giani.png",
+    "source": "EVENT_LEADER"
+  },
+  "oleksander ohloblyn": {
+    "name": "Serika",
+    "img": "leadersIMG/ohloblyn.png",
+    "source": "EVENT_LEADER"
+  },
+  "john a thivy": {
+    "name": "Tsubaki",
+    "img": "leadersIMG/thivy.png",
+    "source": "EVENT_LEADER"
+  },
+  "lal bahadur shastri": {
+    "name": "Yuuka",
+    "img": "leadersIMG/shastri.png",
+    "source": "EVENT_LEADER"
+  },
+  "carl popp madsen": {
+    "name": "Haruka",
+    "img": "leadersIMG/madsen.png",
+    "source": "EVENT_LEADER"
+  },
+  "gustav meissner": {
+    "name": "Asuna",
+    "img": "leadersIMG/meissner.png",
+    "source": "EVENT_LEADER"
+  },
+  "ferdinand edralin marcos": {
+    "name": "Kotori",
+    "img": "leadersIMG/marcos.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir copic": {
+    "name": "Suzumi",
+    "img": "leadersIMG/copic.png",
+    "source": "EVENT_LEADER"
+  },
+  "gherman pantea": {
+    "name": "Pina",
+    "img": "leadersIMG/pantea.png",
+    "source": "EVENT_LEADER"
+  },
+  "ettore sozzi": {
+    "name": "Cx4 Storm",
+    "img": "leadersIMG/sozzi.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos pena romulo": {
+    "name": "Karin",
+    "img": "leadersIMG/romulo.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos polestico garcia": {
+    "name": "Saya",
+    "img": "leadersIMG/garcia.png",
+    "source": "EVENT_LEADER"
+  },
+  "ramon del fierro magsaysay": {
+    "name": "Airi",
+    "img": "leadersIMG/magsaysay.png",
+    "source": "EVENT_LEADER"
+  },
+  "yarosav stetsko": {
+    "name": "Fuuka",
+    "img": "leadersIMG/stetsko.png",
+    "source": "EVENT_LEADER"
+  },
+  "the black bird": {
+    "name": "Hanae",
+    "img": "leadersIMG/bird.png",
+    "source": "EVENT_LEADER"
+  },
+  "mladen lorkovic": {
+    "name": "Trafalgar",
+    "img": "leadersIMG/lorkovic.png",
+    "source": "EVENT_LEADER"
+  },
+  "ermenegildo gasperoni": {
+    "name": "Fumizuki",
+    "img": "leadersIMG/gasperoni.png",
+    "source": "EVENT_LEADER"
+  },
+  "andrija hebrang": {
+    "name": "Hare",
+    "img": "leadersIMG/hebrang",
+    "source": "EVENT_LEADER"
+  },
+  "david terrazas": {
+    "name": "Utaha",
+    "img": "leadersIMG/terrazas.png",
+    "source": "EVENT_LEADER"
+  },
+  "aldo moro": {
+    "name": "Ayane",
+    "img": "leadersIMG/moro.png",
+    "source": "EVENT_LEADER"
+  },
+  "giovanni f malagodi": {
+    "name": "Vestal",
+    "img": "leadersIMG/malagodi.png",
+    "source": "EVENT_LEADER"
+  },
+  "marco pannella": {
+    "name": "Chinatsu",
+    "img": "leadersIMG/pannella.png",
+    "source": "EVENT_LEADER"
+  },
+  "pietro nenni": {
+    "name": "Kotama",
+    "img": "leadersIMG/nenni.png",
+    "source": "EVENT_LEADER"
+  },
+  "achille lauro": {
+    "name": "Juri",
+    "img": "leadersIMG/lauro.png",
+    "source": "EVENT_LEADER"
+  },
+  "giorgio almirante": {
+    "name": "Serina",
+    "img": "leadersIMG/almirante.png",
+    "source": "EVENT_LEADER"
+  },
+  "william joyce": {
+    "name": "Long",
+    "img": "leadersIMG/joyce.png",
+    "source": "EVENT_LEADER"
+  },
+  "francois duvalier": {
+    "name": "Benson",
+    "img": "leadersIMG/duvalier.png",
+    "source": "EVENT_LEADER"
+  },
+  "leon cantave": {
+    "name": "Eustass Kid",
+    "img": "leadersIMG/cantave.png",
+    "source": "EVENT_LEADER"
+  },
+  "sang pathanothai": {
+    "name": "Shimiko",
+    "img": "leadersIMG/sang2.png",
+    "source": "EVENT_LEADER"
+  },
+  "rafael trujilo": {
+    "name": "Yoshimi",
+    "img": "leadersIMG/trujilo.png",
+    "source": "EVENT_LEADER"
+  },
+  "pascoal ranieri mazzilli": {
+    "name": "Mashiro",
+    "img": "leadersIMG/mazzilli.png",
+    "source": "EVENT_LEADER"
+  },
+  "juscelino kubitschek": {
+    "name": "Ryuujou",
+    "img": "leadersIMG/kubitschek.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlo lacerda": {
+    "name": "Izuna",
+    "img": "leadersIMG/lacerda.png",
+    "source": "EVENT_LEADER"
+  },
+  "adhemar de barros": {
+    "name": "Shizuko",
+    "img": "leadersIMG/barros.png",
+    "source": "EVENT_LEADER"
+  },
+  "pedro iii": {
+    "name": "Aris",
+    "img": "leadersIMG/pedro.png",
+    "source": "EVENT_LEADER"
+  },
+  "willi stoph": {
+    "name": "Lessing",
+    "img": "leadersIMG/stoph.png",
+    "source": "EVENT_LEADER"
+  },
+  "markus wolf": {
+    "name": "Mortenax Blade",
+    "img": "leadersIMG/wolf.png",
+    "source": "EVENT_LEADER"
+  },
+  "john w mccormack": {
+    "name": "Midori",
+    "img": "leadersIMG/mccormack.png",
+    "source": "EVENT_LEADER"
+  },
+  "eduardo frei montalva": {
+    "name": "Momoi",
+    "img": "leadersIMG/montalva.png",
+    "source": "EVENT_LEADER"
+  },
+  "salvador allende gossens": {
+    "name": "Cherino",
+    "img": "leadersIMG/gossens.png",
+    "source": "EVENT_LEADER"
+  },
+  "jorge prat echaurren": {
+    "name": "Nodoka",
+    "img": "leadersIMG/echaurren.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos alberto madrazo": {
+    "name": "Yuzu",
+    "img": "leadersIMG/madrazo.png",
+    "source": "EVENT_LEADER"
+  },
+  "juan domingo peron": {
+    "name": "Azusa",
+    "img": "leadersIMG/peron.png",
+    "source": "EVENT_LEADER"
+  },
+  "syed jaafar albar": {
+    "name": "Hanako",
+    "img": "leadersIMG/albar.png",
+    "source": "EVENT_LEADER"
+  },
+  "humberto de alencar castelo branco": {
+    "name": "Koharu",
+    "img": "leadersIMG/branco.png",
+    "source": "EVENT_LEADER"
+  },
+  "torsten nilsson": {
+    "name": "Azusa (Swimsuit)",
+    "img": "leadersIMG/nilsson.png",
+    "source": "EVENT_LEADER"
+  },
+  "dimitrios psarros": {
+    "name": "Mashiro (Swimsuit)",
+    "img": "leadersIMG/psarros.png",
+    "source": "EVENT_LEADER"
+  },
+  "central committe of the kke": {
+    "name": "Tsurugi (Swimsuit)",
+    "img": "leadersIMG/kke.png",
+    "source": "EVENT_LEADER"
+  },
+  "thawan thamrongnawasawat": {
+    "name": "Hifumi (Swimsuit)",
+    "img": "leadersIMG/tham.png",
+    "source": "EVENT_LEADER"
+  },
+  "chatchai choonhavan": {
+    "name": "Hina (Swimsuit)",
+    "img": "leadersIMG/choon.png",
+    "source": "EVENT_LEADER"
+  },
+  "thanom kittikachorn": {
+    "name": "Iori (Swimsuit)",
+    "img": "leadersIMG/kitti.png",
+    "source": "EVENT_LEADER"
+  },
+  "pietro secchia": {
+    "name": "Izumi (Swimsuit)",
+    "img": "leadersIMG/secchia.png",
+    "source": "EVENT_LEADER"
+  },
+  "onorato damen": {
+    "name": "Shiroko (Cycling)",
+    "img": "leadersIMG/damen.png",
+    "source": "EVENT_LEADER"
+  },
+  "giangiacomo feltrinelli": {
+    "name": "Cowpens",
+    "img": "leadersIMG/feltrinelli.png",
+    "source": "EVENT_LEADER"
+  },
+  "henri vi d orleans": {
+    "name": "Shun (Small)",
+    "img": "leadersIMG/orleans.png",
+    "source": "EVENT_LEADER"
+  },
+  "henri vii": {
+    "name": "Kirino",
+    "img": "leadersIMG/orleans2.png",
+    "source": "EVENT_LEADER"
+  },
+  "bertil ohlin": {
+    "name": "Saya (Casual)",
+    "img": "leadersIMG/ohlin.png",
+    "source": "EVENT_LEADER"
+  },
+  "jarl hjalmarson": {
+    "name": "Neru (Bunny)",
+    "img": "leadersIMG/hjalmarson.png",
+    "source": "EVENT_LEADER"
+  },
+  "nils flyg": {
+    "name": "Karin (Bunny)",
+    "img": "leadersIMG/flyg.png",
+    "source": "EVENT_LEADER"
+  },
+  "georgios grivas": {
+    "name": "Hatsuharu",
+    "img": "leadersIMG/grivas.png",
+    "source": "EVENT_LEADER"
+  },
+  "georgios poulos": {
+    "name": "Achilles",
+    "img": "leadersIMG/poulos.png",
+    "source": "EVENT_LEADER"
+  },
+  "pieter schelte heerema": {
+    "name": "Asuna (Bunny)",
+    "img": "leadersIMG/heerema.png",
+    "source": "EVENT_LEADER"
+  },
+  "alvaro casali": {
+    "name": "Pinecone",
+    "img": "leadersIMG/casali.png",
+    "source": "EVENT_LEADER"
+  },
+  "lyudmila pavlichenko": {
+    "name": "Natsu",
+    "img": "leadersIMG/pavlichenko.png",
+    "source": "EVENT_LEADER"
+  },
+  "otto strasser": {
+    "name": "Mari",
+    "img": "leadersIMG/strasser.png",
+    "source": "EVENT_LEADER"
+  },
+  "hans huttig": {
+    "name": "Tareus",
+    "img": "leadersIMG/hans2.png",
+    "source": "EVENT_LEADER"
+  },
+  "gabriel ramantsoa": {
+    "name": "Hatsune Miku",
+    "img": "leadersIMG/ramantsoa.png",
+    "source": "EVENT_LEADER"
+  },
+  "mirsaid sultangaliyev": {
+    "name": "Ako",
+    "img": "leadersIMG/sultangaliyev.png",
+    "source": "EVENT_LEADER"
+  },
+  "ziyauddinhan babahan": {
+    "name": "Cherino (Hot Spring)",
+    "img": "leadersIMG/babahan.png",
+    "source": "EVENT_LEADER"
+  },
+  "wolf heinrich von helldorff": {
+    "name": "Chinatsu (Hot Spring)",
+    "img": "leadersIMG/helldorff2.png",
+    "source": "EVENT_LEADER"
+  },
+  "wallace f bennett": {
+    "name": "Koreyoshi Kitamura",
+    "img": "leadersIMG/bennett.png",
+    "source": "EVENT_LEADER"
+  },
+  "lyndon b johnson": {
+    "name": "Soichiro Yagami",
+    "img": "leadersIMG/johnson.png",
+    "source": "EVENT_LEADER"
+  },
+  "george wallace": {
+    "name": "Mycroft Holmes",
+    "img": "leadersIMG/wallace.png",
+    "source": "EVENT_LEADER"
+  },
+  "robert f kennedy": {
+    "name": "Albert James Moriarty",
+    "img": "leadersIMG/rfk.png",
+    "source": "EVENT_LEADER"
+  },
+  "hubert humphrey": {
+    "name": "Jintsuu",
+    "img": "leadersIMG/humphrey.png",
+    "source": "EVENT_LEADER"
+  },
+  "karol wojtyla": {
+    "name": "Akito Hyuga",
+    "img": "leadersIMG/wojtyla.png",
+    "source": "EVENT_LEADER"
+  },
+  "stanislaw wachowiak": {
+    "name": "Tomoe",
+    "img": "leadersIMG/wachowiak.png",
+    "source": "EVENT_LEADER"
+  },
+  "kazimierz puczynski": {
+    "name": "Nodoka (Hot Spring)",
+    "img": "leadersIMG/puc.png",
+    "source": "EVENT_LEADER"
+  },
+  "kazimierz sabbat": {
+    "name": "Aru (New Year)",
+    "img": "leadersIMG/sabbat.png",
+    "source": "EVENT_LEADER"
+  },
+  "che guevara": {
+    "name": "Herring",
+    "img": "leadersIMG/guevara.png",
+    "source": "EVENT_LEADER"
+  },
+  "roberto viaux": {
+    "name": "SIG-556",
+    "img": "leadersIMG/viaux.png",
+    "source": "EVENT_LEADER"
+  },
+  "christophe soglo": {
+    "name": "Alsace",
+    "img": "leadersIMG/soglo.png",
+    "source": "EVENT_LEADER"
+  },
+  "daniel ouezzin coulibaly": {
+    "name": "Diamante",
+    "img": "leadersIMG/coulibaly.png",
+    "source": "EVENT_LEADER"
+  },
+  "felix malloum": {
+    "name": "Wakaba",
+    "img": "leadersIMG/malloum.png",
+    "source": "EVENT_LEADER"
+  },
+  "plinio salgado": {
+    "name": "Mutsuki (New Year)",
+    "img": "leadersIMG/salgado.png",
+    "source": "EVENT_LEADER"
+  },
+  "roberto marinho": {
+    "name": "Serika (New Year)",
+    "img": "leadersIMG/marinho.png",
+    "source": "EVENT_LEADER"
+  },
+  "michel temer": {
+    "name": "Wakamo",
+    "img": "leadersIMG/temer.png",
+    "source": "EVENT_LEADER"
+  },
+  "henrique teixeira lott": {
+    "name": "Sena",
+    "img": "leadersIMG/lott.png",
+    "source": "EVENT_LEADER"
+  },
+  "emilio medici": {
+    "name": "Chihiro",
+    "img": "leadersIMG/medici.png",
+    "source": "EVENT_LEADER"
+  },
+  "sisena ramos sarmento": {
+    "name": "Mimori",
+    "img": "leadersIMG/sarmento.png",
+    "source": "EVENT_LEADER"
+  },
+  "joao amazonas": {
+    "name": "Virtuosa",
+    "img": "leadersIMG/amazonas.png",
+    "source": "EVENT_LEADER"
+  },
+  "mitchell werbell iii": {
+    "name": "M16A1",
+    "img": "leadersIMG/werbell2.png",
+    "source": "EVENT_LEADER"
+  },
+  "jean hilaire aubame": {
+    "name": "Vigna",
+    "img": "leadersIMG/aubame.png",
+    "source": "EVENT_LEADER"
+  },
+  "nazaire boulingui": {
+    "name": "Młynar",
+    "img": "leadersIMG/boulingui.png",
+    "source": "EVENT_LEADER"
+  },
+  "francisco macias nguema": {
+    "name": "Hinata",
+    "img": "leadersIMG/nguema.png",
+    "source": "EVENT_LEADER"
+  },
+  "harold macmillan": {
+    "name": "Marina",
+    "img": "leadersIMG/macmillan.png",
+    "source": "EVENT_LEADER"
+  },
+  "michael foot": {
+    "name": "Miyako",
+    "img": "leadersIMG/foot.png",
+    "source": "EVENT_LEADER"
+  },
+  "margaret roberts": {
+    "name": "Saki",
+    "img": "leadersIMG/thatcher.png",
+    "source": "EVENT_LEADER"
+  },
+  "elizabeth ii": {
+    "name": "Cavalla",
+    "img": "leadersIMG/elizabeth.png",
+    "source": "EVENT_LEADER"
+  },
+  "subhas chandra bose": {
+    "name": "Miyu",
+    "img": "leadersIMG/bose.png",
+    "source": "EVENT_LEADER"
+  },
+  "umberto la rocca": {
+    "name": "Kaede",
+    "img": "leadersIMG/rocca.png",
+    "source": "EVENT_LEADER"
+  },
+  "alfredo stroessner": {
+    "name": "Iroha",
+    "img": "leadersIMG/stroessner.png",
+    "source": "EVENT_LEADER"
+  },
+  "simeon ii": {
+    "name": "Michiru",
+    "img": "leadersIMG/simeon.png",
+    "source": "EVENT_LEADER"
+  },
+  "morarji desai": {
+    "name": "Tsukuyo",
+    "img": "leadersIMG/desai.png",
+    "source": "EVENT_LEADER"
+  },
+  "j b kripalani": {
+    "name": "Misaki",
+    "img": "leadersIMG/kripalani.png",
+    "source": "EVENT_LEADER"
+  },
+  "miguel angel soler": {
+    "name": "Hiyori",
+    "img": "leadersIMG/soler.png",
+    "source": "EVENT_LEADER"
+  },
+  "daniel fignole": {
+    "name": "Devonshire",
+    "img": "leadersIMG/fignole.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos lacerda": {
+    "name": "Atsuko",
+    "img": "leadersIMG/lacerda.png",
+    "source": "EVENT_LEADER"
+  },
+  "theodor koch": {
+    "name": "Wakamo (Swimsuit)",
+    "img": "leadersIMG/tkoch.png",
+    "source": "EVENT_LEADER"
+  },
+  "werner dollinger": {
+    "name": "Asama",
+    "img": "leadersIMG/dollinger.png",
+    "source": "EVENT_LEADER"
+  },
+  "raoul salan": {
+    "name": "Napoléon",
+    "img": "leadersIMG/salan.png",
+    "source": "EVENT_LEADER"
+  },
+  "elie lescot": {
+    "name": "Sussex",
+    "img": "leadersIMG/lescot.png",
+    "source": "EVENT_LEADER"
+  },
+  "louis dejoie jr": {
+    "name": "Albacore",
+    "img": "leadersIMG/dejoiejr.png",
+    "source": "EVENT_LEADER"
+  },
+  "paul magloire": {
+    "name": "Kuzan",
+    "img": "leadersIMG/magloire.png",
+    "source": "EVENT_LEADER"
+  },
+  "harold wilson": {
+    "name": "Nonomi (Swimsuit)",
+    "img": "leadersIMG/wilson.png",
+    "source": "EVENT_LEADER"
+  },
+  "sergei belozerkid": {
+    "name": "Ayane (Swimsuit)",
+    "img": "leadersIMG/belozerskid.png",
+    "source": "EVENT_LEADER"
+  },
+  "maria vladimirovna": {
+    "name": "Yamakaze",
+    "img": "leadersIMG/maria.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose felix estigarribia": {
+    "name": "Hoshino (Swimsuit)",
+    "img": "leadersIMG/estigarribia.png",
+    "source": "EVENT_LEADER"
+  },
+  "rafael franco": {
+    "name": "Shizuko (Swimsuit)",
+    "img": "leadersIMG/rafael.png",
+    "source": "EVENT_LEADER"
+  },
+  "miki takeo": {
+    "name": "Izuna (Swimsuit)",
+    "img": "leadersIMG/miki.png",
+    "source": "EVENT_LEADER"
+  },
+  "kono kenzo": {
+    "name": "Moskva",
+    "img": "leadersIMG/kenzo.png",
+    "source": "EVENT_LEADER"
+  },
+  "mao zedong": {
+    "name": "Watarase",
+    "img": "leadersIMG/mao2.png",
+    "source": "EVENT_LEADER"
+  },
+  "cevdet sunay": {
+    "name": "Selimiye",
+    "img": "leadersIMG/sunay.png",
+    "source": "EVENT_LEADER"
+  },
+  "falih rifki atay": {
+    "name": "Matoimaru",
+    "img": "leadersIMG/atay.png",
+    "source": "EVENT_LEADER"
+  },
+  "kaya okinori": {
+    "name": "Minazuki",
+    "img": "leadersIMG/kaya.png",
+    "source": "EVENT_LEADER"
+  },
+  "velimir": {
+    "name": "Myrrh",
+    "img": "leadersIMG/velimir.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir iii vasily shulgin": {
+    "name": "Chise (Swimsuit)",
+    "img": "leadersIMG/vns.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir iii alexander solzhenitsyn": {
+    "name": "Saori",
+    "img": "leadersIMG/nts.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir iii roman gul": {
+    "name": "Moe",
+    "img": "leadersIMG/k-d.png",
+    "source": "EVENT_LEADER"
+  },
+  "ismet inonu": {
+    "name": "Kazusa",
+    "img": "leadersIMG/inonu2.png",
+    "source": "EVENT_LEADER"
+  },
+  "nedyam raghavan": {
+    "name": "Kokona",
+    "img": "leadersIMG/raghavan.png",
+    "source": "EVENT_LEADER"
+  },
+  "leela roy": {
+    "name": "Utaha (Cheer Squad)",
+    "img": "leadersIMG/roy.png",
+    "source": "EVENT_LEADER"
+  },
+  "sheel bhadra yagee": {
+    "name": "Noa",
+    "img": "leadersIMG/yagee.png",
+    "source": "EVENT_LEADER"
+  },
+  "ferenc szalasi": {
+    "name": "Hibiki (Cheer Squad)",
+    "img": "leadersIMG/szalasi.png",
+    "source": "EVENT_LEADER"
+  },
+  "lazar kaganovich": {
+    "name": "Rosa",
+    "img": "leadersIMG/lazar.png",
+    "source": "EVENT_LEADER"
+  },
+  "vasily stalin": {
+    "name": "Jingliu",
+    "img": "leadersIMG/vasily.png",
+    "source": "EVENT_LEADER"
+  },
+  "lavrenti beria": {
+    "name": "Melanite",
+    "img": "leadersIMG/beria.png",
+    "source": "EVENT_LEADER"
+  },
+  "shimon peres": {
+    "name": "Akane (Bunny)",
+    "img": "leadersIMG/peres.png",
+    "source": "EVENT_LEADER"
+  },
+  "avraham stern": {
+    "name": "Yuuka (Track)",
+    "img": "leadersIMG/stern.png",
+    "source": "EVENT_LEADER"
+  },
+  "sukarno": {
+    "name": "Mari (Track)",
+    "img": "leadersIMG/sukarno2.png",
+    "source": "EVENT_LEADER"
+  },
+  "feroz shah noon": {
+    "name": "Hasumi (Track)",
+    "img": "leadersIMG/noon.png",
+    "source": "EVENT_LEADER"
+  },
+  "stanislaw skrzeszewski": {
+    "name": "Himari",
+    "img": "leadersIMG/skrzeszewski.png",
+    "source": "EVENT_LEADER"
+  },
+  "kauno kleemola": {
+    "name": "Noshiro",
+    "img": "leadersIMG/kleemola.png",
+    "source": "EVENT_LEADER"
+  },
+  "strom thurmond": {
+    "name": "Funny Valentine",
+    "img": "leadersIMG/thurmond.png",
+    "source": "EVENT_LEADER"
+  },
+  "alberto lleras camargo": {
+    "name": "Grain Buds",
+    "img": "leadersIMG/camargo.png",
+    "source": "EVENT_LEADER"
+  },
+  "guillermo leon valencia": {
+    "name": "Jing Yuan",
+    "img": "leadersIMG/valencia.png",
+    "source": "EVENT_LEADER"
+  },
+  "lauri torni": {
+    "name": "Serina (Christmas)",
+    "img": "leadersIMG/torni.png",
+    "source": "EVENT_LEADER"
+  },
+  "moisey weinberg": {
+    "name": "Evernight",
+    "img": "leadersIMG/weinburg.png",
+    "source": "EVENT_LEADER"
+  },
+  "jorge batlle ibanez": {
+    "name": "Hanae (Christmas)",
+    "img": "leadersIMG/ibanez.png",
+    "source": "EVENT_LEADER"
+  },
+  "jorge pacheco areco": {
+    "name": "Haruna (New Year)",
+    "img": "leadersIMG/areco.png",
+    "source": "EVENT_LEADER"
+  },
+  "alberto gallinal heber": {
+    "name": "Fuuka (New Year)",
+    "img": "leadersIMG/heber.png",
+    "source": "EVENT_LEADER"
+  },
+  "martin r echegoyen": {
+    "name": "Junko (New Year)",
+    "img": "leadersIMG/echegoyen.png",
+    "source": "EVENT_LEADER"
+  },
+  "elias simojoki": {
+    "name": "Mine",
+    "img": "leadersIMG/simojoki.png",
+    "source": "EVENT_LEADER"
+  },
+  "marcos fuster": {
+    "name": "Mika",
+    "img": "leadersIMG/fuster.png",
+    "source": "EVENT_LEADER"
+  },
+  "adrian menderes": {
+    "name": "Megu",
+    "img": "leadersIMG/menderes.png",
+    "source": "EVENT_LEADER"
+  },
+  "alparslan turkes": {
+    "name": "Welt",
+    "img": "leadersIMG/turkes.png",
+    "source": "EVENT_LEADER"
+  },
+  "hans speidel": {
+    "name": "Ulrich von Hutten",
+    "img": "leadersIMG/speidel.png",
+    "source": "EVENT_LEADER"
+  },
+  "pavel sudoplatov": {
+    "name": "Kanna",
+    "img": "leadersIMG/sudoplatov.png",
+    "source": "EVENT_LEADER"
+  },
+  "gleb yakunin": {
+    "name": "Sakurako",
+    "img": "leadersIMG/yakunin.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose antonio echeverria": {
+    "name": "Bogue",
+    "img": "leadersIMG/echeverria.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos prio socarras": {
+    "name": "Toki",
+    "img": "leadersIMG/socarras.png",
+    "source": "EVENT_LEADER"
+  },
+  "viktor astafyed": {
+    "name": "Nagisa",
+    "img": "leadersIMG/astafyed.png",
+    "source": "EVENT_LEADER"
+  },
+  "ahmadou ahidjo": {
+    "name": "Koyuki",
+    "img": "leadersIMG/ahidjo.png",
+    "source": "EVENT_LEADER"
+  },
+  "charles assale": {
+    "name": "Kayoko (New Year)",
+    "img": "leadersIMG/assale.png",
+    "source": "EVENT_LEADER"
+  },
+  "kwame ture": {
+    "name": "Dan Heng",
+    "img": "leadersIMG/ture.png",
+    "source": "EVENT_LEADER"
+  },
+  "charles okala": {
+    "name": "Haruka (New Year)",
+    "img": "leadersIMG/okala.png",
+    "source": "EVENT_LEADER"
+  },
+  "huey percy newton": {
+    "name": "Kaho",
+    "img": "leadersIMG/newton.png",
+    "source": "EVENT_LEADER"
+  },
+  "wolfgang reinhold": {
+    "name": "Aris (Maid)",
+    "img": "leadersIMG/reinhold.png",
+    "source": "EVENT_LEADER"
+  },
+  "marien ngouabi": {
+    "name": "Toki (Bunny)",
+    "img": "leadersIMG/ngouabi.png",
+    "source": "EVENT_LEADER"
+  },
+  "reichsommissar sigfried muller": {
+    "name": "Yuzu (Maid)",
+    "img": "leadersIMG/muller.png",
+    "source": "EVENT_LEADER"
+  },
+  "ivan sevastyanov": {
+    "name": "Reisa",
+    "img": "leadersIMG/sevastyanov.png",
+    "source": "EVENT_LEADER"
+  },
+  "maria borchenko": {
+    "name": "Rumi",
+    "img": "leadersIMG/borchenko.png",
+    "source": "EVENT_LEADER"
+  },
+  "oscar mario aguerrondo": {
+    "name": "Platinum",
+    "img": "leadersIMG/aguerrondo.png",
+    "source": "EVENT_LEADER"
+  },
+  "junio valerio borghese": {
+    "name": "Mina",
+    "img": "leadersIMG/borghese.png",
+    "source": "EVENT_LEADER"
+  },
+  "gilberto vieria white": {
+    "name": "Sparxie",
+    "img": "leadersIMG/white.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel cepeda vargas": {
+    "name": "Minori",
+    "img": "leadersIMG/cepeda.png",
+    "source": "EVENT_LEADER"
+  },
+  "dugursulong": {
+    "name": "Miyako (Swimsuit)",
+    "img": "leadersIMG/dugur.png",
+    "source": "EVENT_LEADER"
+  },
+  "horacio coiscou ornes": {
+    "name": "Saki (Swimsuit)",
+    "img": "leadersIMG/ornes.png",
+    "source": "EVENT_LEADER"
+  },
+  "juan bosch": {
+    "name": "Asanagi",
+    "img": "leadersIMG/dombosch.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel aurelio tavarez": {
+    "name": "Miyu (Swimsuit)",
+    "img": "leadersIMG/tavarez.png",
+    "source": "EVENT_LEADER"
+  },
+  "maximo antonio lopez": {
+    "name": "Shiroko (Swimsuit)",
+    "img": "leadersIMG/domlopez.png",
+    "source": "EVENT_LEADER"
+  },
+  "juan carlos coral": {
+    "name": "Ui (Swimsuit)",
+    "img": "leadersIMG/coral.png",
+    "source": "EVENT_LEADER"
+  },
+  "joseph darnand": {
+    "name": "Hinata (Swimsuit)",
+    "img": "leadersIMG/darnand.png",
+    "source": "EVENT_LEADER"
+  },
+  "people s cabildo": {
+    "name": "Koharu (Swimsuit)",
+    "img": "leadersIMG/cabildo.png",
+    "source": "EVENT_LEADER"
+  },
+  "gran consejo del fascismo": {
+    "name": "Hanako (Swimsuit)",
+    "img": "leadersIMG/fascolombia.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel agustin aguirre": {
+    "name": "Gnosis",
+    "img": "leadersIMG/aguirre.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose maria velasco ibarra": {
+    "name": "Mimori (Swimsuit)",
+    "img": "leadersIMG/ibarra.png",
+    "source": "EVENT_LEADER"
+  },
+  "robert george seale": {
+    "name": "Meru",
+    "img": "leadersIMG/seale.png",
+    "source": "EVENT_LEADER"
+  },
+  "martin luther king jr": {
+    "name": "U-31",
+    "img": "leadersIMG/luther.png",
+    "source": "EVENT_LEADER"
+  },
+  "angela davis": {
+    "name": "Bedivere",
+    "img": "leadersIMG/davis.png",
+    "source": "EVENT_LEADER"
+  },
+  "andor jarros": {
+    "name": "Kizu",
+    "img": "leadersIMG/jarros.png",
+    "source": "EVENT_LEADER"
+  },
+  "laszlo bardossy": {
+    "name": "Momiji",
+    "img": "leadersIMG/bardossy.png",
+    "source": "EVENT_LEADER"
+  },
+  "magnus malan": {
+    "name": "Siege",
+    "img": "leadersIMG/malan.png",
+    "source": "EVENT_LEADER"
+  },
+  "ho chi minh": {
+    "name": "Kotori (Cheer Squad)",
+    "img": "leadersIMG/minh2.png",
+    "source": "EVENT_LEADER"
+  },
+  "ian smith": {
+    "name": "Junyou",
+    "img": "leadersIMG/ian.png",
+    "source": "EVENT_LEADER"
+  },
+  "emil fieldorf": {
+    "name": "Haruna (Track)",
+    "img": "leadersIMG/fieldorf.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexis von roenne": {
+    "name": "U-110",
+    "img": "leadersIMG/roenne.png",
+    "source": "EVENT_LEADER"
+  },
+  "wittekind zu waldeck und pyrmont": {
+    "name": "Ichika",
+    "img": "leadersIMG/kingwittekind.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos julio arosemena monroy": {
+    "name": "Shigure (Hot Spring)",
+    "img": "leadersIMG/monroy.png",
+    "source": "EVENT_LEADER"
+  },
+  "hector corneja chavez": {
+    "name": "Misaka Mikoto",
+    "img": "leadersIMG/chavez.png",
+    "source": "EVENT_LEADER"
+  },
+  "holden roberto": {
+    "name": "Shokuhou Misaki",
+    "img": "leadersIMG/roberto.png",
+    "source": "EVENT_LEADER"
+  },
+  "urho kekkonen": {
+    "name": "Saten Ruiko",
+    "img": "leadersIMG/kekkonen.png",
+    "source": "EVENT_LEADER"
+  },
+  "tuevo aura": {
+    "name": "Yukari",
+    "img": "leadersIMG/tuevo.png",
+    "source": "EVENT_LEADER"
+  },
+  "karl august fagerholm": {
+    "name": "Renge",
+    "img": "leadersIMG/fagerholm.png",
+    "source": "EVENT_LEADER"
+  },
+  "louis ferdinand": {
+    "name": "Curlew",
+    "img": "leadersIMG/ferdinand.png",
+    "source": "EVENT_LEADER"
+  },
+  "wilhem iv": {
+    "name": "Evanescia",
+    "img": "leadersIMG/wilhemiv.png",
+    "source": "EVENT_LEADER"
+  },
+  "franz von bayern": {
+    "name": "Kikyou",
+    "img": "leadersIMG/bonaventura.png",
+    "source": "EVENT_LEADER"
+  },
+  "maximiliam von baden": {
+    "name": "Spuria",
+    "img": "leadersIMG/bernhard.png",
+    "source": "EVENT_LEADER"
+  },
+  "otto von habsburg": {
+    "name": "Eimi (Swimsuit)",
+    "img": "leadersIMG/otto.png",
+    "source": "EVENT_LEADER"
+  },
+  "speer i": {
+    "name": "Maryland",
+    "img": "leadersIMG/kaiser.png",
+    "source": "EVENT_LEADER"
+  },
+  "luis alberto flores": {
+    "name": "Duguay-Trouin",
+    "img": "leadersIMG/flores.png",
+    "source": "EVENT_LEADER"
+  },
+  "mijajlo apostolski": {
+    "name": "Kotama (Camp)",
+    "img": "leadersIMG/apostolski.png",
+    "source": "EVENT_LEADER"
+  },
+  "mishake muyongo": {
+    "name": "Hare (Camp)",
+    "img": "leadersIMG/muyongo.png",
+    "source": "EVENT_LEADER"
+  },
+  "amir sjarifuddin": {
+    "name": "Ryoshu",
+    "img": "leadersIMG/amir.png",
+    "source": "EVENT_LEADER"
+  },
+  "teungku muhammad daud beureueh": {
+    "name": "Puzzle",
+    "img": "leadersIMG/beureueh.png",
+    "source": "EVENT_LEADER"
+  },
+  "abdul kahar muzakkar": {
+    "name": "Ako (Dress)",
+    "img": "leadersIMG/muzakkar.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose lisandro sierra velasquez": {
+    "name": "Hanya",
+    "img": "leadersIMG/velasquez.png",
+    "source": "EVENT_LEADER"
+  },
+  "julian mendoza guerrero": {
+    "name": "Allen M. Sumner",
+    "img": "leadersIMG/guerrero.png",
+    "source": "EVENT_LEADER"
+  },
+  "mariano ospina perez": {
+    "name": "Makoto",
+    "img": "leadersIMG/perez.png",
+    "source": "EVENT_LEADER"
+  },
+  "cemal madanoglu": {
+    "name": "Umikaze",
+    "img": "leadersIMG/madanoglu.png",
+    "source": "EVENT_LEADER"
+  },
+  "tekin ariburun": {
+    "name": "Breeze",
+    "img": "leadersIMG/ariburun.png",
+    "source": "EVENT_LEADER"
+  },
+  "luis echeverria alvarez": {
+    "name": "Bois",
+    "img": "leadersIMG/echeverriamex.png",
+    "source": "EVENT_LEADER"
+  },
+  "hermenegildo cuenca diaz": {
+    "name": "Tenochtitlan",
+    "img": "leadersIMG/diaz2.png",
+    "source": "EVENT_LEADER"
+  },
+  "felix houphouet boigny": {
+    "name": "Hina (Dress)",
+    "img": "leadersIMG/boigny.png",
+    "source": "EVENT_LEADER"
+  },
+  "pujie": {
+    "name": "Kayoko (Dress)",
+    "img": "leadersIMG/pujie.png",
+    "source": "EVENT_LEADER"
+  },
+  "ramon villeda morales": {
+    "name": "Aru (Dress)",
+    "img": "leadersIMG/morales.png",
+    "source": "EVENT_LEADER"
+  },
+  "ramon ernesto cruz ucles": {
+    "name": "Akari (New Year)",
+    "img": "leadersIMG/ucles.png",
+    "source": "EVENT_LEADER"
+  },
+  "john turner": {
+    "name": "Umika",
+    "img": "leadersIMG/turner.png",
+    "source": "EVENT_LEADER"
+  },
+  "robert stanfield": {
+    "name": "Tsubaki (Guide)",
+    "img": "leadersIMG/stanfield.png",
+    "source": "EVENT_LEADER"
+  },
+  "tommy douglas": {
+    "name": "Kazusa (Band)",
+    "img": "leadersIMG/douglas.png",
+    "source": "EVENT_LEADER"
+  },
+  "real caouette": {
+    "name": "Yoshimi (Band)",
+    "img": "leadersIMG/caouette.png",
+    "source": "EVENT_LEADER"
+  },
+  "directorio civico militar": {
+    "name": "Airi (Band)",
+    "img": "leadersIMG/civico.png",
+    "source": "EVENT_LEADER"
+  },
+  "miguel gomez ortega": {
+    "name": "Momoi (Maid)",
+    "img": "leadersIMG/ortega.png",
+    "source": "EVENT_LEADER"
+  },
+  "oswaldo lopez arellano": {
+    "name": "Midori (Maid)",
+    "img": "leadersIMG/arellano.png",
+    "source": "EVENT_LEADER"
+  },
+  "comite de coordination nationale": {
+    "name": "Serika (Swimsuit)",
+    "img": "leadersIMG/france.png",
+    "source": "EVENT_LEADER"
+  },
+  "pierre mendes france": {
+    "name": "Kanna (Swimsuit)",
+    "img": "leadersIMG/mendes.png",
+    "source": "EVENT_LEADER"
+  },
+  "jean lecanuet": {
+    "name": "Shoukaku",
+    "img": "leadersIMG/lecanuet.png",
+    "source": "EVENT_LEADER"
+  },
+  "mick mcgahey": {
+    "name": "Fubuki (Swimsuit)",
+    "img": "leadersIMG/mcgahey.png",
+    "source": "EVENT_LEADER"
+  },
+  "ted grant": {
+    "name": "Harutsuki",
+    "img": "leadersIMG/grant.png",
+    "source": "EVENT_LEADER"
+  },
+  "eric arthur blair": {
+    "name": "Kirino (Swimsuit)",
+    "img": "leadersIMG/orwell.png",
+    "source": "EVENT_LEADER"
+  },
+  "andreas papandreou": {
+    "name": "Moe (Swimsuit)",
+    "img": "leadersIMG/papandreou.png",
+    "source": "EVENT_LEADER"
+  },
+  "georgios mavros": {
+    "name": "Z36",
+    "img": "leadersIMG/mavros.png",
+    "source": "EVENT_LEADER"
+  },
+  "leonidas kyrkos": {
+    "name": "San",
+    "img": "leadersIMG/kyrkos.png",
+    "source": "EVENT_LEADER"
+  },
+  "pridi banomyong": {
+    "name": "Saga",
+    "img": "leadersIMG/banomyong.png",
+    "source": "EVENT_LEADER"
+  },
+  "khuang aphaiwong": {
+    "name": "Naganami",
+    "img": "leadersIMG/khuang.png",
+    "source": "EVENT_LEADER"
+  },
+  "diogenes gil": {
+    "name": "Kasper Hekmatyar",
+    "img": "leadersIMG/diogenes.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel colom argueta": {
+    "name": "Jaye",
+    "img": "leadersIMG/argueta.png",
+    "source": "EVENT_LEADER"
+  },
+  "rodolfo cordon cea": {
+    "name": "Hoshino (Battle)",
+    "img": "leadersIMG/cea.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose napoleon duarte": {
+    "name": "Shiroko Terror",
+    "img": "leadersIMG/duarte.png",
+    "source": "EVENT_LEADER"
+  },
+  "malcolm fraser": {
+    "name": "Horn",
+    "img": "leadersIMG/fraser.png",
+    "source": "EVENT_LEADER"
+  },
+  "william mcmahon": {
+    "name": "Atsuko (Swimsuit)",
+    "img": "leadersIMG/mcmahon.png",
+    "source": "EVENT_LEADER"
+  },
+  "gough whitlam": {
+    "name": "Ashveil",
+    "img": "leadersIMG/whitlam.png",
+    "source": "EVENT_LEADER"
+  },
+  "jim cairns": {
+    "name": "Saori (Swimsuit)",
+    "img": "leadersIMG/cairns.png",
+    "source": "EVENT_LEADER"
+  },
+  "lekha aphaiwong": {
+    "name": "Smalley",
+    "img": "leadersIMG/lekha.png",
+    "source": "EVENT_LEADER"
+  },
+  "seni pramoj": {
+    "name": "Hiyori (Swimsuit)",
+    "img": "leadersIMG/pramoj.png",
+    "source": "EVENT_LEADER"
+  },
+  "julio adalberto rivera carballo": {
+    "name": "Silver Wolf",
+    "img": "leadersIMG/rivera.png",
+    "source": "EVENT_LEADER"
+  },
+  "zhumabek tashenev": {
+    "name": "Sampo",
+    "img": "leadersIMG/tashenev.png",
+    "source": "EVENT_LEADER"
+  },
+  "mikhail solomentsev": {
+    "name": "Luka",
+    "img": "leadersIMG/solomentsev.png",
+    "source": "EVENT_LEADER"
+  },
+  "bauyrzhan momyshuly": {
+    "name": "Blade",
+    "img": "leadersIMG/buay.png",
+    "source": "EVENT_LEADER"
+  },
+  "safa gaziz": {
+    "name": "Altera",
+    "img": "leadersIMG/amgaziz.png",
+    "source": "EVENT_LEADER"
+  },
+  "gheorge zane": {
+    "name": "Yanqing",
+    "img": "leadersIMG/zane.png",
+    "source": "EVENT_LEADER"
+  },
+  "philip hart": {
+    "name": "Dan Heng • Imbibitor Lunae",
+    "img": "leadersIMG/hart.png",
+    "source": "EVENT_LEADER"
+  },
+  "barry goldwater": {
+    "name": "Aventurine",
+    "img": "leadersIMG/goldwater.png",
+    "source": "EVENT_LEADER"
+  },
+  "michael harrington": {
+    "name": "Acheron",
+    "img": "leadersIMG/harrington.png",
+    "source": "EVENT_LEADER"
+  },
+  "margaret chase smith": {
+    "name": "Yoko Kayabuki",
+    "img": "leadersIMG/smith.png",
+    "source": "EVENT_LEADER"
+  },
+  "william afton": {
+    "name": "Firefly",
+    "img": "leadersIMG/afton.png",
+    "source": "EVENT_LEADER"
+  },
+  "richard nixon": {
+    "name": "Heinrich Lunge",
+    "img": "leadersIMG/nixon.png",
+    "source": "EVENT_LEADER"
+  },
+  "james dean": {
+    "name": "Abercrombie",
+    "img": "leadersIMG/dean.png",
+    "source": "EVENT_LEADER"
+  },
+  "siegfried hass": {
+    "name": "I-13",
+    "img": "leadersIMG/hass.png",
+    "source": "EVENT_LEADER"
+  },
+  "tadeo guevara jr": {
+    "name": "Sunday",
+    "img": "leadersIMG/tadeo.png",
+    "source": "EVENT_LEADER"
+  },
+  "pridnestrovian rada": {
+    "name": "Boothill",
+    "img": "leadersIMG/rada.png",
+    "source": "EVENT_LEADER"
+  },
+  "maximilian ii": {
+    "name": "Kazan",
+    "img": "leadersIMG/iturbide.png",
+    "source": "EVENT_LEADER"
+  },
+  "vicente lombardo toledano": {
+    "name": "Dan Heng • Permansor Terrae",
+    "img": "leadersIMG/toledano.png",
+    "source": "EVENT_LEADER"
+  },
+  "esteban volkov": {
+    "name": "Rappa",
+    "img": "leadersIMG/volkov.png",
+    "source": "EVENT_LEADER"
+  },
+  "alejo peralta": {
+    "name": "Gilgamesh",
+    "img": "leadersIMG/peralta.png",
+    "source": "EVENT_LEADER"
+  },
+  "faisal bin abdulaziz": {
+    "name": "Chitose",
+    "img": "leadersIMG/faisal.png",
+    "source": "EVENT_LEADER"
+  },
+  "kris sivara": {
+    "name": "Himeko • Nova",
+    "img": "leadersIMG/sivara.png",
+    "source": "EVENT_LEADER"
+  },
+  "praphas charusathien": {
+    "name": "Robin • Summeretto",
+    "img": "leadersIMG/charusathien.png",
+    "source": "EVENT_LEADER"
+  },
+  "zhu de": {
+    "name": "Aventurine • Waveflair",
+    "img": "leadersIMG/zhe.png",
+    "source": "EVENT_LEADER"
+  },
+  "jahanara shahnawaz": {
+    "name": "{NICKNAME}",
+    "img": "leadersIMG/shahnawaz.png",
+    "source": "EVENT_LEADER"
+  },
+  "mumtaz daultana": {
+    "name": "Stormeye",
+    "img": "leadersIMG/daultana.png",
+    "source": "EVENT_LEADER"
+  },
+  "zulfikar ali bhutto": {
+    "name": "Yang Wen-li",
+    "img": "leadersIMG/bhutto.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel guiterrez mellado": {
+    "name": "Reinhard von Lohengramm",
+    "img": "leadersIMG/mellado.png",
+    "source": "EVENT_LEADER"
+  },
+  "rodolfo martinovic": {
+    "name": "Siegfried Kircheis",
+    "img": "leadersIMG/martinovic.png",
+    "source": "EVENT_LEADER"
+  },
+  "emilio jofre": {
+    "name": "Dusty Attemborough",
+    "img": "leadersIMG/jofre.png",
+    "source": "EVENT_LEADER"
+  },
+  "cipriano reyes": {
+    "name": "Julian Mintz",
+    "img": "leadersIMG/reyes.png",
+    "source": "EVENT_LEADER"
+  },
+  "octavio paz": {
+    "name": "Karl Gustav Kempf",
+    "img": "leadersIMG/paz.png",
+    "source": "EVENT_LEADER"
+  },
+  "chozen naikaku": {
+    "name": "Alex Cazerne",
+    "img": "leadersIMG/naikaku.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir iii": {
+    "name": "Projekt Red",
+    "img": "leadersIMG/2wrw_vyatka.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexei ii": {
+    "name": "Olivier Poplan",
+    "img": "leadersIMG/alexei.png",
+    "source": "EVENT_LEADER"
+  },
+  "muhammad al badr": {
+    "name": "Ivan Konev",
+    "img": "leadersIMG/al-badr.png",
+    "source": "EVENT_LEADER"
+  },
+  "heinrich himmler": {
+    "name": "Wilhelm Ehrenburg",
+    "img": "leadersIMG/himmler2.png",
+    "source": "EVENT_LEADER"
+  },
+  "chatichai choonhavan": {
+    "name": "Boris Konev",
+    "img": "leadersIMG/choon2.png",
+    "source": "EVENT_LEADER"
+  },
+  "muto akira": {
+    "name": "Shiho Nishizumi",
+    "img": "leadersIMG/muto.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexander vasilevsky": {
+    "name": "Xueyi",
+    "img": "leadersIMG/vass.png",
+    "source": "EVENT_LEADER"
+  },
+  "barbara castle": {
+    "name": "Murai",
+    "img": "leadersIMG/castle.png",
+    "source": "EVENT_LEADER"
+  },
+  "anthony crossland": {
+    "name": "Edwin Fischer",
+    "img": "leadersIMG/crossland.png",
+    "source": "EVENT_LEADER"
+  },
+  "william whitelaw": {
+    "name": "Yao Guang",
+    "img": "leadersIMG/whitelaw.png",
+    "source": "EVENT_LEADER"
+  },
+  "baudouin": {
+    "name": "Nguyen Van Huu",
+    "img": "leadersIMG/baudouin.png",
+    "source": "EVENT_LEADER"
+  },
+  "gaston eyskens": {
+    "name": "Chikuma",
+    "img": "leadersIMG/eyskens.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir iii konstantin rodzaevsky": {
+    "name": "Bagdash",
+    "img": "leadersIMG/vyatkaamur.png",
+    "source": "EVENT_LEADER"
+  },
+  "enoch powell": {
+    "name": "Katerose von Kreutzer",
+    "img": "leadersIMG/powell.png",
+    "source": "EVENT_LEADER"
+  },
+  "marcelo das neves alves caetano": {
+    "name": "Frederica Greenhill",
+    "img": "leadersIMG/caetano.png",
+    "source": "EVENT_LEADER"
+  },
+  "hafez al assad": {
+    "name": "Midnight",
+    "img": "leadersIMG/assad.png",
+    "source": "EVENT_LEADER"
+  },
+  "ziad al hariri": {
+    "name": "Hildegard von Mariendorf",
+    "img": "leadersIMG/hariri.png",
+    "source": "EVENT_LEADER"
+  },
+  "leonel brizola": {
+    "name": "Annerose von Grunewald",
+    "img": "leadersIMG/brizola.png",
+    "source": "EVENT_LEADER"
+  },
+  "ney braga": {
+    "name": "Adrian Rubinsky",
+    "img": "leadersIMG/braga.png",
+    "source": "EVENT_LEADER"
+  },
+  "getulio sarmanho vargas": {
+    "name": "Rupert Kesselring",
+    "img": "leadersIMG/vargasfilho.png",
+    "source": "EVENT_LEADER"
+  },
+  "george walter": {
+    "name": "Dominique Saint-Pierron",
+    "img": "leadersIMG/walter.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel mosquera garces": {
+    "name": "Fubuki",
+    "img": "leadersIMG/garces.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos alberto lleras restrepo": {
+    "name": "Tennessee",
+    "img": "leadersIMG/lleras.png",
+    "source": "EVENT_LEADER"
+  },
+  "hernando duran dussan": {
+    "name": "Bataan",
+    "img": "leadersIMG/dussan.png",
+    "source": "EVENT_LEADER"
+  },
+  "michel aflaq": {
+    "name": "Ling",
+    "img": "leadersIMG/aflaq.png",
+    "source": "EVENT_LEADER"
+  },
+  "adib al shishakli": {
+    "name": "Sinbad",
+    "img": "leadersIMG/shishakli.png",
+    "source": "EVENT_LEADER"
+  },
+  "salah jadid": {
+    "name": "Kii",
+    "img": "leadersIMG/jadid.png",
+    "source": "EVENT_LEADER"
+  },
+  "roberto marcelo levingston": {
+    "name": "Joao Rebelo",
+    "img": "leadersIMG/levingston.png",
+    "source": "EVENT_LEADER"
+  },
+  "fidel velasquez": {
+    "name": "Huohuo",
+    "img": "leadersIMG/velasquezmex.png",
+    "source": "EVENT_LEADER"
+  },
+  "luis h alvarez": {
+    "name": "Vanilla",
+    "img": "leadersIMG/alvarezmex.png",
+    "source": "EVENT_LEADER"
+  },
+  "efrain gonzales morfin": {
+    "name": "Huang Rui",
+    "img": "leadersIMG/morfin.png",
+    "source": "EVENT_LEADER"
+  },
+  "ignacio gonzales gollaz": {
+    "name": "Hamakaze",
+    "img": "leadersIMG/gollaz.png",
+    "source": "EVENT_LEADER"
+  },
+  "alberto ullastres calvo": {
+    "name": "Wanqing",
+    "img": "leadersIMG/calvo.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel fraga": {
+    "name": "Lao",
+    "img": "leadersIMG/fraga.png",
+    "source": "EVENT_LEADER"
+  },
+  "vito miceli": {
+    "name": "Carlsen",
+    "img": "leadersIMG/miceli.png",
+    "source": "EVENT_LEADER"
+  },
+  "higashikuni naruhiko": {
+    "name": "Dieter",
+    "img": "leadersIMG/naruhiko.png",
+    "source": "EVENT_LEADER"
+  },
+  "qaboos bin said": {
+    "name": "Treize Khushrenada",
+    "img": "leadersIMG/qaboos.png",
+    "source": "EVENT_LEADER"
+  },
+  "salvador cayetano carpio": {
+    "name": "Zechs Merquise",
+    "img": "leadersIMG/carpio.png",
+    "source": "EVENT_LEADER"
+  },
+  "kim il sung": {
+    "name": "Lucrezia Noin",
+    "img": "leadersIMG/sung.png",
+    "source": "EVENT_LEADER"
+  },
+  "nikola milosevic": {
+    "name": "Lady Une",
+    "img": "leadersIMG/milosevic.png",
+    "source": "EVENT_LEADER"
+  },
+  "borislav pekic": {
+    "name": "Heero Yuy",
+    "img": "leadersIMG/pekic.png",
+    "source": "EVENT_LEADER"
+  },
+  "veljko guberina": {
+    "name": "Hermes",
+    "img": "leadersIMG/guberina.png",
+    "source": "EVENT_LEADER"
+  },
+  "francois mitterand": {
+    "name": "Duo Maxwell",
+    "img": "leadersIMG/mitterand.png",
+    "source": "EVENT_LEADER"
+  },
+  "camile laurens": {
+    "name": "Trowa Barton",
+    "img": "leadersIMG/laurens.png",
+    "source": "EVENT_LEADER"
+  },
+  "edmond giscard d estaing": {
+    "name": "Quatre Raberba Winner",
+    "img": "leadersIMG/giscard.png",
+    "source": "EVENT_LEADER"
+  },
+  "anastasia romanova": {
+    "name": "Muelsyse",
+    "img": "leadersIMG/anastasia.png",
+    "source": "EVENT_LEADER"
+  },
+  "nikolay kardashev": {
+    "name": "M3",
+    "img": "leadersIMG/kardashev.png",
+    "source": "EVENT_LEADER"
+  },
+  "fidel sanchez hernandez": {
+    "name": "Chang Wufei",
+    "img": "leadersIMG/hernandez.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos humberto romero": {
+    "name": "Relena Peacecraft",
+    "img": "leadersIMG/humberto.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose alberto medrano": {
+    "name": "Dorothy Catalonia",
+    "img": "leadersIMG/medrano.png",
+    "source": "EVENT_LEADER"
+  },
+  "alejandro agustin lanusse": {
+    "name": "Milliardo Peacecraft",
+    "img": "leadersIMG/lanusse.png",
+    "source": "EVENT_LEADER"
+  },
+  "modesto rodas alvarado": {
+    "name": "Gravel",
+    "img": "leadersIMG/alvarado.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose luis de arrese": {
+    "name": "Orchid",
+    "img": "leadersIMG/arrese.png",
+    "source": "EVENT_LEADER"
+  },
+  "farah pahlavi": {
+    "name": "Sally Po",
+    "img": "leadersIMG/fpahlavi.png",
+    "source": "EVENT_LEADER"
+  },
+  "jean claude duvalier": {
+    "name": "Biloxi",
+    "img": "leadersIMG/duvalierjr.png",
+    "source": "EVENT_LEADER"
+  },
+  "kasim gulek": {
+    "name": "Hiryuu",
+    "img": "leadersIMG/gulek.png",
+    "source": "EVENT_LEADER"
+  },
+  "muammer aksoy": {
+    "name": "Steward",
+    "img": "leadersIMG/aksoy.png",
+    "source": "EVENT_LEADER"
+  },
+  "fethi celikbas": {
+    "name": "Honeyberry",
+    "img": "leadersIMG/celikbas.png",
+    "source": "EVENT_LEADER"
+  },
+  "osman turan": {
+    "name": "March 7th",
+    "img": "leadersIMG/turan.png",
+    "source": "EVENT_LEADER"
+  },
+  "rafael ramfis trujillo": {
+    "name": "Howard",
+    "img": "leadersIMG/ramfis.png",
+    "source": "EVENT_LEADER"
+  },
+  "donald reid cabral": {
+    "name": "Rashid Kurama",
+    "img": "leadersIMG/reid.png",
+    "source": "EVENT_LEADER"
+  },
+  "gualberto villarroel lopez": {
+    "name": "Abdul",
+    "img": "leadersIMG/lopez.png",
+    "source": "EVENT_LEADER"
+  },
+  "adolfo hiroito villasboa": {
+    "name": "Ceobe",
+    "img": "leadersIMG/adolfo.png",
+    "source": "EVENT_LEADER"
+  },
+  "clement xv": {
+    "name": "Middie Une",
+    "img": "leadersIMG/clement_xv.png",
+    "source": "EVENT_LEADER"
+  },
+  "lawrence": {
+    "name": "Sayla Mass",
+    "img": "leadersIMG/lawrence.png",
+    "source": "EVENT_LEADER"
+  },
+  "innocent xiv": {
+    "name": "Crowley Hamon",
+    "img": "leadersIMG/innocent_xiv.png",
+    "source": "EVENT_LEADER"
+  },
+  "hiroshi oshima": {
+    "name": "Gihren Zabi",
+    "img": "leadersIMG/oshima.png",
+    "source": "EVENT_LEADER"
+  },
+  "oscar unzaga": {
+    "name": "Hook",
+    "img": "leadersIMG/unzaga.png",
+    "source": "EVENT_LEADER"
+  },
+  "salvador borrego": {
+    "name": "Quartz",
+    "img": "leadersIMG/borrego.png",
+    "source": "EVENT_LEADER"
+  },
+  "grogu": {
+    "name": "Kycilia Zabi",
+    "img": "leadersIMG/babyyoda.png",
+    "source": "EVENT_LEADER"
+  },
+  "billy snedden": {
+    "name": "Garma Zabi",
+    "img": "leadersIMG/snedden.png",
+    "source": "EVENT_LEADER"
+  },
+  "joh bjelke petersen": {
+    "name": "Degwin Sodo Zabi",
+    "img": "leadersIMG/petersen.png",
+    "source": "EVENT_LEADER"
+  },
+  "pierre trudeau": {
+    "name": "M'Quve",
+    "img": "leadersIMG/trudeau.png",
+    "source": "EVENT_LEADER"
+  },
+  "ernest manning": {
+    "name": "Wakatsuki",
+    "img": "leadersIMG/manning.png",
+    "source": "EVENT_LEADER"
+  },
+  "zelmar michelini": {
+    "name": "Gaia",
+    "img": "leadersIMG/michelini.png",
+    "source": "EVENT_LEADER"
+  },
+  "jorge battle ibanez": {
+    "name": "Ortega",
+    "img": "leadersIMG/ibanez2.png",
+    "source": "EVENT_LEADER"
+  },
+  "liber seregni": {
+    "name": "Mash",
+    "img": "leadersIMG/sergeni.png",
+    "source": "EVENT_LEADER"
+  },
+  "wilson ferreira aldunante": {
+    "name": "Lalah Sune",
+    "img": "leadersIMG/aldunante.png",
+    "source": "EVENT_LEADER"
+  },
+  "kriangsak chamanan": {
+    "name": "Kai Shiden",
+    "img": "leadersIMG/chamanan.png",
+    "source": "EVENT_LEADER"
+  },
+  "luckner cambronne": {
+    "name": "Hayato Kobayashi",
+    "img": "leadersIMG/cambronne.png",
+    "source": "EVENT_LEADER"
+  },
+  "franck sylvain": {
+    "name": "Ryu Jose",
+    "img": "leadersIMG/sylvian.png",
+    "source": "EVENT_LEADER"
+  },
+  "supha sirimanon": {
+    "name": "Sleggar Law",
+    "img": "leadersIMG/sirimanon.png",
+    "source": "EVENT_LEADER"
+  },
+  "puey ungphakorn": {
+    "name": "Pela",
+    "img": "leadersIMG/ungphakorn.png",
+    "source": "EVENT_LEADER"
+  },
+  "kukrit pramoj": {
+    "name": "Salt",
+    "img": "leadersIMG/kukrit.png",
+    "source": "EVENT_LEADER"
+  },
+  "thammanoon thien ngern": {
+    "name": "Matilda Ajan",
+    "img": "leadersIMG/thien_ngern.png",
+    "source": "EVENT_LEADER"
+  },
+  "kuang chung": {
+    "name": "Ryuuhou",
+    "img": "leadersIMG/kuan.png",
+    "source": "EVENT_LEADER"
+  },
+  "aisin gioro puyi": {
+    "name": "Wakkein",
+    "img": "leadersIMG/pujie.png",
+    "source": "EVENT_LEADER"
+  },
+  "political vacuum": {
+    "name": "Revil",
+    "img": "leadersIMG/burgundvacuum.png",
+    "source": "EVENT_LEADER"
+  },
+  "antonio de spinola": {
+    "name": "Kaname Tosen",
+    "img": "leadersIMG/spinola.png",
+    "source": "EVENT_LEADER"
+  },
+  "wilhelm mohnke": {
+    "name": "Ulrich Kesler",
+    "img": "leadersIMG/mohnke.png",
+    "source": "EVENT_LEADER"
+  },
+  "mohammed zahir shah": {
+    "name": "Tianem",
+    "img": "leadersIMG/zahir2.png",
+    "source": "EVENT_LEADER"
+  },
+  "akram yari": {
+    "name": "Gopp",
+    "img": "leadersIMG/yari.png",
+    "source": "EVENT_LEADER"
+  },
+  "gholam mohammad niazi": {
+    "name": "Elran",
+    "img": "leadersIMG/niazi.png",
+    "source": "EVENT_LEADER"
+  },
+  "hafizullah amin": {
+    "name": "Kamille Bidan",
+    "img": "leadersIMG/amin.png",
+    "source": "EVENT_LEADER"
+  },
+  "liu shaoqi": {
+    "name": "Quattro Bajeena",
+    "img": "leadersIMG/shaoqi.png",
+    "source": "EVENT_LEADER"
+  },
+  "bo yibo": {
+    "name": "Emma Sheen",
+    "img": "leadersIMG/yibo.png",
+    "source": "EVENT_LEADER"
+  },
+  "lin biao": {
+    "name": "Henken Bekkener",
+    "img": "leadersIMG/biao.png",
+    "source": "EVENT_LEADER"
+  },
+  "deng xiaoping": {
+    "name": "Amagi",
+    "img": "leadersIMG/deng.png",
+    "source": "EVENT_LEADER"
+  },
+  "jiang zemin": {
+    "name": "Blex Forer",
+    "img": "leadersIMG/zemin.png",
+    "source": "EVENT_LEADER"
+  },
+  "mao anying": {
+    "name": "Klara",
+    "img": "leadersIMG/anying.png",
+    "source": "EVENT_LEADER"
+  },
+  "the long march": {
+    "name": "Paptimus Scirocco",
+    "img": "leadersIMG/longmarch.png",
+    "source": "EVENT_LEADER"
+  },
+  "manuel de anchorena": {
+    "name": "Jerid Messa",
+    "img": "leadersIMG/anchorena.png",
+    "source": "EVENT_LEADER"
+  },
+  "ricardo balbin": {
+    "name": "Jackie",
+    "img": "leadersIMG/balbin.png",
+    "source": "EVENT_LEADER"
+  },
+  "carlos saul menem": {
+    "name": "Yazan Gable",
+    "img": "leadersIMG/menem.png",
+    "source": "EVENT_LEADER"
+  },
+  "isabel martinez de peron": {
+    "name": "Mouar Pharaoh",
+    "img": "leadersIMG/isabel.png",
+    "source": "EVENT_LEADER"
+  },
+  "jeane kirkpatrick": {
+    "name": "Sarah Zabiarov",
+    "img": "leadersIMG/kirkpatrick.png",
+    "source": "EVENT_LEADER"
+  },
+  "george romney": {
+    "name": "Reccoa Londe",
+    "img": "leadersIMG/romney.png",
+    "source": "EVENT_LEADER"
+  },
+  "phyllis schlafly": {
+    "name": "Fa Yuiry",
+    "img": "leadersIMG/schlafly.png",
+    "source": "EVENT_LEADER"
+  },
+  "gus hall": {
+    "name": "Four Murasame",
+    "img": "leadersIMG/hall.png",
+    "source": "EVENT_LEADER"
+  },
+  "francis parker yockey": {
+    "name": "Rosamia Badam",
+    "img": "leadersIMG/yockey.png",
+    "source": "EVENT_LEADER"
+  },
+  "george lincoln rockwell": {
+    "name": "Bask Om",
+    "img": "leadersIMG/rockwell.png",
+    "source": "EVENT_LEADER"
+  },
+  "julian licastro": {
+    "name": "Taekaze",
+    "img": "leadersIMG/licastro.png",
+    "source": "EVENT_LEADER"
+  },
+  "andrei dikiy": {
+    "name": "Lilya",
+    "img": "leadersIMG/dikiy.png",
+    "source": "EVENT_LEADER"
+  },
+  "yuri evtukovich": {
+    "name": "Saigiku Jouno",
+    "img": "leadersIMG/evtukovich.png",
+    "source": "EVENT_LEADER"
+  },
+  "david dragunsky": {
+    "name": "Jamitov Hymen",
+    "img": "leadersIMG/dragunsky.png",
+    "source": "EVENT_LEADER"
+  },
+  "sussana pechuro": {
+    "name": "Judau Ashta",
+    "img": "leadersIMG/pechuro.png",
+    "source": "EVENT_LEADER"
+  },
+  "marcos perez jimenez": {
+    "name": "Roux Louka",
+    "img": "leadersIMG/jimenez.png",
+    "source": "EVENT_LEADER"
+  },
+  "boris i": {
+    "name": "Elle Vianno",
+    "img": "leadersIMG/borisrurik.png",
+    "source": "EVENT_LEADER"
+  },
+  "ngapoi ngawang jigme": {
+    "name": "Langley",
+    "img": "leadersIMG/jigme.png",
+    "source": "EVENT_LEADER"
+  },
+  "kurt waldheim": {
+    "name": "Castorice",
+    "img": "leadersIMG/waldheim.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir mayakovsky": {
+    "name": "Zuihou",
+    "img": "leadersIMG/mayakovsky.png",
+    "source": "EVENT_LEADER"
+  },
+  "augusto pinochet": {
+    "name": "King Bradley",
+    "img": "leadersIMG/pinochet.png",
+    "source": "EVENT_LEADER"
+  },
+  "golda meir": {
+    "name": "Beecha Oleg",
+    "img": "leadersIMG/meir.png",
+    "source": "EVENT_LEADER"
+  },
+  "jay lovestone": {
+    "name": "Trinidad",
+    "img": "leadersIMG/lovestone.png",
+    "source": "EVENT_LEADER"
+  },
+  "pete seeger": {
+    "name": "Mondo Agake",
+    "img": "leadersIMG/seeger.png",
+    "source": "EVENT_LEADER"
+  },
+  "bob avakian": {
+    "name": "Harmonie",
+    "img": "leadersIMG/avakian.png",
+    "source": "EVENT_LEADER"
+  },
+  "jim jones": {
+    "name": "Le",
+    "img": "leadersIMG/jim.png",
+    "source": "EVENT_LEADER"
+  },
+  "lee harvey oswald": {
+    "name": "Iino Abbav",
+    "img": "leadersIMG/oswald.png",
+    "source": "EVENT_LEADER"
+  },
+  "tip o neill": {
+    "name": "Elpeo Ple",
+    "img": "leadersIMG/oneill.png",
+    "source": "EVENT_LEADER"
+  },
+  "william westmoreland": {
+    "name": "Ticonderoga",
+    "img": "leadersIMG/westmoreland.png",
+    "source": "EVENT_LEADER"
+  },
+  "bill ayers": {
+    "name": "Ple Two",
+    "img": "leadersIMG/ayers.png",
+    "source": "EVENT_LEADER"
+  },
+  "gerald l k smith": {
+    "name": "Gouden",
+    "img": "leadersIMG/gerald.png",
+    "source": "EVENT_LEADER"
+  },
+  "juliana": {
+    "name": "Lyon",
+    "img": "leadersIMG/juliana.png",
+    "source": "EVENT_LEADER"
+  },
+  "polish home army": {
+    "name": "Isokaze",
+    "img": "leadersIMG/homearmy.png",
+    "source": "EVENT_LEADER"
+  },
+  "leronim uborevich": {
+    "name": "OTs-14",
+    "img": "leadersIMG/uborevich.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexei yepishev": {
+    "name": "RPK-16",
+    "img": "leadersIMG/yepishev.png",
+    "source": "EVENT_LEADER"
+  },
+  "dmitry vasilyev": {
+    "name": "Reg",
+    "img": "leadersIMG/vasilyev.png",
+    "source": "EVENT_LEADER"
+  },
+  "sergei akhromeyev": {
+    "name": "Dusty Attemborough",
+    "img": "leadersIMG/akhromeyev.png",
+    "source": "EVENT_LEADER"
+  },
+  "cuauhtemoc cardenas": {
+    "name": "Civilight Eterna",
+    "img": "leadersIMG/cardenas.png",
+    "source": "EVENT_LEADER"
+  },
+  "jose gonzalez torres": {
+    "name": "Glemy Toto",
+    "img": "leadersIMG/torres.png",
+    "source": "EVENT_LEADER"
+  },
+  "angelines fernandez": {
+    "name": "Greyy",
+    "img": "leadersIMG/angelines.png",
+    "source": "EVENT_LEADER"
+  },
+  "utonut": {
+    "name": "Tingyun",
+    "img": "leadersIMG/utonut.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexey draganov": {
+    "name": "Chara Soon",
+    "img": "leadersIMG/local.png",
+    "source": "EVENT_LEADER"
+  },
+  "lent": {
+    "name": "Mashymre Cello",
+    "img": "leadersIMG/lent.png",
+    "source": "EVENT_LEADER"
+  },
+  "edda goering": {
+    "name": "Bristol",
+    "img": "leadersIMG/edda.png",
+    "source": "EVENT_LEADER"
+  },
+  "jimmy carter": {
+    "name": "Rakan Dahkaran",
+    "img": "leadersIMG/carter.png",
+    "source": "EVENT_LEADER"
+  },
+  "ted kennedy": {
+    "name": "Illia Pazom",
+    "img": "leadersIMG/ted.png",
+    "source": "EVENT_LEADER"
+  },
+  "ronald reagan": {
+    "name": "Gottn Goh",
+    "img": "leadersIMG/reagan.png",
+    "source": "EVENT_LEADER"
+  },
+  "howard baker": {
+    "name": "Hathaway Noa",
+    "img": "leadersIMG/baker.png",
+    "source": "EVENT_LEADER"
+  },
+  "charles percy": {
+    "name": "Kenneth Sleg",
+    "img": "leadersIMG/percy.png",
+    "source": "EVENT_LEADER"
+  },
+  "john glenn": {
+    "name": "Gigi Andalucia",
+    "img": "leadersIMG/glenn.png",
+    "source": "EVENT_LEADER"
+  },
+  "jerry falwell": {
+    "name": "Chiyoda",
+    "img": "leadersIMG/falwell.png",
+    "source": "EVENT_LEADER"
+  },
+  "leonid kravchuk": {
+    "name": "Reno",
+    "img": "leadersIMG/kravchuk.png",
+    "source": "EVENT_LEADER"
+  },
+  "pytor marsherov": {
+    "name": "Yoizuki",
+    "img": "leadersIMG/marsherov.png",
+    "source": "EVENT_LEADER"
+  },
+  "frans andriessen": {
+    "name": "Lane Aim",
+    "img": "leadersIMG/andriessen.png",
+    "source": "EVENT_LEADER"
+  },
+  "bastiaan fortman": {
+    "name": "Erebus",
+    "img": "leadersIMG/fortman.png",
+    "source": "EVENT_LEADER"
+  },
+  "hans janmaat": {
+    "name": "Kisaragi",
+    "img": "leadersIMG/janmaat.png",
+    "source": "EVENT_LEADER"
+  },
+  "yevgeney primakov": {
+    "name": "Mafty Navue Erin",
+    "img": "leadersIMG/primakov.png",
+    "source": "EVENT_LEADER"
+  },
+  "anatoly koryagin": {
+    "name": "Pensacola",
+    "img": "leadersIMG/koryagin.png",
+    "source": "EVENT_LEADER"
+  },
+  "herbert backe": {
+    "name": "Gawman Nobile",
+    "img": "leadersIMG/backe2.png",
+    "source": "EVENT_LEADER"
+  },
+  "richard von shirach": {
+    "name": "Emerelda Zubin",
+    "img": "leadersIMG/shirach.png",
+    "source": "EVENT_LEADER"
+  },
+  "walter jens": {
+    "name": "Laffey",
+    "img": "leadersIMG/jens.png",
+    "source": "EVENT_LEADER"
+  },
+  "konstantin ageev": {
+    "name": "Shu",
+    "img": "leadersIMG/ageev.png",
+    "source": "EVENT_LEADER"
+  },
+  "sun tse ping": {
+    "name": "Raymond Cain",
+    "img": "leadersIMG/ping.png",
+    "source": "EVENT_LEADER"
+  },
+  "manfred gerlach": {
+    "name": "Gridley",
+    "img": "leadersIMG/gerlach.png",
+    "source": "EVENT_LEADER"
+  },
+  "udo pastors": {
+    "name": "Iram Masam",
+    "img": "leadersIMG/pastors.png",
+    "source": "EVENT_LEADER"
+  },
+  "willi brandner": {
+    "name": "Jieyun",
+    "img": "leadersIMG/brandner.png",
+    "source": "EVENT_LEADER"
+  },
+  "heinz hoffman": {
+    "name": "I-58",
+    "img": "leadersIMG/heinz2.png",
+    "source": "EVENT_LEADER"
+  },
+  "ernst aust": {
+    "name": "Angelina",
+    "img": "leadersIMG/aust.png",
+    "source": "EVENT_LEADER"
+  },
+  "rudi dutschke": {
+    "name": "Bell",
+    "img": "leadersIMG/dutschke.png",
+    "source": "EVENT_LEADER"
+  },
+  "fritz teufel": {
+    "name": "Mihesher Hence",
+    "img": "leadersIMG/teufel.png",
+    "source": "EVENT_LEADER"
+  },
+  "andreas baader": {
+    "name": "Mitsuda Kenji",
+    "img": "leadersIMG/baader.png",
+    "source": "EVENT_LEADER"
+  },
+  "gary hart": {
+    "name": "Fujinami",
+    "img": "leadersIMG/gary.png",
+    "source": "EVENT_LEADER"
+  },
+  "jesse jackson": {
+    "name": "Langley",
+    "img": "leadersIMG/jesse.png",
+    "source": "EVENT_LEADER"
+  },
+  "jerry brown": {
+    "name": "Mace Flower",
+    "img": "leadersIMG/brown.png",
+    "source": "EVENT_LEADER"
+  },
+  "john bayard anderson": {
+    "name": "Kira Yamato",
+    "img": "leadersIMG/anderson.png",
+    "source": "EVENT_LEADER"
+  },
+  "george h w bush": {
+    "name": "Juno",
+    "img": "leadersIMG/hwbush.png",
+    "source": "EVENT_LEADER"
+  },
+  "albert speer jr": {
+    "name": "Athrun Zala",
+    "img": "leadersIMG/speerjr.png",
+    "source": "EVENT_LEADER"
+  },
+  "galina brezhneva": {
+    "name": "Lacus Clyne",
+    "img": "leadersIMG/brezhneva.png",
+    "source": "EVENT_LEADER"
+  },
+  "yuri vasilevsky": {
+    "name": "Cagalli Yula Athha",
+    "img": "leadersIMG/yuri.png",
+    "source": "EVENT_LEADER"
+  },
+  "mikhail gorbachev": {
+    "name": "Murrue Ramius",
+    "img": "leadersIMG/gorbachev2.png",
+    "source": "EVENT_LEADER"
+  },
+  "vitaly kostin": {
+    "name": "Mu La Flaga",
+    "img": "leadersIMG/kostin2.png",
+    "source": "EVENT_LEADER"
+  },
+  "donald trump": {
+    "name": "Natarle Badgiruel",
+    "img": "leadersIMG/trump.png",
+    "source": "EVENT_LEADER"
+  },
+  "joe biden": {
+    "name": "Ho'olheyak",
+    "img": "leadersIMG/biden.png",
+    "source": "EVENT_LEADER"
+  },
+  "ross perot": {
+    "name": "Rau Le Creuset",
+    "img": "leadersIMG/perot.png",
+    "source": "EVENT_LEADER"
+  },
+  "arnold schwarzenegger": {
+    "name": "Yzak Joule",
+    "img": "leadersIMG/terminator.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexander haig": {
+    "name": "Houston",
+    "img": "leadersIMG/haig.png",
+    "source": "EVENT_LEADER"
+  },
+  "geraldine ferraro": {
+    "name": "Daisen",
+    "img": "leadersIMG/ferraro.png",
+    "source": "EVENT_LEADER"
+  },
+  "hillary clinton": {
+    "name": "Quercus",
+    "img": "leadersIMG/clinton.png",
+    "source": "EVENT_LEADER"
+  },
+  "friedrich wilhelm": {
+    "name": "Flasher",
+    "img": "leadersIMG/friedrich.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexei romanov": {
+    "name": "Dearka Elsman",
+    "img": "leadersIMG/alexeir.png",
+    "source": "EVENT_LEADER"
+  },
+  "wladimir i": {
+    "name": "Dr. Ratio",
+    "img": "leadersIMG/vladimir.png",
+    "source": "EVENT_LEADER"
+  },
+  "antonio guzman": {
+    "name": "Ashigara",
+    "img": "leadersIMG/domguzman.png",
+    "source": "EVENT_LEADER"
+  },
+  "rafael bonnelly": {
+    "name": "Nicol Amalfi",
+    "img": "leadersIMG/bonnelly.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir putin": {
+    "name": "Andrew Waltfeld",
+    "img": "leadersIMG/putin.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexander ginzburg": {
+    "name": "Hai",
+    "img": "leadersIMG/ginzburg.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir zhirinovsky": {
+    "name": "Patrick Zala",
+    "img": "leadersIMG/zhirinovsky.png",
+    "source": "EVENT_LEADER"
+  },
+  "sangad chaloryu": {
+    "name": "Siegel Clyne",
+    "img": "leadersIMG/chaloryu.png",
+    "source": "EVENT_LEADER"
+  },
+  "chalard hiransiri": {
+    "name": "Independence",
+    "img": "leadersIMG/hiransiri.png",
+    "source": "EVENT_LEADER"
+  },
+  "ramiro muniz": {
+    "name": "Uzumi Nara Athha",
+    "img": "leadersIMG/muniz.png",
+    "source": "EVENT_LEADER"
+  },
+  "george w bush": {
+    "name": "Ledonir Kisaka",
+    "img": "leadersIMG/bush.png",
+    "source": "EVENT_LEADER"
+  },
+  "lyndon larouche": {
+    "name": "Shimakaze",
+    "img": "leadersIMG/larouche.png",
+    "source": "EVENT_LEADER"
+  },
+  "oliver": {
+    "name": "Sai Argyle",
+    "img": "leadersIMG/oliver.png",
+    "source": "EVENT_LEADER"
+  },
+  "peridot": {
+    "name": "Miriallia Haw",
+    "img": "leadersIMG/peridot.png",
+    "source": "EVENT_LEADER"
+  },
+  "sabit mukanov": {
+    "name": "Tolle Koenig",
+    "img": "leadersIMG/mukanov.png",
+    "source": "EVENT_LEADER"
+  },
+  "nikolay zabelkin": {
+    "name": "Kuzzey Buskirk",
+    "img": "leadersIMG/zabelkin.png",
+    "source": "EVENT_LEADER"
+  },
+  "nikolay bulganin": {
+    "name": "Flay Allster",
+    "img": "leadersIMG/wrwbulganin.png",
+    "source": "EVENT_LEADER"
+  },
+  "lev gitman": {
+    "name": "Shinji Hirako",
+    "img": "leadersIMG/gitman.png",
+    "source": "EVENT_LEADER"
+  },
+  "gabriel shvarzenbakh": {
+    "name": "Hai",
+    "img": "leadersIMG/gladilin.png",
+    "source": "EVENT_LEADER"
+  },
+  "sylvester stadler": {
+    "name": "Driscoll Berci",
+    "img": "leadersIMG/stadler.png",
+    "source": "EVENT_LEADER"
+  },
+  "naim talu": {
+    "name": "Azrael Muruta",
+    "img": "leadersIMG/talu.png",
+    "source": "EVENT_LEADER"
+  },
+  "talgat jakypbekuly bigeldinov": {
+    "name": "Shani Andras",
+    "img": "leadersIMG/talgat.png",
+    "source": "EVENT_LEADER"
+  },
+  "yuri gagarin": {
+    "name": "Foxhound",
+    "img": "leadersIMG/gagarin.png",
+    "source": "EVENT_LEADER"
+  },
+  "edward limonov": {
+    "name": "Amakusa Shirou",
+    "img": "leadersIMG/limonov.png",
+    "source": "EVENT_LEADER"
+  },
+  "yuri drozdov": {
+    "name": "Hyuse",
+    "img": "leadersIMG/drozdov.png",
+    "source": "EVENT_LEADER"
+  },
+  "alexander medvedev": {
+    "name": "Orga Sabnak",
+    "img": "leadersIMG/medvedev.png",
+    "source": "EVENT_LEADER"
+  },
+  "vladimir kasatonov": {
+    "name": "Mikazuki",
+    "img": "leadersIMG/kasatonov.png",
+    "source": "EVENT_LEADER"
+  },
+  "leonid brezhnev": {
+    "name": "Haman Karn",
+    "img": "leadersIMG/brezhnev4.png",
+    "source": "EVENT_LEADER"
+  },
+  "wojciech jaruzelski": {
+    "name": "Kongou",
+    "img": "leadersIMG/jaruzelski.png",
+    "source": "EVENT_LEADER"
+  },
+  "claro m recto": {
+    "name": "Clotho Buer",
+    "img": "leadersIMG/recto.png",
+    "source": "EVENT_LEADER"
+  },
+  "quintin paredes": {
+    "name": "Caper",
+    "img": "leadersIMG/paredes.png",
+    "source": "EVENT_LEADER"
+  },
+  "sergio osmena jr": {
+    "name": "Shinn Asuka",
+    "img": "leadersIMG/osmena.png",
+    "source": "EVENT_LEADER"
   }
 }
