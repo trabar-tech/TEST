@@ -1622,3 +1622,10 @@ All remaining assets from `origin/main` (`_BraveNewWorldFiles/`) have been conve
 | **Overhaul Pack v2: `Leader_GameData` Binaries, Civilizations, Event Localization & National Spirits** | `_BraveNewWorldFiles/game/leaders/`, `game/languages/civilizations/Bundle*.properties`, `game/languages/Bundle.properties`, `UI/gfx/spirits/`, `game/languages/spirits/Bundle.properties`, `CHARACTER_REGISTRY.json` | `2,337` | Lossless Java `ObjectOutputStream` (`0xACED 0x0005`) conversion of all `2,292` `Leader_GameData` files (`2,198` historical human leaders converted to synchronized anime characters preserving trailing stage disambiguators `.` / `,` / `'` and `sImage`/`sTag`/`sCivs` handles; `94` collective councils/anarchies/interregnums and `3` 0-byte placeholders + `Age_of_Civilizations` index preserved), `636` person-named factions updated in `civilizations/Bundle.properties` (`5,302` lines; `30` vanilla `Bundle_<lang>.properties` preserved), `477` TNO event localization strings converted in `game/languages/Bundle.properties` (`L1..L1626` + `L1691`, preserving Super Event quotes & vanilla AoH2 UI keys), `8` symbolic spirit icons + `spirits/Bundle.properties` audited clean, expanding `CHARACTER_REGISTRY.json` to `3,588` globally synchronized character mappings. |
 
 
+
+## Post-v1.1 LeadersIMG Restoration Audit
+
+- Restored **91** visually verified original `leadersIMG` PNGs byte-for-byte from `e5be4c9b` (`LeadersIMG added`): **67** warm/muted anime classifier false negatives, **11** general/advisor or sibling-stage continuity overrides, and **13** non-human emblems or cartoon/meme Easter eggs.
+- Examples include `becker.png`, `inada.png`, `hoxha.png`, `pokryshkin.png`, `muller.png` / `muller2.png`, `thatcher2.png`, `bird.png`, `khural.png`, `cnt.png`, `marcel.png`, `kirby.png`, and `true.png`.
+- Historical-photo conversions and blank silhouette placeholders remain unchanged. This correction is limited to leader image files; general/advisor assets and `CHARACTER_REGISTRY.json` assignments were not altered.
+- Verified each restored file against the original Git blob from `e5be4c9b` after copying.
